@@ -3,7 +3,7 @@
 export const crashInterviewQaCourses: Course[] = [
   {
     id: 'cc-interview-qa-1',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'QA Fundamentals and Testing Types',
     subtitle: 'Unit, integration, E2E, manual vs automated',
     moduleObjective: 'Define and differentiate testing types clearly in an interview',
@@ -27,7 +27,7 @@ export const crashInterviewQaCourses: Course[] = [
   },
   {
     id: 'cc-interview-qa-2',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'Writing Effective Test Cases',
     subtitle: 'Test case structure, boundary values, equivalence partitioning',
     moduleObjective: 'Write clear, comprehensive test cases from a requirements document',
@@ -56,7 +56,7 @@ export const crashInterviewQaCourses: Course[] = [
   },
   {
     id: 'cc-interview-qa-3',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'Automated Testing with Jest',
     subtitle: 'Unit tests, mocking, coverage',
     moduleObjective: 'Write and explain Jest unit tests in a technical interview',
@@ -80,7 +80,7 @@ export const crashInterviewQaCourses: Course[] = [
   },
   {
     id: 'cc-interview-qa-4',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'E2E Testing with Playwright',
     subtitle: 'Page objects, assertions, CI integration',
     moduleObjective: 'Demonstrate E2E test authoring and maintenance knowledge',
@@ -109,7 +109,7 @@ export const crashInterviewQaCourses: Course[] = [
   },
   {
     id: 'cc-interview-qa-5',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'Bug Reporting and Defect Lifecycle',
     subtitle: 'Severity vs priority, defect states, reproduction steps',
     moduleObjective: 'Write professional bug reports and explain the defect lifecycle',
@@ -138,7 +138,7 @@ export const crashInterviewQaCourses: Course[] = [
   },
   {
     id: 'cc-interview-qa-6',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'API Testing and Postman',
     subtitle: 'HTTP methods, status codes, assertions, collections',
     moduleObjective: 'Test REST APIs manually and with automated assertions',
@@ -161,3 +161,4 @@ export const crashInterviewQaCourses: Course[] = [
     ],
   },
 ]
+

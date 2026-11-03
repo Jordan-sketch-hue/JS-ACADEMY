@@ -3,7 +3,7 @@
 export const crashInterviewFrontendCourses: Course[] = [
   {
     id: 'cc-interview-frontend-1',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'HTML & CSS Fundamentals Review',
     subtitle: 'Box model, specificity, flexbox, grid',
     moduleObjective: 'Recall and explain core HTML/CSS concepts with confidence',
@@ -32,7 +32,7 @@ export const crashInterviewFrontendCourses: Course[] = [
   },
   {
     id: 'cc-interview-frontend-2',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'JavaScript Core Concepts',
     subtitle: 'Closures, hoisting, event loop, promises',
     moduleObjective: 'Explain JavaScript runtime behaviour clearly under interview pressure',
@@ -61,7 +61,7 @@ export const crashInterviewFrontendCourses: Course[] = [
   },
   {
     id: 'cc-interview-frontend-3',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'React Deep Dive',
     subtitle: 'Hooks, reconciliation, performance',
     moduleObjective: 'Explain React internals and optimisation patterns',
@@ -90,7 +90,7 @@ export const crashInterviewFrontendCourses: Course[] = [
   },
   {
     id: 'cc-interview-frontend-4',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'TypeScript for Frontend',
     subtitle: 'Generics, utility types, discriminated unions',
     moduleObjective: 'Use TypeScript confidently in whiteboard and take-home challenges',
@@ -119,7 +119,7 @@ export const crashInterviewFrontendCourses: Course[] = [
   },
   {
     id: 'cc-interview-frontend-5',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'Browser Performance & Web Vitals',
     subtitle: 'LCP, FID, CLS, critical render path',
     moduleObjective: 'Discuss Web Vitals and performance optimisation strategies',
@@ -148,7 +148,7 @@ export const crashInterviewFrontendCourses: Course[] = [
   },
   {
     id: 'cc-interview-frontend-6',
-    track: 'Interview Prep',
+    track: 'crash',
     title: 'System Design for Frontend',
     subtitle: 'Component architecture, state management, scalability',
     moduleObjective: 'Structure a scalable frontend system from scratch in an interview',
@@ -176,3 +176,4 @@ export const crashInterviewFrontendCourses: Course[] = [
     ],
   },
 ]
+
