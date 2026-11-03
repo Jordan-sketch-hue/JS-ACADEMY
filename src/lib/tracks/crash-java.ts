@@ -1782,7 +1782,7 @@ fun String.isPalindrome(): Boolean = this == this.reversed()
 
 // Add a toCurrency() to Double
 fun Double.toCurrency(symbol: String = "$"): String =
-    "$symbol\${"%.2f".format(this)}"
+    "$symbol[formatted]"
 
 // Extension on a data class
 fun Product.isExpensive(): Boolean = price > 500.0
@@ -1822,7 +1822,7 @@ fun dayType(day: String): String = when (day) {
 fun describe(obj: Any): String = when (obj) {
     is String -> "String of length \${obj.length}"  // obj is auto-cast to String
     is Int    -> "Integer: \$obj"
-    is Double -> "Double: \\${"%.2f".format(obj)}"
+    is Double -> "Double: (formatted)"
     is List<*> -> "List with \${obj.size} elements"
     else      -> "Unknown: \${obj::class.simpleName}"
 }
@@ -1873,7 +1873,7 @@ val electronicNames = products
 println(electronicNames)  // [Laptop, Monitor]
 
 val avgPrice = products.map { it.price }.average()
-println("Avg: \\${"%.2f".format(avgPrice)}")
+println("Avg: (formatted)")
 \`\`\``,
     quiz: [
       { q: 'What is the difference between val and var in Kotlin?', options: ['val is public, var is private', 'val is immutable (cannot be reassigned), var is mutable', 'val is for value types, var is for reference types', 'They are identical â€” val is just a convention'], correct: 1, explanation: 'val declares an immutable reference (equivalent to Java\'s final). Once assigned, it cannot point to a different object. var is mutable and can be reassigned. Always prefer val â€” it communicates intent and prevents accidental mutation.' },
