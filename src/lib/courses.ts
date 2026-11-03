@@ -272,6 +272,9 @@ import { crashCppCourses } from './tracks/crash-cpp'
 import { crashJavaCourses } from './tracks/crash-java'
 import { crashSwiftCourses } from './tracks/crash-swift'
 import { crashRCourses } from './tracks/crash-r'
+// Finance & Bookkeeping crash courses
+import { crashBookkeepingCourses } from './tracks/crash-bookkeeping'
+import { crashQuickbooksCourses } from './tracks/crash-quickbooks'
 // Degree add-on crash courses
 import { crashMarketingDegreeCourses } from './tracks/crash-marketing-degree'
 import { crashCsDegreeCourses } from './tracks/crash-cs-degree'
@@ -394,6 +397,9 @@ export const COURSES: Course[] = [
   ...crashJavaCourses,
   ...crashSwiftCourses,
   ...crashRCourses,
+  // Finance & Bookkeeping
+  ...crashBookkeepingCourses,
+  ...crashQuickbooksCourses,
   // Degree add-ons
   ...crashMarketingDegreeCourses,
   ...crashCsDegreeCourses,
