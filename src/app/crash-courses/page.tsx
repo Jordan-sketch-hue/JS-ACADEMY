@@ -32,6 +32,18 @@ const LEARNING_PATH: PathSection[] = [
     courses: ['cc-restapi', 'cc-postgres', 'cc-supabase', 'cc-payload'],
   },
   {
+    label: 'Cloud & Infrastructure',
+    sublabel: 'AWS from first principles â€” the cloud mental model every engineer needs',
+    color: '#b45309',
+    courses: ['cc-aws'],
+  },
+  {
+    label: 'Ship It',
+    sublabel: 'After the web dev stack â€” wire everything together and deploy to production',
+    color: '#0f172a',
+    courses: ['cc-ship-it'],
+  },
+  {
     label: 'Programming Languages',
     sublabel: 'Python first â€” highest ROI for data, AI, and automation',
     color: '#b45309',
@@ -222,4 +234,5 @@ export default function CrashCoursesPage() {
     </Shell>
   )
 }
+
 

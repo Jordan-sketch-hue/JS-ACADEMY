@@ -1,4 +1,4 @@
-export type Level = 'Basic' | 'Masters' | 'PhD' | 'Next-Gen AI'
+﻿export type Level = 'Basic' | 'Masters' | 'PhD' | 'Next-Gen AI'
 export type Track = 'marketing' | 'tech' | 'trading' | 'business' | 'design' | 'mindset' | 'creative' | 'culture' | 'knowledge' | 'future' | 'psychology' | 'higher' | 'language' | 'techco' | 'mktco' | 'gamedev' | 'crash' | 'terms' | 'cs-foundations' | 'software-eng' | 'networks-os' | 'consumer-psych' | 'marketing-science' | 'brand-strategy' | 'hci' | 'product-mgmt' | 'sales-mgmt'
 
 export interface QuizQuestion {
@@ -51,21 +51,21 @@ export const TRACKS: Record<Track, { label: string; color: string; bg: string; d
     color: '#b8902a',
     bg: '#fdf0d0',
     description: 'Cognitive biases, motivation, persuasion science, qualitative & quantitative research methods',
-    completionOutcome: "You'll understand why consumers actually make decisions — the biases, emotions, social forces, and unconscious processes behind every purchase — and apply that knowledge to research, messaging, and strategy.",
+    completionOutcome: "You'll understand why consumers actually make decisions â€” the biases, emotions, social forces, and unconscious processes behind every purchase â€” and apply that knowledge to research, messaging, and strategy.",
   },
   'marketing-science': {
     label: 'Marketing Science',
     color: '#c4952a',
     bg: '#fdf2d8',
     description: 'Analytics, pricing, MMM, CLV modeling, CRO, PLG, email science & ROI frameworks',
-    completionOutcome: "You'll approach marketing as a science — measuring, modeling, and optimizing with the rigor of a data scientist — from attribution and pricing strategy to CLV modeling and budget allocation.",
+    completionOutcome: "You'll approach marketing as a science â€” measuring, modeling, and optimizing with the rigor of a data scientist â€” from attribution and pricing strategy to CLV modeling and budget allocation.",
   },
   'brand-strategy': {
     label: 'Brand Strategy',
     color: '#a87a20',
     bg: '#fdefc8',
     description: 'Brand equity, positioning, identity systems, architecture, global strategy & crisis management',
-    completionOutcome: "You'll build and manage brands like a senior brand strategist — positioning for competitive advantage, building identity systems that scale, managing equity across markets and over time, and connecting brand to financial outcomes.",
+    completionOutcome: "You'll build and manage brands like a senior brand strategist â€” positioning for competitive advantage, building identity systems that scale, managing equity across markets and over time, and connecting brand to financial outcomes.",
   },
   tech: {
     label: 'Technology',
@@ -79,21 +79,21 @@ export const TRACKS: Record<Track, { label: string; color: string; bg: string; d
     color: '#1a5fa8',
     bg: '#deeaf8',
     description: 'Algorithms, data structures, discrete math, OS theory, compilers & CS fundamentals',
-    completionOutcome: "You'll have the theoretical computer science foundation that underpins everything you build — algorithms, complexity, systems theory, and the mental models that separate engineers who understand computing from those who only use tools.",
+    completionOutcome: "You'll have the theoretical computer science foundation that underpins everything you build â€” algorithms, complexity, systems theory, and the mental models that separate engineers who understand computing from those who only use tools.",
   },
   'software-eng': {
     label: 'Software Engineering',
     color: '#1e6bb5',
     bg: '#e2edf9',
     description: 'SOLID principles, design patterns, clean code, testing, architecture & engineering culture',
-    completionOutcome: "You'll write and direct code with professional discipline — SOLID principles, design patterns, meaningful tests, clean architecture, and the engineering culture practices that separate high-performing teams from chaotic ones.",
+    completionOutcome: "You'll write and direct code with professional discipline â€” SOLID principles, design patterns, meaningful tests, clean architecture, and the engineering culture practices that separate high-performing teams from chaotic ones.",
   },
   'networks-os': {
     label: 'Networks & OS',
     color: '#2060a0',
     bg: '#dce8f6',
     description: 'TCP/IP, OS internals, Linux, cloud infrastructure, containers, SRE & systems engineering',
-    completionOutcome: "You'll understand what actually happens beneath your application — the OS scheduling your threads, the TCP handshakes carrying your data, the Linux kernel you deploy on, and the reliability engineering practices that keep production alive.",
+    completionOutcome: "You'll understand what actually happens beneath your application â€” the OS scheduling your threads, the TCP handshakes carrying your data, the Linux kernel you deploy on, and the reliability engineering practices that keep production alive.",
   },
   trading: {
     label: 'Trading',
@@ -127,35 +127,35 @@ export const TRACKS: Record<Track, { label: string; color: string; bg: string; d
     label: 'Creative',
     color: '#b5451b',
     bg: '#fdf0ea',
-    description: 'Photography, videography, editing Ã¢â‚¬â€ vocabulary & direction skills to brief creatives like a pro',
-    completionOutcome: "You'll speak the language of photographers, videographers, and editors fluently Ã¢â‚¬â€ able to direct shoots, evaluate creative work, and brief a production team without needing to hold the camera yourself.",
+    description: 'Photography, videography, editing ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â vocabulary & direction skills to brief creatives like a pro',
+    completionOutcome: "You'll speak the language of photographers, videographers, and editors fluently ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â able to direct shoots, evaluate creative work, and brief a production team without needing to hold the camera yourself.",
   },
   culture: {
     label: 'Cross Cultures',
     color: '#1a7a6e',
     bg: '#e6f5f3',
     description: 'Cultural intelligence, global communication styles & navigating diverse environments',
-    completionOutcome: "You'll navigate global business rooms with cultural fluency Ã¢â‚¬â€ reading unspoken rules, adjusting your register by context, and building trust across the cultural fault lines that derail most deals.",
+    completionOutcome: "You'll navigate global business rooms with cultural fluency ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â reading unspoken rules, adjusting your register by context, and building trust across the cultural fault lines that derail most deals.",
   },
   knowledge: {
     label: 'Need to Know',
     color: '#6b3fa0',
     bg: '#f0eafd',
-    description: 'Essential concepts across law, finance, science, psychology & the world Ã¢â‚¬â€ the things sharp people just know',
-    completionOutcome: "You'll have the cross-domain literacy that distinguishes intellectually sovereign people Ã¢â‚¬â€ able to hold your own in rooms about law, economics, geopolitics, science, and markets without bluffing.",
+    description: 'Essential concepts across law, finance, science, psychology & the world ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â the things sharp people just know',
+    completionOutcome: "You'll have the cross-domain literacy that distinguishes intellectually sovereign people ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â able to hold your own in rooms about law, economics, geopolitics, science, and markets without bluffing.",
   },
   future: {
     label: 'Future Systems',
     color: '#2456c4',
     bg: '#e8eefb',
     description: 'Law-making, lobbying, globalization, AI across every field & aligning with the tech-driven future',
-    completionOutcome: "You'll understand the macro forces reshaping every industry Ã¢â‚¬â€ and be positioned to move with them rather than be displaced by them.",
+    completionOutcome: "You'll understand the macro forces reshaping every industry ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â and be positioned to move with them rather than be displaced by them.",
   },
   psychology: {
     label: 'Psychology',
     color: '#b02a4c',
     bg: '#fdeaf0',
-    description: 'How minds work Ã¢â‚¬â€ and how to recognise & defend against psychopaths, manipulators & toxic people',
+    description: 'How minds work ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â and how to recognise & defend against psychopaths, manipulators & toxic people',
     completionOutcome: "You'll understand the architecture of the human mind, recognise manipulation in real-time, identify dark triad personalities before they cause damage, and build genuine psychological resilience.",
   },
   higher: {
@@ -163,70 +163,70 @@ export const TRACKS: Record<Track, { label: string; color: string; bg: string; d
     color: '#7c3aed',
     bg: '#f3eeff',
     description: 'Self-actualisation, consciousness, mysticism & the inner architecture of a life lived at full potential',
-    completionOutcome: "You'll have a working inner framework Ã¢â‚¬â€ drawn from philosophy, psychology, and contemplative tradition Ã¢â‚¬â€ for living with purpose, meeting difficulty with equanimity, and building a life that means something.",
+    completionOutcome: "You'll have a working inner framework ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â drawn from philosophy, psychology, and contemplative tradition ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â for living with purpose, meeting difficulty with equanimity, and building a life that means something.",
   },
   language: {
     label: 'Language Lab',
     color: '#d4376e',
     bg: '#fde8ef',
-    description: 'Mandarin, Spanish, French, German, Russian, Dutch & more Ã¢â‚¬â€ Basic to PhD with Azure Neural voice coaching',
-    completionOutcome: "You'll have foundational to advanced command of your chosen language Ã¢â‚¬â€ with real pronunciation coaching, cultural context, and practical conversation ability that extends beyond the classroom.",
+    description: 'Mandarin, Spanish, French, German, Russian, Dutch & more ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Basic to PhD with Azure Neural voice coaching',
+    completionOutcome: "You'll have foundational to advanced command of your chosen language ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â with real pronunciation coaching, cultural context, and practical conversation ability that extends beyond the classroom.",
   },
   techco: {
     label: 'Run Your Tech Co.',
     color: '#0f7490',
     bg: '#e6f6fb',
-    description: 'Product, engineering, hiring, infra, pricing & scaling Ã¢â‚¬â€ everything you need to actually operate a technology company',
-    completionOutcome: "You'll have the operational, strategic, and technical knowledge to run a technology company without being dependent on advisors for every decision Ã¢â‚¬â€ from product roadmap to dev hiring to infrastructure to profitable scaling.",
+    description: 'Product, engineering, hiring, infra, pricing & scaling ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â everything you need to actually operate a technology company',
+    completionOutcome: "You'll have the operational, strategic, and technical knowledge to run a technology company without being dependent on advisors for every decision ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â from product roadmap to dev hiring to infrastructure to profitable scaling.",
   },
   mktco: {
     label: 'Run Your Marketing Co.',
     color: '#7b2fa0',
     bg: '#f4eafd',
     description: 'Client acquisition, delivery, team structure, pricing, retention & scaling a marketing agency or consultancy',
-    completionOutcome: "You'll know how to price, acquire, deliver, retain, and scale a marketing company Ã¢â‚¬â€ from your first retainer client to a multi-brand agency with systematised delivery and a team that runs without you in every meeting.",
+    completionOutcome: "You'll know how to price, acquire, deliver, retain, and scale a marketing company ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â from your first retainer client to a multi-brand agency with systematised delivery and a team that runs without you in every meeting.",
   },
   gamedev: {
     label: 'Game Design & Dev',
     color: '#00bcd4',
     bg: '#e0f7fa',
     description: 'Brain-mapped game design, POV mechanics, narrative, reward systems, immersive experience & building with Phaser 3',
-    completionOutcome: "You'll understand how the human brain responds to games at a neurological level, design experiences mapped to specific emotional needs, build compelling narrative and reward systems, and ship a fully playable 2D game using modern web tools Ã¢â‚¬â€ with audio, procedural generation, and no external assets.",
+    completionOutcome: "You'll understand how the human brain responds to games at a neurological level, design experiences mapped to specific emotional needs, build compelling narrative and reward systems, and ship a fully playable 2D game using modern web tools ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â with audio, procedural generation, and no external assets.",
   },
   crash: {
     label: 'Crash Courses',
     color: '#f59e0b',
     bg: '#fffbeb',
-    description: 'Sprint-format mastery â€” 8 focused modules per language. JavaScript, HTML/CSS, TypeScript, React, Next.js, Tailwind, Supabase, PostgreSQL, REST APIs, Payload CMS.',
-    completionOutcome: "You'll have sprint-certified mastery across ten core full-stack languages â€” each backed by 8 modules, a course objective, and a verifiable certification.",
+    description: 'Sprint-format mastery Ã¢â‚¬â€ 8 focused modules per language. JavaScript, HTML/CSS, TypeScript, React, Next.js, Tailwind, Supabase, PostgreSQL, REST APIs, Payload CMS.',
+    completionOutcome: "You'll have sprint-certified mastery across ten core full-stack languages Ã¢â‚¬â€ each backed by 8 modules, a course objective, and a verifiable certification.",
   },
   terms: {
     label: 'Common Terms',
     color: '#0f172a',
     bg: '#f1f5f9',
-    description: 'The vocabulary every operator, founder, and creator needs — decoded without the fluff',
-    completionOutcome: "You'll command 200+ essential business, tech, marketing, finance, legal, ops, creative, AI, and global commerce terms — and recognise the jargon traps that make smart people sound confused.",
+    description: 'The vocabulary every operator, founder, and creator needs â€” decoded without the fluff',
+    completionOutcome: "You'll command 200+ essential business, tech, marketing, finance, legal, ops, creative, AI, and global commerce terms â€” and recognise the jargon traps that make smart people sound confused.",
   },
   hci: {
     label: 'Human-Computer Interaction',
     color: '#6d28d9',
     bg: '#ede9fe',
     description: 'User research, usability, cognitive models, accessibility, interaction design & HCI theory',
-    completionOutcome: "You'll design systems that match how people actually think and behave — grounded in cognitive science, usability research, and interaction design principles that separate frustrating products from exceptional ones.",
+    completionOutcome: "You'll design systems that match how people actually think and behave â€” grounded in cognitive science, usability research, and interaction design principles that separate frustrating products from exceptional ones.",
   },
   'product-mgmt': {
     label: 'Product Management',
     color: '#0891b2',
     bg: '#e0f2fe',
     description: 'Discovery, strategy, roadmapping, PMF, requirements, prioritisation, GTM & product leadership',
-    completionOutcome: "You'll operate as a senior product manager — leading discovery, defining strategy, setting roadmaps, working with engineering, and measuring product success with the rigour of a principal PM at a growth-stage company.",
+    completionOutcome: "You'll operate as a senior product manager â€” leading discovery, defining strategy, setting roadmaps, working with engineering, and measuring product success with the rigour of a principal PM at a growth-stage company.",
   },
   'sales-mgmt': {
     label: 'Sales Management',
     color: '#b45309',
     bg: '#fef3c7',
     description: 'Sales system design, buyer psychology, prospecting, discovery, closing, CRM, team structure, ABM, RevOps & sales culture',
-    completionOutcome: "You'll design and operate a revenue system — not just sell — managing pipeline, coaching a team, forecasting accurately, building key account relationships, and creating the culture where great salespeople become exceptional ones.",
+    completionOutcome: "You'll design and operate a revenue system â€” not just sell â€” managing pipeline, coaching a team, forecasting accurately, building key account relationships, and creating the culture where great salespeople become exceptional ones.",
   },
 }
 
@@ -264,6 +264,9 @@ import { languageCoursesFull } from './tracks/language'
 import { hciCourses } from './tracks/hci'
 import { pmCourses } from './tracks/product-mgmt'
 import { salesCourses } from './tracks/sales-mgmt'
+// Cloud & DevOps crash courses
+import { crashAwsCourses } from './tracks/crash-aws'
+import { crashShipItCourses } from './tracks/crash-ship-it'
 // Language crash courses
 import { crashPythonCourses } from './tracks/crash-python'
 import { crashGoCourses } from './tracks/crash-go'
@@ -290,8 +293,8 @@ const languageCourses: Course[] = [
   {
     id: 'lang-mon',
     track: 'language',
-    title: 'Language Lab Ã¢â‚¬â€ Romance Languages',
-    subtitle: 'Spanish Ã‚Â· French Ã‚Â· Portuguese Ã‚Â· Italian Ã¢â‚¬â€ vocabulary, drills & Azure Neural pronunciation',
+    title: 'Language Lab ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Romance Languages',
+    subtitle: 'Spanish Ãƒâ€šÃ‚Â· French Ãƒâ€šÃ‚Â· Portuguese Ãƒâ€šÃ‚Â· Italian ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â vocabulary, drills & Azure Neural pronunciation',
     level: 'Basic',
     xp: 50,
     duration: 25,
@@ -304,8 +307,8 @@ const languageCourses: Course[] = [
   {
     id: 'lang-tue',
     track: 'language',
-    title: 'Language Lab Ã¢â‚¬â€ Asian Languages',
-    subtitle: 'Mandarin Ã‚Â· Japanese Ã‚Â· Korean Ã‚Â· Hindi Ã¢â‚¬â€ tones, scripts & character drills',
+    title: 'Language Lab ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Asian Languages',
+    subtitle: 'Mandarin Ãƒâ€šÃ‚Â· Japanese Ãƒâ€šÃ‚Â· Korean Ãƒâ€šÃ‚Â· Hindi ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â tones, scripts & character drills',
     level: 'Basic',
     xp: 50,
     duration: 25,
@@ -318,8 +321,8 @@ const languageCourses: Course[] = [
   {
     id: 'lang-wed',
     track: 'language',
-    title: 'Language Lab Ã¢â‚¬â€ Germanic & Slavic',
-    subtitle: 'German Ã‚Â· Dutch Ã‚Â· Russian Ã‚Â· Polish Ã¢â‚¬â€ grammar patterns & pronunciation coaching',
+    title: 'Language Lab ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Germanic & Slavic',
+    subtitle: 'German Ãƒâ€šÃ‚Â· Dutch Ãƒâ€šÃ‚Â· Russian Ãƒâ€šÃ‚Â· Polish ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â grammar patterns & pronunciation coaching',
     level: 'Basic',
     xp: 50,
     duration: 25,
@@ -332,8 +335,8 @@ const languageCourses: Course[] = [
   {
     id: 'lang-thu',
     track: 'language',
-    title: 'Language Lab Ã¢â‚¬â€ Afro-Caribbean & Semitic',
-    subtitle: 'Swahili Ã‚Â· Arabic Ã‚Â· Patois Ã‚Â· Haitian Creole Ã¢â‚¬â€ cultural context & oral fluency',
+    title: 'Language Lab ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Afro-Caribbean & Semitic',
+    subtitle: 'Swahili Ãƒâ€šÃ‚Â· Arabic Ãƒâ€šÃ‚Â· Patois Ãƒâ€šÃ‚Â· Haitian Creole ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â cultural context & oral fluency',
     level: 'Basic',
     xp: 50,
     duration: 25,
@@ -346,8 +349,8 @@ const languageCourses: Course[] = [
   {
     id: 'lang-gateway',
     track: 'language',
-    title: 'Language Lab Ã¢â‚¬â€ Full Session (All 14)',
-    subtitle: 'Mandarin, Spanish, French, German, Russian, Dutch, Japanese, Arabic, Portuguese, Italian, Korean, Hindi, Swahili, English Ã¢â‚¬â€ comprehensive review',
+    title: 'Language Lab ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â Full Session (All 14)',
+    subtitle: 'Mandarin, Spanish, French, German, Russian, Dutch, Japanese, Arabic, Portuguese, Italian, Korean, Hindi, Swahili, English ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â comprehensive review',
     level: 'Basic',
     xp: 80,
     duration: 30,
@@ -359,7 +362,7 @@ const languageCourses: Course[] = [
   },
 ]
 
-// Merged from all track files Ã¢â‚¬â€ old inline COURSES removed
+// Merged from all track files ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Â old inline COURSES removed
 export const COURSES: Course[] = [
   ...marketingCourses,
   ...cpsCourses,
@@ -390,6 +393,8 @@ export const COURSES: Course[] = [
   ...pmCourses,
   ...salesCourses,
   // Language crash courses
+  ...crashAwsCourses,
+  ...crashShipItCourses,
   ...crashPythonCourses,
   ...crashGoCourses,
   ...crashRustCourses,
@@ -428,3 +433,4 @@ export function getCoursesByTrack(track: Track): Course[] {
 export function getCourseByModule(track: Track, module: number): Course | undefined {
   return COURSES.find(c => c.track === track && c.module === module)
 }
+
