@@ -1,6 +1,6 @@
 import type { Course } from '../courses'
 
-const CC_BK_OBJ = 'Master the core skills of a professional bookkeeper â€” financial records, QuickBooks, bank reconciliation, AP/AR, month-end close, financial statements, and AI-powered workflows â€” so you can land and excel at a remote bookkeeping role.'
+const CC_BK_OBJ = 'Master the core skills of a professional bookkeeper -- financial records, QuickBooks, bank reconciliation, AP/AR, month-end close, financial statements, and AI-powered workflows -- so you can land and excel at a remote bookkeeping role.'
 
 export const crashBookkeepingCourses: Course[] = [
   {
@@ -10,7 +10,7 @@ export const crashBookkeepingCourses: Course[] = [
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
     xp: 150, duration: 14, module: 1, certArea: 'Accounting & Bookkeeping',
     keyTerms: [
-      { term: 'Double-Entry Bookkeeping', definition: 'Every transaction affects at least two accounts â€” one debit and one credit of equal amounts. Assets = Liabilities + Equity must always balance.' },
+      { term: 'Double-Entry Bookkeeping', definition: 'Every transaction affects at least two accounts -- one debit and one credit of equal amounts. Assets = Liabilities + Equity must always balance.' },
       { term: 'Chart of Accounts (COA)', definition: 'A numbered list of all accounts: Assets (1xxx), Liabilities (2xxx), Equity (3xxx), Revenue (4xxx), Expenses (5xxx).' },
       { term: 'Debit', definition: 'Left side of a ledger entry. Increases assets and expenses. Decreases liabilities, equity, and revenue.' },
       { term: 'Credit', definition: 'Right side of a ledger entry. Increases liabilities, equity, and revenue. Decreases assets and expenses.' },
@@ -33,27 +33,27 @@ Every transaction keeps this balanced. Assets = what the business owns. Liabilit
 
 ### Double-Entry System
 
-Every transaction touches at least two accounts â€” equal debits and credits.
+Every transaction touches at least two accounts -- equal debits and credits.
 
 | Transaction | Debit | Credit |
 |-------------|-------|--------|
-| Client pays $500 invoice | Cash +$500 | Accounts Receivable âˆ’$500 |
-| Pay $200 internet bill | Internet Expense +$200 | Cash âˆ’$200 |
+| Client pays $500 invoice | Cash +$500 | Accounts Receivable --$500 |
+| Pay $200 internet bill | Internet Expense +$200 | Cash --$200 |
 | Owner invests $10,000 | Cash +$10,000 | Owner's Equity +$10,000 |
 | Buy $3,000 laptop on credit | Equipment +$3,000 | Accounts Payable +$3,000 |
 
-**Memory trick:** DEAL â€” Debits increase: **D**rawings, **E**xpenses, **A**ssets, **L**osses. Credits increase: Liabilities, Revenue, Equity, Gains.
+**Memory trick:** DEAL -- Debits increase: **D**rawings, **E**xpenses, **A**ssets, **L**osses. Credits increase: Liabilities, Revenue, Equity, Gains.
 
 ---
 
 ### Chart of Accounts Structure
 
 \`\`\`
-1000â€“1999  Assets         (Cash, AR, Equipment)
-2000â€“2999  Liabilities    (AP, Credit Cards, Loans)
-3000â€“3999  Equity         (Owner's Capital, Retained Earnings)
-4000â€“4999  Revenue        (Service Revenue, Product Sales)
-5000â€“5999  Expenses       (Rent, Utilities, Payroll, Software)
+1000--1999  Assets         (Cash, AR, Equipment)
+2000--2999  Liabilities    (AP, Credit Cards, Loans)
+3000--3999  Equity         (Owner's Capital, Retained Earnings)
+4000--4999  Revenue        (Service Revenue, Product Sales)
+5000--5999  Expenses       (Rent, Utilities, Payroll, Software)
 \`\`\`
 
 In QuickBooks: set this up once under **Chart of Accounts**. Every transaction maps here.
@@ -93,7 +93,7 @@ In QuickBooks, recording expenses or invoices creates journal entries automatica
 | Accounts Payable | | $1,200 |
 | Revenue | | $12,000 |
 | Expenses | $1,500 | |
-| **Total** | **$13,200** | **$13,200** âœ“ |
+| **Total** | **$13,200** | **$13,200** -- |
 
 Unequal totals = a posting error. Find it before producing financial statements.
 
@@ -104,19 +104,19 @@ Unequal totals = a posting error. Find it before producing financial statements.
 - Never discuss client financials outside of work
 - Use strong, unique passwords for every accounting system
 - Never store client data on personal devices without encryption
-- If you find irregularities, report to your supervisor â€” not to third parties`,
+- If you find irregularities, report to your supervisor -- not to third parties`,
     quiz: [
       { q: 'A client pays a $1,000 invoice. Which accounts are affected?', options: ['Debit Cash, Credit Accounts Receivable', 'Debit Accounts Receivable, Credit Cash', 'Debit Revenue, Credit Cash', 'Debit Cash, Credit Revenue'], correct: 0, explanation: 'Cash increases (debit) and the outstanding receivable is cleared (credit). Revenue was already recorded when the invoice was created.' },
-      { q: 'Under accrual accounting, when is revenue recognized?', options: ['When cash is received', 'When the invoice is sent / service is delivered', 'At the end of the fiscal year', 'When the client signs the contract'], correct: 1, explanation: 'Accrual accounting records revenue when earned â€” when the service is delivered â€” regardless of when payment arrives.' },
-      { q: 'The accounting equation is:', options: ['Assets = Revenue âˆ’ Expenses', 'Assets = Liabilities + Equity', 'Cash = Profit âˆ’ Liabilities', 'Revenue = Assets + Equity'], correct: 1, explanation: 'Assets = Liabilities + Equity is the foundational equation. Every transaction keeps this balanced.' },
-      { q: 'What does a trial balance prove?', options: ['The business is profitable', 'Total debits equal total credits', 'All accounts are reconciled', 'There are no fraudulent transactions'], correct: 1, explanation: 'A trial balance confirms mathematical balance â€” debits equal credits. It does not detect all errors but is the first accuracy check.' },
+      { q: 'Under accrual accounting, when is revenue recognized?', options: ['When cash is received', 'When the invoice is sent / service is delivered', 'At the end of the fiscal year', 'When the client signs the contract'], correct: 1, explanation: 'Accrual accounting records revenue when earned -- when the service is delivered -- regardless of when payment arrives.' },
+      { q: 'The accounting equation is:', options: ['Assets = Revenue -- Expenses', 'Assets = Liabilities + Equity', 'Cash = Profit -- Liabilities', 'Revenue = Assets + Equity'], correct: 1, explanation: 'Assets = Liabilities + Equity is the foundational equation. Every transaction keeps this balanced.' },
+      { q: 'What does a trial balance prove?', options: ['The business is profitable', 'Total debits equal total credits', 'All accounts are reconciled', 'There are no fraudulent transactions'], correct: 1, explanation: 'A trial balance confirms mathematical balance -- debits equal credits. It does not detect all errors but is the first accuracy check.' },
       { q: 'Which account type increases with a DEBIT?', options: ['Revenue', 'Liabilities', 'Equity', 'Expenses'], correct: 3, explanation: 'Expenses increase with debits (DEAL rule). Revenue, liabilities, and equity increase with credits.' },
     ],
   },
   {
     id: 'cc-bk-m02', track: 'crash', title: 'Accounts Payable (AP)',
     subtitle: 'Manage vendor bills, payment cycles, and ensure the business pays the right people the right amounts on time.',
-    moduleObjective: 'Process a full AP cycle â€” receive bill, verify, post, schedule payment, reconcile â€” without errors.',
+    moduleObjective: 'Process a full AP cycle -- receive bill, verify, post, schedule payment, reconcile -- without errors.',
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
     xp: 150, duration: 12, module: 2, certArea: 'Accounting & Bookkeeping',
     keyTerms: [
@@ -124,7 +124,7 @@ Unequal totals = a posting error. Find it before producing financial statements.
       { term: 'Purchase Order (PO)', definition: 'Document sent to a vendor before delivery. Specifies quantities, prices, terms. Used to verify bills against what was ordered.' },
       { term: '3-Way Match', definition: 'Comparing the PO, delivery receipt, and vendor invoice to ensure all three agree before approving payment.' },
       { term: 'Payment Terms', definition: 'Net 30 = pay within 30 days. 2/10 Net 30 = 2% discount if paid within 10 days, otherwise due in 30.' },
-      { term: 'AP Aging Report', definition: 'Shows unpaid bills by age: Current, 1â€“30 days, 31â€“60 days, 61â€“90 days, 90+ days.' },
+      { term: 'AP Aging Report', definition: 'Shows unpaid bills by age: Current, 1--30 days, 31--60 days, 61--90 days, 90+ days.' },
       { term: 'ACH Payment', definition: 'Electronic bank-to-bank transfer. Cheaper and faster than paper checks for recurring vendor payments.' },
       { term: 'Duplicate Payment Risk', definition: 'Paying the same invoice twice. Prevented by checking invoice numbers before processing.' },
     ],
@@ -154,7 +154,7 @@ Unequal totals = a posting error. Find it before producing financial statements.
 | Delivery Receipt | Goods/services were actually received |
 | Vendor Invoice | Amount matches what was ordered and received |
 
-If any of the three don't match â†’ **hold the payment** and flag for review.
+If any of the three don't match ?*' **hold the payment** and flag for review.
 
 ---
 
@@ -192,10 +192,10 @@ Before processing any payment:
 
 **Pay:** + New > Pay Bills > Check the bill > Select payment account > Save`,
     quiz: [
-      { q: 'What is the 3-way match in AP?', options: ['Matching date, amount, and vendor', 'Matching PO, delivery receipt, and vendor invoice', 'Matching journal entry, trial balance, and bank statement', 'Matching check number, memo, and payee'], correct: 1, explanation: 'The 3-way match: (1) PO â€” was it authorized? (2) Delivery receipt â€” was it received? (3) Invoice â€” does the amount match? All three must agree.' },
+      { q: 'What is the 3-way match in AP?', options: ['Matching date, amount, and vendor', 'Matching PO, delivery receipt, and vendor invoice', 'Matching journal entry, trial balance, and bank statement', 'Matching check number, memo, and payee'], correct: 1, explanation: 'The 3-way match: (1) PO -- was it authorized? (2) Delivery receipt -- was it received? (3) Invoice -- does the amount match? All three must agree.' },
       { q: 'Net 30 payment terms mean:', options: ['Pay within 30 minutes', 'Pay 30 days before the invoice date', 'Pay within 30 days of the invoice date', 'Pay in 30 installments'], correct: 2, explanation: 'Net 30 means full payment is due within 30 calendar days from the invoice date.' },
       { q: 'An invoice is for $500 but the PO shows $450. What do you do?', options: ['Pay $500', 'Pay $450 and ignore it', 'Hold payment and contact the vendor', 'Split and pay $475'], correct: 2, explanation: 'Any discrepancy must be resolved before payment. Hold the invoice and contact the vendor or supervisor.' },
-      { q: 'An AP Aging Report categorizes bills by:', options: ['Vendor alphabetically', 'Payment method', 'How long they have been outstanding', 'Dollar amount'], correct: 2, explanation: 'AP Aging shows bills by age: Current, 1â€“30, 31â€“60, 61â€“90, 90+ days. Bills past 60 days need immediate attention.' },
+      { q: 'An AP Aging Report categorizes bills by:', options: ['Vendor alphabetically', 'Payment method', 'How long they have been outstanding', 'Dollar amount'], correct: 2, explanation: 'AP Aging shows bills by age: Current, 1--30, 31--60, 61--90, 90+ days. Bills past 60 days need immediate attention.' },
       { q: 'Before entering a new bill in QuickBooks, you should:', options: ['Call the vendor to confirm', 'Search the invoice number to prevent duplicates', 'Print and file it first', 'Create a new vendor account'], correct: 1, explanation: 'Always search the invoice number first. Duplicate invoice numbers = duplicate payments.' },
     ],
   },
@@ -208,10 +208,10 @@ Before processing any payment:
     keyTerms: [
       { term: 'Accounts Receivable (AR)', definition: 'Money owed to the business by customers for services delivered but not yet paid. A current asset on the Balance Sheet.' },
       { term: 'Invoice', definition: 'Document sent to a customer requesting payment. Must include: invoice number, date, due date, description, amount, payment instructions.' },
-      { term: 'AR Aging Report', definition: 'Lists outstanding customer invoices by age: Current, 1â€“30, 31â€“60, 61â€“90, 90+ days overdue.' },
+      { term: 'AR Aging Report', definition: 'Lists outstanding customer invoices by age: Current, 1--30, 31--60, 61--90, 90+ days overdue.' },
       { term: 'Bad Debt', definition: 'A receivable unlikely to be collected. Written off as an expense (Dr. Bad Debt Expense, Cr. Accounts Receivable).' },
       { term: 'Cash Receipt', definition: 'The record of payment received from a customer. Apply it to the outstanding invoice in QuickBooks.' },
-      { term: 'Credit Memo', definition: 'Issued to reduce what a customer owes â€” for returns, overbilling, or adjustments.' },
+      { term: 'Credit Memo', definition: 'Issued to reduce what a customer owes -- for returns, overbilling, or adjustments.' },
       { term: 'Unapplied Payment', definition: 'A payment received but not matched to any invoice. Must be applied before closing the period.' },
     ],
     content: `## Accounts Receivable (AR)
@@ -247,10 +247,10 @@ Before processing any payment:
 
 | Days Overdue | Action |
 |-------------|--------|
-| 1â€“7 days | Friendly reminder email |
-| 8â€“15 days | Phone call + email |
-| 16â€“30 days | Firm written notice |
-| 31â€“60 days | Escalate to management |
+| 1--7 days | Friendly reminder email |
+| 8--15 days | Phone call + email |
+| 16--30 days | Firm written notice |
+| 31--60 days | Escalate to management |
 | 60+ days | Consider write-off or collections |
 
 ---
@@ -275,18 +275,18 @@ Always apply payments to specific invoices. Unapplied cash creates mismatches th
 **Bad Debt Write-Off** (90+ days, uncollectable):
 Credit Memo posted to Bad Debt Expense account > Apply to the overdue invoice
 
-Never delete old invoices â€” write them off properly to preserve the audit trail.`,
+Never delete old invoices -- write them off properly to preserve the audit trail.`,
     quiz: [
       { q: 'When you create an invoice in QuickBooks, which accounts are affected?', options: ['Dr. Cash, Cr. Revenue', 'Dr. Accounts Receivable, Cr. Revenue', 'Dr. Revenue, Cr. Accounts Receivable', 'Dr. Cash, Cr. Accounts Receivable'], correct: 1, explanation: 'Creating an invoice increases AR (debit) and recognizes Revenue (credit). Cash is not touched until payment arrives.' },
-      { q: 'A customer invoice is 45 days overdue. Appropriate next step?', options: ['Write it off immediately', 'Escalate â€” send a firm written notice', 'Delete and re-issue the invoice', 'Apply a credit memo'], correct: 1, explanation: 'At 31â€“60 days, send a firm written notice and consider escalating to management.' },
+      { q: 'A customer invoice is 45 days overdue. Appropriate next step?', options: ['Write it off immediately', 'Escalate -- send a firm written notice', 'Delete and re-issue the invoice', 'Apply a credit memo'], correct: 1, explanation: 'At 31--60 days, send a firm written notice and consider escalating to management.' },
       { q: 'What is an unapplied payment?', options: ['A payment the customer refused', 'A payment received but not matched to any invoice', 'A payment by check that has not cleared', 'An overpayment of a vendor bill'], correct: 1, explanation: 'An unapplied payment sits as a credit on the customer account but is not linked to any invoice. Must be applied before closing the period.' },
-      { q: 'How do you record a customer returning goods worth $200?', options: ['Delete the original invoice', 'Create a Credit Memo for $200 and apply it to the invoice', 'Issue a new invoice for âˆ’$200', 'Record a debit to Revenue'], correct: 1, explanation: 'A Credit Memo reduces what the customer owes. Never delete the original invoice â€” it breaks the audit trail.' },
+      { q: 'How do you record a customer returning goods worth $200?', options: ['Delete the original invoice', 'Create a Credit Memo for $200 and apply it to the invoice', 'Issue a new invoice for --$200', 'Record a debit to Revenue'], correct: 1, explanation: 'A Credit Memo reduces what the customer owes. Never delete the original invoice -- it breaks the audit trail.' },
       { q: 'Why run an AR Aging Report weekly?', options: ['It creates invoices automatically', 'It identifies overdue invoices to prioritize collections', 'It posts payments to the ledger', 'It reconciles the bank account'], correct: 1, explanation: 'The AR Aging Report shows which invoices are at risk of becoming bad debt. Review weekly to follow up before accounts become unrecoverable.' },
     ],
   },
   {
     id: 'cc-bk-m04', track: 'crash', title: 'Bank Reconciliation',
-    subtitle: 'Match every transaction between your bank statement and QuickBooks â€” catch errors, fraud, and timing differences.',
+    subtitle: 'Match every transaction between your bank statement and QuickBooks -- catch errors, fraud, and timing differences.',
     moduleObjective: 'Complete a full bank reconciliation from start to finish, resolve all discrepancies, and clear with a $0 difference.',
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
     xp: 175, duration: 14, module: 4, certArea: 'Accounting & Bookkeeping',
@@ -294,7 +294,7 @@ Never delete old invoices â€” write them off properly to preserve the audit
       { term: 'Bank Reconciliation', definition: 'Matching and explaining any differences between the book balance (QuickBooks) and the bank statement balance as of the same date.' },
       { term: 'Outstanding Check', definition: 'A check written and recorded in the books but not yet cleared the bank.' },
       { term: 'Deposit in Transit', definition: 'A deposit recorded in QuickBooks but not yet appearing on the bank statement.' },
-      { term: 'NSF Check', definition: 'Non-Sufficient Funds â€” a customer check that bounced. Must be reversed in QuickBooks.' },
+      { term: 'NSF Check', definition: 'Non-Sufficient Funds -- a customer check that bounced. Must be reversed in QuickBooks.' },
       { term: 'Cleared Transaction', definition: 'A transaction that appears on both the bank statement and the books. Verified and matched.' },
       { term: 'Book Balance', definition: 'Cash balance per QuickBooks. May differ from bank due to timing and unrecorded items.' },
       { term: 'Bank Charges', definition: 'Fees charged by the bank: monthly maintenance, NSF fees. Must be added to books if not already recorded.' },
@@ -316,20 +316,20 @@ Bank reconciliation is a critical internal control. It:
 
 ### Step-by-Step Reconciliation
 
-**Step 1** â€” Get bank statement + QuickBooks register for the same period
+**Step 1** -- Get bank statement + QuickBooks register for the same period
 
-**Step 2** â€” Open QuickBooks: Accounting > Reconcile > Select account > Enter statement ending date + ending balance
+**Step 2** -- Open QuickBooks: Accounting > Reconcile > Select account > Enter statement ending date + ending balance
 
-**Step 3** â€” Check off cleared transactions â€” match every item on both documents
+**Step 3** -- Check off cleared transactions -- match every item on both documents
 
-**Step 4** â€” Identify differences:
+**Step 4** -- Identify differences:
 - Outstanding checks (in books, not on bank statement)
 - Deposits in transit (in books, not on bank statement)
-- Bank fees / NSF (on bank statement, not in books) â†’ post adjusting entries
+- Bank fees / NSF (on bank statement, not in books) ?*' post adjusting entries
 
-**Step 5** â€” Post adjusting entries for bank-side items
+**Step 5** -- Post adjusting entries for bank-side items
 
-**Step 6** â€” Confirm $0 difference â†’ Finish Now
+**Step 6** -- Confirm $0 difference ?*' Finish Now
 
 ---
 
@@ -344,25 +344,25 @@ Bank reconciliation is a critical internal control. It:
 
 ---
 
-### Fraud Red Flags â€” Stop and Escalate
+### Fraud Red Flags -- Stop and Escalate
 
 - Checks made out to employees in odd amounts outside payroll
 - Vendor payments to new accounts with generic names
 - Multiple payments to the same vendor in one day
 - Transactions without supporting documentation
 
-These are fraud signals. Flag to your supervisor â€” do not investigate alone, do not delete.`,
+These are fraud signals. Flag to your supervisor -- do not investigate alone, do not delete.`,
     quiz: [
       { q: 'What is an "outstanding check" in a bank reconciliation?', options: ['A check that bounced', 'A check written but not yet cleared the bank', 'A check received from a customer', 'A check that was voided'], correct: 1, explanation: 'An outstanding check is recorded in QuickBooks but has not yet been processed by the bank.' },
       { q: 'A $35 bank maintenance fee appears on the bank statement but not in QuickBooks. What do you do?', options: ['Ignore it', 'Add it: Dr. Bank Charges Expense, Cr. Cash', 'Ask the bank to remove it', 'Debit the bank statement balance'], correct: 1, explanation: 'Any bank-side item not in the books must be recorded: Dr. Bank Charges Expense, Cr. Cash.' },
-      { q: 'A bank reconciliation is complete when:', options: ['All checks have been printed', 'Adjusted book balance equals adjusted bank balance', 'All outstanding invoices are paid', 'The bank statement arrives'], correct: 1, explanation: 'Complete when both adjusted balances equal the same amount â€” the true cash balance.' },
+      { q: 'A bank reconciliation is complete when:', options: ['All checks have been printed', 'Adjusted book balance equals adjusted bank balance', 'All outstanding invoices are paid', 'The bank statement arrives'], correct: 1, explanation: 'Complete when both adjusted balances equal the same amount -- the true cash balance.' },
       { q: 'An NSF check means:', options: ['A check made out to a new vendor', 'A customer check that bounced', 'A wire to an international account', 'A check that was never deposited'], correct: 1, explanation: 'NSF = Non-Sufficient Funds. The customer\'s check bounced. Reverse the deposit in QuickBooks and collect from the customer.' },
-      { q: 'During reconciliation you find payments to an unknown individual in odd amounts. You should:', options: ['Continue and note it at the end', 'Approve the payments to avoid delays', 'Flag to your supervisor â€” fraud red flag', 'Delete the transactions'], correct: 2, explanation: 'Unusual payments without documentation are fraud red flags. Escalate to your supervisor immediately.' },
+      { q: 'During reconciliation you find payments to an unknown individual in odd amounts. You should:', options: ['Continue and note it at the end', 'Approve the payments to avoid delays', 'Flag to your supervisor -- fraud red flag', 'Delete the transactions'], correct: 2, explanation: 'Unusual payments without documentation are fraud red flags. Escalate to your supervisor immediately.' },
     ],
   },
   {
     id: 'cc-bk-m05', track: 'crash', title: 'Month-End Close',
-    subtitle: 'Execute the full closing checklist â€” reconcile accounts, post accruals, review reports, and lock the period.',
+    subtitle: 'Execute the full closing checklist -- reconcile accounts, post accruals, review reports, and lock the period.',
     moduleObjective: 'Walk through a complete month-end close and produce accurate, report-ready financials.',
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
     xp: 175, duration: 12, module: 5, certArea: 'Accounting & Bookkeeping',
@@ -380,34 +380,34 @@ These are fraud signals. Flag to your supervisor â€” do not investigate alo
 ### Month-End Close Checklist
 
 \`\`\`
-â–¡ 1. Confirm all period transactions are entered
-â–¡ 2. Reconcile all bank and credit card accounts
-â–¡ 3. Review AR aging â€” unapplied payments?
-â–¡ 4. Review AP aging â€” unpaid bills?
-â–¡ 5. Post accruals (revenue earned not invoiced; expenses incurred not billed)
-â–¡ 6. Post prepaid expense amortization
-â–¡ 7. Post depreciation on fixed assets
-â–¡ 8. Reconcile payroll to payroll reports
-â–¡ 9. Run Trial Balance â€” does it balance?
-â–¡ 10. Review P&L for unusual items
-â–¡ 11. Review Balance Sheet for reasonableness
-â–¡ 12. Fix any discrepancies
-â–¡ 13. Lock the period in QuickBooks
-â–¡ 14. Save all supporting documents
-â–¡ 15. Send reports to leadership
+?--? 1. Confirm all period transactions are entered
+?--? 2. Reconcile all bank and credit card accounts
+?--? 3. Review AR aging -- unapplied payments?
+?--? 4. Review AP aging -- unpaid bills?
+?--? 5. Post accruals (revenue earned not invoiced; expenses incurred not billed)
+?--? 6. Post prepaid expense amortization
+?--? 7. Post depreciation on fixed assets
+?--? 8. Reconcile payroll to payroll reports
+?--? 9. Run Trial Balance -- does it balance?
+?--? 10. Review P&L for unusual items
+?--? 11. Review Balance Sheet for reasonableness
+?--? 12. Fix any discrepancies
+?--? 13. Lock the period in QuickBooks
+?--? 14. Save all supporting documents
+?--? 15. Send reports to leadership
 \`\`\`
 
 ---
 
 ### Accrual Entries
 
-**Accrued Expense** â€” Payroll worked Oct 25â€“31, paid Nov 5:
+**Accrued Expense** -- Payroll worked Oct 25--31, paid Nov 5:
 \`\`\`
 Oct 31: Dr. Salaries Expense $3,200 / Cr. Accrued Payroll $3,200
 Nov 5:  Dr. Accrued Payroll $3,200 / Cr. Cash $3,200
 \`\`\`
 
-**Accrued Revenue** â€” Consulting delivered Oct, invoice sent Nov 1:
+**Accrued Revenue** -- Consulting delivered Oct, invoice sent Nov 1:
 \`\`\`
 Oct 31: Dr. Accounts Receivable $5,000 / Cr. Consulting Revenue $5,000
 \`\`\`
@@ -416,7 +416,7 @@ Oct 31: Dr. Accounts Receivable $5,000 / Cr. Consulting Revenue $5,000
 
 ### Prepaid Amortization
 
-$12,000 annual insurance paid Jan 1 â†’ $1,000/month:
+$12,000 annual insurance paid Jan 1 ?*' $1,000/month:
 \`\`\`
 Monthly: Dr. Insurance Expense $1,000 / Cr. Prepaid Insurance $1,000
 \`\`\`
@@ -438,16 +438,16 @@ Edit > Preferences > Accounting > Set Closing Date + password.
 
 Any edits to closed periods require the password. Corrections go in the current period.`,
     quiz: [
-      { q: 'What is the purpose of an accrual journal entry?', options: ['To correct duplicate payments', 'To record revenue/expenses in the period they belong, regardless of cash timing', 'To post depreciation', 'To apply customer payments'], correct: 1, explanation: 'Accruals match revenue and expenses to the period earned/incurred â€” the foundation of accrual accounting.' },
-      { q: 'Company paid $6,000 annual insurance July 1. Insurance Expense in August?', options: ['$6,000', '$500', '$1,000', '$0'], correct: 1, explanation: '$6,000 Ã· 12 = $500/month. Only $500 is expensed in August.' },
+      { q: 'What is the purpose of an accrual journal entry?', options: ['To correct duplicate payments', 'To record revenue/expenses in the period they belong, regardless of cash timing', 'To post depreciation', 'To apply customer payments'], correct: 1, explanation: 'Accruals match revenue and expenses to the period earned/incurred -- the foundation of accrual accounting.' },
+      { q: 'Company paid $6,000 annual insurance July 1. Insurance Expense in August?', options: ['$6,000', '$500', '$1,000', '$0'], correct: 1, explanation: '$6,000 ?* 12 = $500/month. Only $500 is expensed in August.' },
       { q: 'When should the period be locked in QuickBooks?', options: ['Start of every month', 'After all close steps and reports are approved', 'Before entering transactions', 'Only at year-end'], correct: 1, explanation: 'Lock after the full close is complete and approved. This prevents accidental edits to finalized financials.' },
-      { q: 'Rent Expense shows $0 in October, $3,000 in September. What do you do?', options: ['Assume October was rent-free', 'Close as-is', 'Investigate â€” rent may be miscoded or missing', 'Debit Rent Expense $3,000 without checking'], correct: 2, explanation: 'A sudden drop to $0 in a recurring expense is a red flag. Investigate before closing.' },
-      { q: 'What does "cutoff date" mean?', options: ['Payroll deadline', 'The last day of the period â€” all transactions must be dated on or before this date', 'Date reports are sent', 'Bank statement date'], correct: 1, explanation: 'The cutoff date is the last day of the reporting period. Every transaction must carry the correct date.' },
+      { q: 'Rent Expense shows $0 in October, $3,000 in September. What do you do?', options: ['Assume October was rent-free', 'Close as-is', 'Investigate -- rent may be miscoded or missing', 'Debit Rent Expense $3,000 without checking'], correct: 2, explanation: 'A sudden drop to $0 in a recurring expense is a red flag. Investigate before closing.' },
+      { q: 'What does "cutoff date" mean?', options: ['Payroll deadline', 'The last day of the period -- all transactions must be dated on or before this date', 'Date reports are sent', 'Bank statement date'], correct: 1, explanation: 'The cutoff date is the last day of the reporting period. Every transaction must carry the correct date.' },
     ],
   },
   {
     id: 'cc-bk-m06', track: 'crash', title: 'Reading Financial Statements',
-    subtitle: 'Understand the P&L, Balance Sheet, and Cash Flow Statement â€” what they tell you and how to spot problems.',
+    subtitle: 'Understand the P&L, Balance Sheet, and Cash Flow Statement -- what they tell you and how to spot problems.',
     moduleObjective: 'Read and interpret a P&L and Balance Sheet, and identify red flags to flag to leadership.',
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
     xp: 150, duration: 12, module: 6, certArea: 'Accounting & Bookkeeping',
@@ -506,10 +506,10 @@ LIABILITIES
 TOTAL LIABILITIES                                   $20,000
 
 EQUITY: Capital + Retained Earnings                 $27,500
-TOTAL LIABILITIES + EQUITY                         $47,500 âœ“
+TOTAL LIABILITIES + EQUITY                         $47,500 --
 \`\`\`
 
-Working Capital: $36,000 âˆ’ $8,000 = $28,000 âœ“ (healthy)
+Working Capital: $36,000 -- $8,000 = $28,000 -- (healthy)
 
 ---
 
@@ -523,15 +523,15 @@ Working Capital: $36,000 âˆ’ $8,000 = $28,000 âœ“ (healthy)
 | Negative working capital | Short-term cash crisis risk |
 | Unusual new liability | Unknown loan or obligation |`,
     quiz: [
-      { q: 'What is Gross Profit?', options: ['Revenue minus all expenses', 'Revenue minus COGS only', 'Net Income plus taxes', 'Total assets minus total liabilities'], correct: 1, explanation: 'Gross Profit = Revenue âˆ’ COGS. Measures profitability before operating expenses.' },
+      { q: 'What is Gross Profit?', options: ['Revenue minus all expenses', 'Revenue minus COGS only', 'Net Income plus taxes', 'Total assets minus total liabilities'], correct: 1, explanation: 'Gross Profit = Revenue -- COGS. Measures profitability before operating expenses.' },
       { q: 'The Balance Sheet shows:', options: ['Revenue and expenses for the month', 'Assets, liabilities, and equity at a specific date', 'Cash received and paid', 'Cost of producing goods sold'], correct: 1, explanation: 'The Balance Sheet is a snapshot at a specific date: what the business owns, owes, and the owner\'s stake.' },
       { q: 'Business shows $50k net income but cash dropped by $20k. Why?', options: ['The P&L is wrong', 'Revenue earned but not collected (AR increased)', 'Taxes underpaid', 'Depreciation too high'], correct: 1, explanation: 'Profit and cash are not the same. Revenue earned but uncollected (AR increase) shows profit on paper but not cash in hand.' },
-      { q: 'Working Capital is:', options: ['Total Assets âˆ’ Total Liabilities', 'Current Assets âˆ’ Current Liabilities', 'Revenue âˆ’ Expenses', 'Cash + AR âˆ’ AP'], correct: 1, explanation: 'Working Capital = Current Assets âˆ’ Current Liabilities. Positive = business can cover short-term obligations.' },
-      { q: 'AR grew $30k while revenue grew $5k. What do you flag?', options: ['Nothing â€” AR always grows faster', 'Collections may be failing', 'Bank statement needs reconciling', 'Inventory should be checked'], correct: 1, explanation: 'AR growing much faster than revenue means clients are not paying. This is a cash flow risk for leadership.' },
+      { q: 'Working Capital is:', options: ['Total Assets -- Total Liabilities', 'Current Assets -- Current Liabilities', 'Revenue -- Expenses', 'Cash + AR -- AP'], correct: 1, explanation: 'Working Capital = Current Assets -- Current Liabilities. Positive = business can cover short-term obligations.' },
+      { q: 'AR grew $30k while revenue grew $5k. What do you flag?', options: ['Nothing -- AR always grows faster', 'Collections may be failing', 'Bank statement needs reconciling', 'Inventory should be checked'], correct: 1, explanation: 'AR growing much faster than revenue means clients are not paying. This is a cash flow risk for leadership.' },
     ],
   },
   {
-    id: 'cc-bk-m07', track: 'crash', title: 'QuickBooks Online â€” Day 1 Essentials',
+    id: 'cc-bk-m07', track: 'crash', title: 'QuickBooks Online -- Day 1 Essentials',
     subtitle: 'Master the most-used QuickBooks workflows required from Day 1 of any remote bookkeeping role.',
     moduleObjective: 'Navigate QuickBooks confidently, process daily transactions, run reports, and reconcile accounts.',
     courseObjective: CC_BK_OBJ, crashId: 'cc-bookkeeping', crashTitle: 'Accounting & Bookkeeping', level: 'Basic',
@@ -545,7 +545,7 @@ Working Capital: $36,000 âˆ’ $8,000 = $28,000 âœ“ (healthy)
       { term: 'Undeposited Funds', definition: 'A holding account for payments received but not yet deposited to the bank. Clear it weekly.' },
       { term: 'Classes', definition: 'Segment transactions by department, project, or location for department-level P&L reporting.' },
     ],
-    content: `## QuickBooks Online â€” Day 1 Essentials
+    content: `## QuickBooks Online -- Day 1 Essentials
 
 ### The 10 Core QBO Workflows
 
@@ -567,13 +567,13 @@ Working Capital: $36,000 âˆ’ $8,000 = $28,000 âœ“ (healthy)
 ### Bank Feed: Your Daily Workflow
 
 1. Banking > Banking > **Update**
-2. Review "For Review" tab â€” transactions imported from bank
+2. Review "For Review" tab -- transactions imported from bank
 3. For each transaction:
-   - **Match** â€” to an existing invoice or bill
-   - **Categorize** â€” assign the correct account
-   - **Add** â€” confirm and move to register
+   - **Match** -- to an existing invoice or bill
+   - **Categorize** -- assign the correct account
+   - **Add** -- confirm and move to register
 
-**Never click "Add" without categorizing.** Uncategorized expenses go to "Uncategorized Expense" â€” a junk account that breaks all reports.
+**Never click "Add" without categorizing.** Uncategorized expenses go to "Uncategorized Expense" -- a junk account that breaks all reports.
 
 ---
 
@@ -605,16 +605,16 @@ For recurring transactions (Netflix, rent, utilities):
 **Never delete a transaction.** It removes the audit trail.
 
 Instead:
-- **Wrong account?** â†’ Edit the transaction, correct the account, save
-- **Invoice created by mistake?** â†’ Void it (not delete)
-- **Payment applied to wrong invoice?** â†’ Unapply, re-apply correctly
-- **Duplicate entry?** â†’ Void one, add memo explaining why`,
+- **Wrong account?** ?*' Edit the transaction, correct the account, save
+- **Invoice created by mistake?** ?*' Void it (not delete)
+- **Payment applied to wrong invoice?** ?*' Unapply, re-apply correctly
+- **Duplicate entry?** ?*' Void one, add memo explaining why`,
     quiz: [
-      { q: 'In QuickBooks, what does the Bank Feed "For Review" tab contain?', options: ['Transactions already categorized', 'Unpaid invoices', 'Imported transactions needing categorization or matching', 'Reports needing approval'], correct: 2, explanation: '"For Review" contains bank-imported transactions not yet categorized or matched to existing records â€” your daily queue.' },
+      { q: 'In QuickBooks, what does the Bank Feed "For Review" tab contain?', options: ['Transactions already categorized', 'Unpaid invoices', 'Imported transactions needing categorization or matching', 'Reports needing approval'], correct: 2, explanation: '"For Review" contains bank-imported transactions not yet categorized or matched to existing records -- your daily queue.' },
       { q: 'A $120 recurring Netflix charge appears in the bank feed. Best practice?', options: ['Add without categorizing', 'Create a rule so it auto-categorizes every month', 'Delete it from the feed', 'Call Netflix to confirm'], correct: 1, explanation: 'Set up a Rule for recurring transactions. Saves time and ensures consistent categorization every month.' },
       { q: 'Where do you reconcile a bank account in QuickBooks?', options: ['Reports > For My Accountant', 'Accounting > Reconcile', 'Banking > Bank Feed', '+ New > Bank Reconciliation'], correct: 1, explanation: 'Accounting > Reconcile: select account, enter statement date and ending balance, then match transactions.' },
-      { q: 'A bookkeeper posts an expense to the wrong account. Correct action?', options: ['Delete and re-enter', 'Edit the transaction to correct the account, save â€” the audit log captures the change', 'Ignore â€” it will average out', 'Contact the bank'], correct: 1, explanation: 'Edit the transaction directly to correct the account. The audit log records the change. Never delete.' },
-      { q: 'What is the Audit Log in QuickBooks?', options: ['A list of company profit', 'A record of every action: who, what, and when â€” the compliance trail', 'The bank feed import history', 'The payroll setup rules'], correct: 1, explanation: 'The Audit Log records every action in QuickBooks. It is your legal protection and compliance trail for any discrepancy.' },
+      { q: 'A bookkeeper posts an expense to the wrong account. Correct action?', options: ['Delete and re-enter', 'Edit the transaction to correct the account, save -- the audit log captures the change', 'Ignore -- it will average out', 'Contact the bank'], correct: 1, explanation: 'Edit the transaction directly to correct the account. The audit log records the change. Never delete.' },
+      { q: 'What is the Audit Log in QuickBooks?', options: ['A list of company profit', 'A record of every action: who, what, and when -- the compliance trail', 'The bank feed import history', 'The payroll setup rules'], correct: 1, explanation: 'The Audit Log records every action in QuickBooks. It is your legal protection and compliance trail for any discrepancy.' },
     ],
   },
   {
@@ -636,20 +636,20 @@ Instead:
 ### Your AI Bookkeeping Stack
 
 \`\`\`
-Receipts â†’ [Dext/Hubdoc] â†’ QuickBooks (auto-entry)
-Bank Feed â†’ [QBO AI Categorization] â†’ Your Review
-Reports â†’ [Claude/ChatGPT] â†’ Plain-English Summaries
-Client Emails â†’ [Claude] â†’ Professional Drafts
-Month-End â†’ [Claude] â†’ Variance Analysis + Checklist
+Receipts ?*' [Dext/Hubdoc] ?*' QuickBooks (auto-entry)
+Bank Feed ?*' [QBO AI Categorization] ?*' Your Review
+Reports ?*' [Claude/ChatGPT] ?*' Plain-English Summaries
+Client Emails ?*' [Claude] ?*' Professional Drafts
+Month-End ?*' [Claude] ?*' Variance Analysis + Checklist
 \`\`\`
 
 ---
 
 ### Tool 1: QuickBooks Built-In AI
 
-- **Auto-categorization** â€” learns from your corrections
-- **Bank Rule suggestions** â€” suggests rules based on patterns
-- **Receipt scanning** â€” photo â†’ extracted transaction
+- **Auto-categorization** -- learns from your corrections
+- **Bank Rule suggestions** -- suggests rules based on patterns
+- **Receipt scanning** -- photo ?*' extracted transaction
 
 Improve it: Correct every mis-categorization immediately. The ML learns from your approvals and corrections.
 
@@ -696,7 +696,7 @@ Improve it: Correct every mis-categorization immediately. The ML learns from you
 ### Position Yourself as AI-Savvy
 
 On your application:
-> "I use QuickBooks AI categorization, Dext for automated receipt capture, and Claude for financial summaries and client communications â€” allowing me to deliver accurate, timely books while managing a larger client load than traditional methods allow."
+> "I use QuickBooks AI categorization, Dext for automated receipt capture, and Claude for financial summaries and client communications -- allowing me to deliver accurate, timely books while managing a larger client load than traditional methods allow."
 
 ---
 
@@ -709,11 +709,11 @@ On your application:
 | 3 | Export monthly report to Sheets, run AI variance analysis |
 | 4 | Build a prompt library: 10 prompts you use weekly |`,
     quiz: [
-      { q: 'What does Dext/Hubdoc do in a bookkeeping workflow?', options: ['Pays vendor bills automatically', 'Captures receipts and pushes extracted data to QuickBooks', 'Reconciles bank accounts', 'Files tax returns'], correct: 1, explanation: 'Dext and Hubdoc capture receipts, extract data via OCR, and push to QuickBooks as draft transactions â€” eliminating manual receipt entry.' },
-      { q: 'Can you approve a payment based solely on AI suggestion?', options: ['Yes â€” QBO is fully trusted', 'No â€” all payment approvals require human review', 'Yes if under $500', 'Only for known vendors'], correct: 1, explanation: 'Payment approval is always a human decision. AI can suggest and flag, but no money leaves the business without human authorization.' },
-      { q: 'You paste a P&L into Claude and get a summary. Before sending to a client you should:', options: ['Send immediately â€” Claude is accurate', 'Verify numbers match the actual QBO report', 'Check Claude used the correct font', 'None of the above'], correct: 1, explanation: 'Always verify AI summaries against the source data. AI can misread figures. You own the output.' },
-      { q: 'Which task is appropriate to fully delegate to AI without human review?', options: ['Categorizing all bank transactions', 'Approving vendor payments', 'Generating a first-draft client email', 'None â€” AI always requires human review'], correct: 3, explanation: 'Even "low risk" tasks like email drafts need human review. AI drafts are starting points, not finished deliverables.' },
-      { q: 'How does QuickBooks improve AI categorization over time?', options: ['Downloads industry benchmarks', 'Learns from your corrections and approvals', 'Connects to the IRS database', 'Analyzes other users\' data'], correct: 1, explanation: 'QBO\'s categorization model learns from your actions â€” approvals reinforce correct patterns, corrections teach the system.' },
+      { q: 'What does Dext/Hubdoc do in a bookkeeping workflow?', options: ['Pays vendor bills automatically', 'Captures receipts and pushes extracted data to QuickBooks', 'Reconciles bank accounts', 'Files tax returns'], correct: 1, explanation: 'Dext and Hubdoc capture receipts, extract data via OCR, and push to QuickBooks as draft transactions -- eliminating manual receipt entry.' },
+      { q: 'Can you approve a payment based solely on AI suggestion?', options: ['Yes -- QBO is fully trusted', 'No -- all payment approvals require human review', 'Yes if under $500', 'Only for known vendors'], correct: 1, explanation: 'Payment approval is always a human decision. AI can suggest and flag, but no money leaves the business without human authorization.' },
+      { q: 'You paste a P&L into Claude and get a summary. Before sending to a client you should:', options: ['Send immediately -- Claude is accurate', 'Verify numbers match the actual QBO report', 'Check Claude used the correct font', 'None of the above'], correct: 1, explanation: 'Always verify AI summaries against the source data. AI can misread figures. You own the output.' },
+      { q: 'Which task is appropriate to fully delegate to AI without human review?', options: ['Categorizing all bank transactions', 'Approving vendor payments', 'Generating a first-draft client email', 'None -- AI always requires human review'], correct: 3, explanation: 'Even "low risk" tasks like email drafts need human review. AI drafts are starting points, not finished deliverables.' },
+      { q: 'How does QuickBooks improve AI categorization over time?', options: ['Downloads industry benchmarks', 'Learns from your corrections and approvals', 'Connects to the IRS database', 'Analyzes other users\' data'], correct: 1, explanation: 'QBO\'s categorization model learns from your actions -- approvals reinforce correct patterns, corrections teach the system.' },
     ],
   },
 ]

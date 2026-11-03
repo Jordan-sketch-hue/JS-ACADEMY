@@ -1,6 +1,6 @@
 import type { Course } from '../courses'
 
-const CC_QB_OBJ = 'Become proficient in QuickBooks Online from setup through advanced reporting â€” master every workflow a remote bookkeeping VA needs to be productive on Day 1 with any client.'
+const CC_QB_OBJ = 'Become proficient in QuickBooks Online from setup through advanced reporting -- master every workflow a remote bookkeeping VA needs to be productive on Day 1 with any client.'
 
 export const crashQuickbooksCourses: Course[] = [
   {
@@ -10,12 +10,12 @@ export const crashQuickbooksCourses: Course[] = [
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 150, duration: 14, module: 1, certArea: 'QuickBooks Online',
     keyTerms: [
-      { term: 'Company File', definition: 'The QBO data set for one business entity â€” all transactions, settings, and reports live here.' },
+      { term: 'Company File', definition: 'The QBO data set for one business entity -- all transactions, settings, and reports live here.' },
       { term: 'Chart of Accounts (COA)', definition: 'Master list of all account categories. Must be customized to the client\'s industry before entering transactions.' },
       { term: 'Fiscal Year', definition: 'The 12-month accounting period. QBO uses this for year-to-date comparisons and reports.' },
       { term: 'User Roles', definition: 'QBO supports multiple user types: Admin (full access), Standard (limited), Reports Only, Time Tracking.' },
       { term: 'Dashboard', definition: 'QBO\'s home screen: profit/loss snapshot, invoices, expenses, bank balance, to-do items.' },
-      { term: 'Gear Icon', definition: 'Settings hub â€” account settings, chart of accounts, users, audit log, and company preferences.' },
+      { term: 'Gear Icon', definition: 'Settings hub -- account settings, chart of accounts, users, audit log, and company preferences.' },
       { term: 'Accountant Access', definition: 'Special login that lets you work without disturbing the client\'s view or workflow.' },
     ],
     content: `## QuickBooks Online Setup & Navigation
@@ -32,7 +32,7 @@ export const crashQuickbooksCourses: Course[] = [
 
 ---
 
-### Chart of Accounts â€” What to Fix First
+### Chart of Accounts -- What to Fix First
 
 Default QBO COAs are generic. For every new client:
 
@@ -87,7 +87,7 @@ When you have Accountant access:
     quiz: [
       { q: 'Where do you verify the accounting method (cash vs. accrual) in QBO?', options: ['Banking > Settings', 'Gear > Account and Settings > Advanced', 'Reports > Company Overview', '+ New > Journal Entry'], correct: 1, explanation: 'Gear > Account and Settings > Advanced. This must match the client\'s tax filing method before entering any transactions.' },
       { q: 'A client\'s industry has unique expenses not in the default COA. What do you do?', options: ['Use "Other Expenses" for everything', 'Add industry-specific accounts via Gear > Chart of Accounts', 'Contact QuickBooks support', 'Use journal entries only'], correct: 1, explanation: 'Customize the COA to match the client\'s business. Accurate account names = accurate reports.' },
-      { q: 'What does the Audit Log show?', options: ['Profit and loss for the year', 'Every action: who did it, what changed, and when', 'Outstanding invoices', 'Bank reconciliation history'], correct: 1, explanation: 'The Audit Log (Gear > Audit Log) records every action â€” your compliance trail for every change made to the file.' },
+      { q: 'What does the Audit Log show?', options: ['Profit and loss for the year', 'Every action: who did it, what changed, and when', 'Outstanding invoices', 'Bank reconciliation history'], correct: 1, explanation: 'The Audit Log (Gear > Audit Log) records every action -- your compliance trail for every change made to the file.' },
       { q: 'You are set up as a QBO user with "Reports Only" access. You can:', options: ['Enter bills and pay them', 'View reports but not create or edit transactions', 'Delete transactions', 'Change company settings'], correct: 1, explanation: '"Reports Only" access gives read-only visibility into reports. No transaction entry or settings changes.' },
       { q: 'Before accepting a new QBO client file, you should check:', options: ['Their social media', 'Accounting method, fiscal year, COA accuracy, and closing date settings', 'Their industry ranking', 'Number of employees only'], correct: 1, explanation: 'These four settings determine how every transaction is recorded and reported. Wrong settings = wrong financials.' },
     ],
@@ -99,12 +99,12 @@ When you have Accountant access:
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 150, duration: 12, module: 2, certArea: 'QuickBooks Online',
     keyTerms: [
-      { term: 'Bank Feed', definition: 'Live connection between QBO and the bank. Imports transactions automatically â€” usually within 24 hours.' },
+      { term: 'Bank Feed', definition: 'Live connection between QBO and the bank. Imports transactions automatically -- usually within 24 hours.' },
       { term: 'For Review', definition: 'Tab in Banking showing imported transactions not yet categorized or matched. Your daily work queue.' },
       { term: 'Match', definition: 'Linking an imported transaction to an existing QBO record (invoice, bill, expense). Best option when available.' },
       { term: 'Categorize', definition: 'Assigning an imported transaction to the correct income or expense account when no match exists.' },
       { term: 'Bank Rules', definition: 'Automated instructions that auto-categorize or auto-match transactions based on payee name, amount, or description.' },
-      { term: 'Excluded Transactions', definition: 'Transactions removed from the bank feed â€” personal transactions, transfers between linked accounts.' },
+      { term: 'Excluded Transactions', definition: 'Transactions removed from the bank feed -- personal transactions, transfers between linked accounts.' },
       { term: 'Reviewed Tab', definition: 'Transactions that have been matched or categorized and moved into the QBO register.' },
     ],
     content: `## Bank Feeds & Transaction Management
@@ -131,7 +131,7 @@ For each transaction in **For Review**:
 | Is a known recurring expense | **Categorize** to correct account |
 | Is a transfer between accounts | **Transfer** or Exclude |
 | Is a personal expense (sole proprietor) | Categorize to Owner's Draw |
-| Is unknown | Research, then categorize â€” never leave uncategorized |
+| Is unknown | Research, then categorize -- never leave uncategorized |
 
 **Clear the For Review queue to zero every business day.**
 
@@ -152,7 +152,7 @@ Rules save hours on recurring transactions:
    - Auto-add (review-free)
 4. Save and Apply to Existing
 
-**Rule naming convention:** Use clear names like "Chase CC â€” Monthly Fee â†’ Bank Charges"
+**Rule naming convention:** Use clear names like "Chase CC -- Monthly Fee ?*' Bank Charges"
 
 ---
 
@@ -188,7 +188,7 @@ Excluded transactions move to the Excluded tab and do not affect reports.`,
   {
     id: 'cc-qb-m03', track: 'crash', title: 'Invoices, Payments & AR in QBO',
     subtitle: 'Create invoices, receive payments, issue credit memos, and manage the full receivables cycle in QuickBooks.',
-    moduleObjective: 'Process the full AR cycle in QBO â€” invoice creation through payment application â€” with zero unapplied amounts.',
+    moduleObjective: 'Process the full AR cycle in QBO -- invoice creation through payment application -- with zero unapplied amounts.',
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 150, duration: 12, module: 3, certArea: 'QuickBooks Online',
     keyTerms: [
@@ -196,7 +196,7 @@ Excluded transactions move to the Excluded tab and do not affect reports.`,
       { term: 'Receive Payment', definition: 'QBO workflow that applies a customer payment to one or more open invoices. Clears AR.' },
       { term: 'Undeposited Funds', definition: 'A temporary holding account for payments not yet deposited to the bank. Clear it when you make the deposit.' },
       { term: 'Credit Memo', definition: 'Reduces the amount a customer owes. Used for returns, overbilling, or adjustments.' },
-      { term: 'Refund Receipt', definition: 'Issues money back to the customer â€” used when they paid and now deserve a refund.' },
+      { term: 'Refund Receipt', definition: 'Issues money back to the customer -- used when they paid and now deserve a refund.' },
       { term: 'Invoice Reminder', definition: 'Automated follow-up emails QBO can send for overdue invoices.' },
       { term: 'Customer Balance Report', definition: 'Shows total outstanding balance per customer. Find it under Reports > Who Owes You.' },
     ],
@@ -210,7 +210,7 @@ Excluded transactions move to the Excluded tab and do not affect reports.`,
   > Invoice Date and Due Date
   > Payment Terms (Net 30, Due on Receipt, etc.)
   > Line Items: Product/Service, Description, Qty, Rate
-  > Attachments (optional â€” contracts, SOW)
+  > Attachments (optional -- contracts, SOW)
   > Save and Send
 \`\`\`
 
@@ -234,11 +234,11 @@ Excluded transactions move to the Excluded tab and do not affect reports.`,
   > Save
 \`\`\`
 
-**Never apply to the wrong invoice.** If a customer says "this is for Invoice #112," apply it there â€” not to the oldest open invoice.
+**Never apply to the wrong invoice.** If a customer says "this is for Invoice #112," apply it there -- not to the oldest open invoice.
 
 ---
 
-### Undeposited Funds â€” Clear It Weekly
+### Undeposited Funds -- Clear It Weekly
 
 When you record a Receive Payment before making the bank deposit, QBO parks it in **Undeposited Funds**. When you deposit:
 
@@ -287,21 +287,21 @@ Set up **Invoice Reminders** (Account Settings > Sales > Reminders) to auto-emai
   {
     id: 'cc-qb-m04', track: 'crash', title: 'Bills, Expenses & AP in QBO',
     subtitle: 'Enter bills, record expenses, pay vendors, and keep the AP aging clean in QuickBooks.',
-    moduleObjective: 'Process the full AP cycle in QBO â€” bill entry through payment â€” and prevent duplicate payments.',
+    moduleObjective: 'Process the full AP cycle in QBO -- bill entry through payment -- and prevent duplicate payments.',
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 150, duration: 12, module: 4, certArea: 'QuickBooks Online',
     keyTerms: [
       { term: 'Bill', definition: 'A vendor invoice you owe but haven\'t paid yet. Records Dr. Expense / Cr. Accounts Payable. Pay later.' },
       { term: 'Expense', definition: 'A payment made immediately (credit card, debit, cash). Records Dr. Expense / Cr. Cash/Card. No AP created.' },
-      { term: 'Vendor Credit', definition: 'A credit the vendor issued â€” refund, return, or overbilling. Applied to reduce what you owe.' },
-      { term: 'Pay Bills', definition: 'QBO workflow to pay outstanding bills â€” clears AP and records the payment.' },
+      { term: 'Vendor Credit', definition: 'A credit the vendor issued -- refund, return, or overbilling. Applied to reduce what you owe.' },
+      { term: 'Pay Bills', definition: 'QBO workflow to pay outstanding bills -- clears AP and records the payment.' },
       { term: 'Check', definition: 'QBO\'s record of a check written. Used for payees you\'re not tracking as vendors with bills.' },
-      { term: 'Memorized Transaction', definition: 'A recurring transaction QBO can auto-create on a schedule â€” recurring bills, rent, subscriptions.' },
+      { term: 'Memorized Transaction', definition: 'A recurring transaction QBO can auto-create on a schedule -- recurring bills, rent, subscriptions.' },
       { term: 'AP Aging Report', definition: 'Reports > What You Owe > AP Aging Summary. Shows all outstanding bills by age.' },
     ],
     content: `## Bills, Expenses & AP in QBO
 
-### Bill vs. Expense â€” Critical Distinction
+### Bill vs. Expense -- Critical Distinction
 
 | Situation | Use |
 |-----------|-----|
@@ -326,7 +326,7 @@ Using a Bill when it's an Expense (or vice versa) creates phantom AP balances.
   > Save
 \`\`\`
 
-Search the vendor's existing bills first â€” **never enter a duplicate invoice number.**
+Search the vendor's existing bills first -- **never enter a duplicate invoice number.**
 
 ---
 
@@ -340,7 +340,7 @@ Search the vendor's existing bills first â€” **never enter a duplicate invo
   > Save and Print (for checks) or Save (for ACH)
 \`\`\`
 
-**Best practice:** Pay bills in batches â€” weekly on the same day. Consistent cash flow management.
+**Best practice:** Pay bills in batches -- weekly on the same day. Consistent cash flow management.
 
 ---
 
@@ -376,18 +376,18 @@ Apply it when paying bills: Pay Bills > the credit will show next to the vendor'
 
 Reports > What You Owe > Accounts Payable Aging Summary
 
-Bills 31â€“60 days: escalate. Bills 61+ days: urgent. Never let bills hit 90+ without documentation.`,
+Bills 31--60 days: escalate. Bills 61+ days: urgent. Never let bills hit 90+ without documentation.`,
     quiz: [
       { q: 'You paid $250 for office supplies with a debit card immediately. Use:', options: ['Bill', 'Expense', 'Check', 'Vendor Credit'], correct: 1, explanation: 'An Expense records an immediate payment. A Bill is for pay-later vendor invoices. Using a Bill would create a false AP balance.' },
-      { q: 'Before entering a vendor bill, what should you always check first?', options: ['Vendor\'s phone number', 'Whether the invoice number already exists in QBO', 'The vendor\'s credit score', 'Your bank balance'], correct: 1, explanation: 'Search for the invoice number before entering. Duplicate invoice numbers = duplicate payments â€” a costly mistake.' },
-      { q: 'A vendor sent a credit for $150 (returned goods). How do you record it?', options: ['Delete the original bill', 'Create a Vendor Credit and apply it to the next payment', 'Record it as income', 'Subtract it from the next bill manually'], correct: 1, explanation: 'A Vendor Credit reduces what you owe. Apply it when paying bills â€” QBO shows it as an available credit against open bills.' },
-      { q: 'The AP Aging shows a $2,000 bill that is 75 days old. What do you do?', options: ['Ignore it â€” it will sort itself out', 'Escalate immediately â€” this needs urgent payment or documentation', 'Delete the bill', 'Write it off'], correct: 1, explanation: '75 days old is critical. Late payments damage vendor relationships and may incur penalties. Escalate to your supervisor immediately.' },
-      { q: 'What is the difference between Pay Bills and an Expense?', options: ['There is no difference', 'Pay Bills clears an existing AP balance; Expense records an immediate payment with no prior bill', 'Expense is only for cash purchases', 'Pay Bills is for credit cards only'], correct: 1, explanation: 'Pay Bills settles a previously recorded Bill (AP). Expense is used when no Bill was entered â€” the payment and the record happen simultaneously.' },
+      { q: 'Before entering a vendor bill, what should you always check first?', options: ['Vendor\'s phone number', 'Whether the invoice number already exists in QBO', 'The vendor\'s credit score', 'Your bank balance'], correct: 1, explanation: 'Search for the invoice number before entering. Duplicate invoice numbers = duplicate payments -- a costly mistake.' },
+      { q: 'A vendor sent a credit for $150 (returned goods). How do you record it?', options: ['Delete the original bill', 'Create a Vendor Credit and apply it to the next payment', 'Record it as income', 'Subtract it from the next bill manually'], correct: 1, explanation: 'A Vendor Credit reduces what you owe. Apply it when paying bills -- QBO shows it as an available credit against open bills.' },
+      { q: 'The AP Aging shows a $2,000 bill that is 75 days old. What do you do?', options: ['Ignore it -- it will sort itself out', 'Escalate immediately -- this needs urgent payment or documentation', 'Delete the bill', 'Write it off'], correct: 1, explanation: '75 days old is critical. Late payments damage vendor relationships and may incur penalties. Escalate to your supervisor immediately.' },
+      { q: 'What is the difference between Pay Bills and an Expense?', options: ['There is no difference', 'Pay Bills clears an existing AP balance; Expense records an immediate payment with no prior bill', 'Expense is only for cash purchases', 'Pay Bills is for credit cards only'], correct: 1, explanation: 'Pay Bills settles a previously recorded Bill (AP). Expense is used when no Bill was entered -- the payment and the record happen simultaneously.' },
     ],
   },
   {
     id: 'cc-qb-m05', track: 'crash', title: 'Bank Reconciliation in QBO',
-    subtitle: 'Step through the full QBO reconciliation workflow â€” match, adjust, and close with a zero difference.',
+    subtitle: 'Step through the full QBO reconciliation workflow -- match, adjust, and close with a zero difference.',
     moduleObjective: 'Complete a QBO bank reconciliation from start to finish, post adjusting entries, and confirm the $0 balance.',
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 175, duration: 14, module: 5, certArea: 'QuickBooks Online',
@@ -457,13 +457,13 @@ Do NOT force a zero difference by creating a random journal entry. Fix the under
 
 ### Credit Card Reconciliation
 
-Same workflow â€” Accounting > Reconcile > select credit card account. The ending balance will be the statement balance (a liability, shown as positive on the statement). Match every charge and payment listed.`,
+Same workflow -- Accounting > Reconcile > select credit card account. The ending balance will be the statement balance (a liability, shown as positive on the statement). Match every charge and payment listed.`,
     quiz: [
       { q: 'Where do you start a bank reconciliation in QBO?', options: ['Banking > Update', 'Accounting > Reconcile', 'Reports > Trial Balance', '+ New > Journal Entry'], correct: 1, explanation: 'Accounting (left sidebar) > Reconcile > select account > enter statement date and ending balance.' },
-      { q: 'The reconciliation Difference shows âˆ’$150. You should:', options: ['Create a journal entry for $150 to force zero', 'Find the missing or incorrect transaction and fix it', 'Click Finish Now â€” it will self-correct', 'Exclude $150 from the reconciliation'], correct: 1, explanation: 'Never force a zero with a journal entry. Find the actual cause â€” missing transaction, wrong amount, or duplicate.' },
+      { q: 'The reconciliation Difference shows --$150. You should:', options: ['Create a journal entry for $150 to force zero', 'Find the missing or incorrect transaction and fix it', 'Click Finish Now -- it will self-correct', 'Exclude $150 from the reconciliation'], correct: 1, explanation: 'Never force a zero with a journal entry. Find the actual cause -- missing transaction, wrong amount, or duplicate.' },
       { q: 'The beginning balance on QBO\'s reconcile screen does not match the bank statement\'s opening balance. This means:', options: ['The bank made an error', 'A prior reconciliation was changed or a prior period transaction was edited', 'Start with a fresh company file', 'The date is wrong'], correct: 1, explanation: 'A changed beginning balance almost always means a prior period transaction was added, deleted, or edited after the period was closed.' },
-      { q: 'After a successful reconciliation, what document should you save?', options: ['Bank statement only', 'The Reconciliation Report as PDF for the client file', 'A screenshot of the balance', 'Nothing â€” QBO keeps records automatically'], correct: 1, explanation: 'Save the QBO Reconciliation Report as PDF and file it. It is your documented proof that the period was reconciled.' },
-      { q: 'Can you undo a QBO reconciliation?', options: ['No â€” once done it is permanent', 'Yes â€” Accounting > Reconcile > History by Account > Undo', 'Only with accountant access', 'Only within 24 hours'], correct: 1, explanation: 'Accounting > Reconcile > History by Account > Undo. Use this sparingly and only when a prior period error must be corrected.' },
+      { q: 'After a successful reconciliation, what document should you save?', options: ['Bank statement only', 'The Reconciliation Report as PDF for the client file', 'A screenshot of the balance', 'Nothing -- QBO keeps records automatically'], correct: 1, explanation: 'Save the QBO Reconciliation Report as PDF and file it. It is your documented proof that the period was reconciled.' },
+      { q: 'Can you undo a QBO reconciliation?', options: ['No -- once done it is permanent', 'Yes -- Accounting > Reconcile > History by Account > Undo', 'Only with accountant access', 'Only within 24 hours'], correct: 1, explanation: 'Accounting > Reconcile > History by Account > Undo. Use this sparingly and only when a prior period error must be corrected.' },
     ],
   },
   {
@@ -475,7 +475,7 @@ Same workflow â€” Accounting > Reconcile > select credit card account. The 
     keyTerms: [
       { term: 'Profit and Loss (P&L)', definition: 'Shows revenue and expenses for a period. Your most-requested report.' },
       { term: 'Balance Sheet', definition: 'Shows all assets, liabilities, and equity at a specific date.' },
-      { term: 'Cash Flow Statement', definition: 'Tracks actual cash in and out â€” operating, investing, and financing activities.' },
+      { term: 'Cash Flow Statement', definition: 'Tracks actual cash in and out -- operating, investing, and financing activities.' },
       { term: 'AR Aging Summary', definition: 'Lists every customer with an outstanding balance, grouped by how overdue.' },
       { term: 'AP Aging Summary', definition: 'Lists every vendor with an unpaid bill, grouped by how overdue.' },
       { term: 'Trial Balance', definition: 'Lists all accounts with their debit/credit balances. Used to verify the books before reports are finalized.' },
@@ -504,7 +504,7 @@ Same workflow â€” Accounting > Reconcile > select credit card account. The 
 4. Click **Customize**:
    - Rows/Columns: add % of Income column
    - Filter: by Customer, Class, or Location
-5. **Save Customizations** â€” name it "Monthly P&L â€” [Client Name]"
+5. **Save Customizations** -- name it "Monthly P&L -- [Client Name]"
 
 ---
 
@@ -521,9 +521,9 @@ Shows how actual performance compares to plan. Variance column flags over/under 
 ### Exporting Reports
 
 Every QBO report has:
-- **Email** button â€” sends directly from QBO
-- **Export** button â€” download as Excel or PDF
-- **Print** button â€” print or save to PDF
+- **Email** button -- sends directly from QBO
+- **Export** button -- download as Excel or PDF
+- **Print** button -- print or save to PDF
 
 Standard file naming: \`YYYY-MM-[ClientName]-[ReportType].pdf\`
 Example: \`2026-10-AcmeInc-ProfitLoss.pdf\`
@@ -534,7 +534,7 @@ Example: \`2026-10-AcmeInc-ProfitLoss.pdf\`
 
 | Red Flag | Meaning |
 |----------|---------|
-| Revenue trending down 3+ months | Investigate â€” pricing or volume issue |
+| Revenue trending down 3+ months | Investigate -- pricing or volume issue |
 | Gross margin declining | COGS increasing or pricing too low |
 | OpEx growing faster than revenue | Efficiency problem |
 | Net loss | Cannot continue indefinitely |
@@ -544,14 +544,14 @@ Your job: flag the anomaly, summarize it, and send the report to the right perso
     quiz: [
       { q: 'A client asks for "the financials." Minimum report package includes:', options: ['P&L only', 'P&L, Balance Sheet, and AR/AP Aging', 'Bank statement and trial balance', 'Budget only'], correct: 1, explanation: 'Standard monthly package: P&L (income), Balance Sheet (position), AR Aging (who owes you), AP Aging (what you owe). Minimum four reports.' },
       { q: 'You want to compare this month\'s expenses to last year. In QBO you:', options: ['Pull two separate reports and compare manually', 'Customize the P&L to add a comparison period column', 'Use the trial balance', 'Export to Excel and calculate manually'], correct: 1, explanation: 'QBO\'s P&L Customize option lets you add a prior period comparison column directly in the report.' },
-      { q: 'The P&L shows Office Supplies at $0 this month but $500 last month. You should:', options: ['Assume no supplies were purchased', 'Flag it â€” investigate for missing entries or miscategorization', 'Close the books immediately', 'Adjust the budget'], correct: 1, explanation: 'Any recurring expense line suddenly at $0 is suspicious. Investigate before sending the report to leadership.' },
+      { q: 'The P&L shows Office Supplies at $0 this month but $500 last month. You should:', options: ['Assume no supplies were purchased', 'Flag it -- investigate for missing entries or miscategorization', 'Close the books immediately', 'Adjust the budget'], correct: 1, explanation: 'Any recurring expense line suddenly at $0 is suspicious. Investigate before sending the report to leadership.' },
       { q: 'A client says "send me the books." Best practice is to:', options: ['Export the raw transaction list', 'Export P&L, Balance Sheet, AR Aging, AP Aging as PDFs', 'Share your QBO login', 'Print everything in the reports section'], correct: 1, explanation: 'The standard financial package (P&L, Balance Sheet, AR/AP Aging) summarizes the books in a way the client can act on.' },
-      { q: 'Where is the Trial Balance in QBO?', options: ['Reports > Business Overview', 'Reports > For My Accountant', 'Reports > Who Owes You', 'Accounting > Reconcile'], correct: 1, explanation: 'Reports > For My Accountant > Trial Balance. It\'s designed for accountant/bookkeeper use â€” verifies all account balances before producing client reports.' },
+      { q: 'Where is the Trial Balance in QBO?', options: ['Reports > Business Overview', 'Reports > For My Accountant', 'Reports > Who Owes You', 'Accounting > Reconcile'], correct: 1, explanation: 'Reports > For My Accountant > Trial Balance. It\'s designed for accountant/bookkeeper use -- verifies all account balances before producing client reports.' },
     ],
   },
   {
     id: 'cc-qb-m07', track: 'crash', title: 'Month-End Close in QBO',
-    subtitle: 'Execute the full QuickBooks month-end close workflow â€” reconcile, post adjustments, lock, and deliver reports.',
+    subtitle: 'Execute the full QuickBooks month-end close workflow -- reconcile, post adjustments, lock, and deliver reports.',
     moduleObjective: 'Complete a full QBO month-end close and deliver a finalized report package.',
     courseObjective: CC_QB_OBJ, crashId: 'cc-quickbooks', crashTitle: 'QuickBooks Online', level: 'Basic',
     xp: 175, duration: 12, module: 7, certArea: 'QuickBooks Online',
@@ -569,20 +569,20 @@ Your job: flag the anomaly, summarize it, and send the report to the right perso
 ### QBO Month-End Close Checklist
 
 \`\`\`
-â–¡ 1. Enter all transactions for the period (verify nothing is missing)
-â–¡ 2. Process all bank feed transactions to zero in For Review
-â–¡ 3. Reconcile all bank accounts (difference = $0)
-â–¡ 4. Reconcile all credit card accounts (difference = $0)
-â–¡ 5. Review AR Aging â€” apply any unapplied payments
-â–¡ 6. Review AP Aging â€” confirm no overdue bills need escalation
-â–¡ 7. Post adjusting journal entries (accruals, prepaid amortization, depreciation)
-â–¡ 8. Verify Undeposited Funds = $0
-â–¡ 9. Run Trial Balance â€” confirm it balances
-â–¡ 10. Review P&L for anomalies (zeros where they shouldn't be, large variances)
-â–¡ 11. Review Balance Sheet â€” verify equity ties to prior period + net income
-â–¡ 12. Export and save reconciliation reports
-â–¡ 13. Lock the period: Gear > Account and Settings > Advanced > Close the Books
-â–¡ 14. Export and send report package to client/supervisor
+?--? 1. Enter all transactions for the period (verify nothing is missing)
+?--? 2. Process all bank feed transactions to zero in For Review
+?--? 3. Reconcile all bank accounts (difference = $0)
+?--? 4. Reconcile all credit card accounts (difference = $0)
+?--? 5. Review AR Aging -- apply any unapplied payments
+?--? 6. Review AP Aging -- confirm no overdue bills need escalation
+?--? 7. Post adjusting journal entries (accruals, prepaid amortization, depreciation)
+?--? 8. Verify Undeposited Funds = $0
+?--? 9. Run Trial Balance -- confirm it balances
+?--? 10. Review P&L for anomalies (zeros where they shouldn't be, large variances)
+?--? 11. Review Balance Sheet -- verify equity ties to prior period + net income
+?--? 12. Export and save reconciliation reports
+?--? 13. Lock the period: Gear > Account and Settings > Advanced > Close the Books
+?--? 14. Export and send report package to client/supervisor
 \`\`\`
 
 ---
@@ -599,7 +599,7 @@ Your job: flag the anomaly, summarize it, and send the report to the right perso
   > Save
 \`\`\`
 
-Every AJE must have a memo. "Adjustment" is not a memo â€” be specific.
+Every AJE must have a memo. "Adjustment" is not a memo -- be specific.
 
 ---
 
@@ -608,7 +608,7 @@ Every AJE must have a memo. "Adjustment" is not a memo â€” be specific.
 1. Create a **Credit Memo** for the customer
 2. Set the account to **Bad Debt Expense** (create this account if needed)
 3. Apply the credit memo to the uncollectable invoice
-4. The invoice is now zero â€” bad debt is recorded as an expense
+4. The invoice is now zero -- bad debt is recorded as an expense
 
 ---
 
@@ -639,7 +639,7 @@ Send with a brief 3-line summary: revenue, net income, cash balance. Clients sho
     quiz: [
       { q: 'When should you lock the QBO period?', options: ['At the start of the month', 'After all close steps are completed and the report package is approved', 'Only at year-end', 'Before reconciliation'], correct: 1, explanation: 'Lock only after reconciliation, adjusting entries, report review, and supervisor approval. Locking early blocks legitimate corrections.' },
       { q: 'Every adjusting journal entry memo should:', options: ['Say "Adjustment"', 'Specifically describe WHY the entry exists (what it corrects or records)', 'Be left blank for the accountant', 'Reference only the account name'], correct: 1, explanation: 'Vague memos make future audits and reviews impossible. Document WHY: "Accrue Oct wages paid Nov 5" is good; "adjustment" is not.' },
-      { q: 'A client asks you to edit a transaction from a locked period without explanation. You should:', options: ['Edit it â€” client requests take priority', 'Unlock and edit without question', 'Ask for the reason; do not unlock without documented approval', 'Delete the transaction instead'], correct: 2, explanation: 'Period locks exist to protect financial integrity. Require documented reason and supervisor approval before unlocking.' },
+      { q: 'A client asks you to edit a transaction from a locked period without explanation. You should:', options: ['Edit it -- client requests take priority', 'Unlock and edit without question', 'Ask for the reason; do not unlock without documented approval', 'Delete the transaction instead'], correct: 2, explanation: 'Period locks exist to protect financial integrity. Require documented reason and supervisor approval before unlocking.' },
       { q: 'Undeposited Funds shows $1,500 at month-end. This means:', options: ['Everything is fine', 'Payments were received but the corresponding bank deposit has not been posted', 'There is a bank error', 'Revenue is understated'], correct: 1, explanation: 'Undeposited Funds should be zero after posting all deposits. An uncleared balance means a bank deposit step was missed.' },
       { q: 'What is the correct file naming for a October 2026 P&L for "Acme Inc"?', options: ['P&L-October.pdf', '2026-10-AcmeInc-ProfitLoss.pdf', 'ProfitLoss_Acme.pdf', 'Acme-October-Report.pdf'], correct: 1, explanation: 'Use YYYY-MM-Client-ReportType.pdf. Date-first naming sorts files chronologically; client name keeps multi-client folders organized.' },
     ],
@@ -653,10 +653,10 @@ Send with a brief 3-line summary: revenue, net income, cash balance. Clients sho
     keyTerms: [
       { term: 'QBO Receipt Capture', definition: 'Built-in feature to photograph receipts via mobile app. OCR extracts data and creates draft transactions.' },
       { term: 'Auto-Add Rules', definition: 'Bank Rules set to automatically add matching transactions without manual review. Use with caution.' },
-      { term: 'Recurring Transactions', definition: 'Scheduled QBO transactions that auto-post on a defined schedule â€” invoices, bills, journal entries.' },
+      { term: 'Recurring Transactions', definition: 'Scheduled QBO transactions that auto-post on a defined schedule -- invoices, bills, journal entries.' },
       { term: 'Class Tracking', definition: 'Tag transactions by department, project, or location for segment-level P&L reporting.' },
       { term: 'Custom Fields', definition: 'Add fields to invoices and transactions specific to the client\'s business (PO number, project code, etc.).' },
-      { term: 'QBO API / Integrations', definition: 'QBO connects to 750+ apps â€” payroll (Gusto), CRM (Salesforce), time tracking (TSheets), e-commerce (Shopify).' },
+      { term: 'QBO API / Integrations', definition: 'QBO connects to 750+ apps -- payroll (Gusto), CRM (Salesforce), time tracking (TSheets), e-commerce (Shopify).' },
       { term: 'Batch Actions', definition: 'Select multiple transactions in QBO and apply the same action (categorize, delete, export) at once.' },
     ],
     content: `## Advanced QBO: Automation & AI Integration
@@ -698,7 +698,7 @@ Client gets invoiced automatically. You review and confirm in the Templates list
 4. You verify and approve in 5 seconds
 5. Receipt auto-attached to the transaction
 
-**For high-volume clients:** Use Dext or Hubdoc â€” more powerful OCR and client portal.
+**For high-volume clients:** Use Dext or Hubdoc -- more powerful OCR and client portal.
 
 ---
 
@@ -722,19 +722,19 @@ Client gets invoiced automatically. You review and confirm in the Templates list
 
 | Challenge | Solution |
 |-----------|---------|
-| 10 clients Ã— 1hr bank feed review/month | Bank Rules â†’ 10 min/client |
-| Monthly invoice creation | Recurring Templates â†’ 0 min |
-| Report package preparation | Saved Custom Reports â†’ 5 min export |
-| Client receipt collection | QBO mobile / Dext â†’ no manual entry |
-| AR follow-up emails | Claude prompts â†’ 2 min/client |
+| 10 clients ?-- 1hr bank feed review/month | Bank Rules ?*' 10 min/client |
+| Monthly invoice creation | Recurring Templates ?*' 0 min |
+| Report package preparation | Saved Custom Reports ?*' 5 min export |
+| Client receipt collection | QBO mobile / Dext ?*' no manual entry |
+| AR follow-up emails | Claude prompts ?*' 2 min/client |
 
-With automation + AI, a skilled bookkeeper can handle 3â€“4Ã— the client load of a non-automated one. That is your competitive advantage on the job market.`,
+With automation + AI, a skilled bookkeeper can handle 3--4?-- the client load of a non-automated one. That is your competitive advantage on the job market.`,
     quiz: [
       { q: 'A client pays the same $3,500 monthly retainer invoice every month. Best approach?', options: ['Create the invoice manually each month', 'Set up a Recurring Invoice Template on a monthly schedule', 'Copy last month\'s invoice each time', 'Have the client remind you each month'], correct: 1, explanation: 'Recurring Invoice Templates auto-generate the invoice on schedule. Zero manual work for a repeating charge.' },
-      { q: 'QBO receipt capture uses which technology to extract data from photos?', options: ['Manual data entry by QBO staff', 'OCR (Optical Character Recognition) to read vendor, date, and amount', 'AI that connects to vendor systems', 'Barcode scanning only'], correct: 1, explanation: 'QBO uses OCR to extract structured data from receipt photos â€” vendor name, date, amount. Creates a draft transaction for your review.' },
-      { q: 'You use "Auto-Add" bank rules. Best practice for managing them?', options: ['Never use Auto-Add â€” too risky', 'Review the auto-added transactions weekly to catch any mis-categorizations', 'Set all rules to Auto-Add for maximum efficiency', 'Only use for amounts under $10'], correct: 1, explanation: 'Auto-Add is efficient but requires regular spot-checks. A rule can mis-fire on an unusual transaction â€” weekly review catches errors before they compound.' },
+      { q: 'QBO receipt capture uses which technology to extract data from photos?', options: ['Manual data entry by QBO staff', 'OCR (Optical Character Recognition) to read vendor, date, and amount', 'AI that connects to vendor systems', 'Barcode scanning only'], correct: 1, explanation: 'QBO uses OCR to extract structured data from receipt photos -- vendor name, date, amount. Creates a draft transaction for your review.' },
+      { q: 'You use "Auto-Add" bank rules. Best practice for managing them?', options: ['Never use Auto-Add -- too risky', 'Review the auto-added transactions weekly to catch any mis-categorizations', 'Set all rules to Auto-Add for maximum efficiency', 'Only use for amounts under $10'], correct: 1, explanation: 'Auto-Add is efficient but requires regular spot-checks. A rule can mis-fire on an unusual transaction -- weekly review catches errors before they compound.' },
       { q: 'A client asks for their "monthly numbers." You should send:', options: ['A screenshot of the dashboard', 'P&L, Balance Sheet, AR/AP Aging as PDFs with a 3-line summary', 'The raw transaction export', 'Just the bank reconciliation'], correct: 1, explanation: 'Professional report delivery: the standard package + a brief narrative. The 3-line summary helps non-financial clients act on the numbers.' },
-      { q: 'Which tool is best for high-volume receipt processing with a dedicated client portal?', options: ['QBO mobile app only', 'Dext or Hubdoc â€” more powerful OCR and client portal', 'Email receipts manually', 'Google Drive shared folder'], correct: 1, explanation: 'For high-volume clients, Dext/Hubdoc offer a dedicated client-facing portal, better OCR, and deeper QBO integration than QBO\'s built-in receipt capture.' },
+      { q: 'Which tool is best for high-volume receipt processing with a dedicated client portal?', options: ['QBO mobile app only', 'Dext or Hubdoc -- more powerful OCR and client portal', 'Email receipts manually', 'Google Drive shared folder'], correct: 1, explanation: 'For high-volume clients, Dext/Hubdoc offer a dedicated client-facing portal, better OCR, and deeper QBO integration than QBO\'s built-in receipt capture.' },
     ],
   },
 ]
