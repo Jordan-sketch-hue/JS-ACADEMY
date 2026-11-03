@@ -1,6 +1,6 @@
-import type { Course } from '../courses'
+﻿import type { Course } from '../courses'
 
-const CC_JAVA_OBJ = 'Master the JVM ecosystem — write production-quality Java, understand OOP deeply, and pick up Kotlin\'s concise syntax for modern Android and backend development.'
+const CC_JAVA_OBJ = 'Master the JVM ecosystem â€” write production-quality Java, understand OOP deeply, and pick up Kotlin\'s concise syntax for modern Android and backend development.'
 
 export const crashJavaCourses: Course[] = [
   {
@@ -10,10 +10,10 @@ export const crashJavaCourses: Course[] = [
     courseObjective: CC_JAVA_OBJ, crashId: 'cc-java', crashTitle: 'Java / Kotlin', level: 'Basic',
     xp: 155, duration: 12, module: 1, certArea: 'Java / Kotlin Crash Course',
     keyTerms: [
-      { term: 'JDK', definition: 'Java Development Kit — the full toolchain: compiler (javac), runtime (JRE), and standard library. Download JDK 21 LTS from adoptium.net.' },
-      { term: 'JVM', definition: 'Java Virtual Machine — the runtime that executes bytecode. Your .java source compiles to .class bytecode; JVM runs that bytecode on any OS.' },
+      { term: 'JDK', definition: 'Java Development Kit â€” the full toolchain: compiler (javac), runtime (JRE), and standard library. Download JDK 21 LTS from adoptium.net.' },
+      { term: 'JVM', definition: 'Java Virtual Machine â€” the runtime that executes bytecode. Your .java source compiles to .class bytecode; JVM runs that bytecode on any OS.' },
       { term: 'Bytecode', definition: 'The intermediate compiled format (.class files) that the JVM interprets or JIT-compiles to native machine code at runtime.' },
-      { term: 'main method', definition: 'public static void main(String[] args) — the entry point of every standalone Java program. JVM calls this first.' },
+      { term: 'main method', definition: 'public static void main(String[] args) â€” the entry point of every standalone Java program. JVM calls this first.' },
       { term: 'Package', definition: 'A namespace grouping related classes. Declared at the top: package com.example.app. Mirrors the directory structure on disk.' },
       { term: 'System.out.println', definition: 'The standard way to print to console. System is a class, out is a PrintStream field, println is a method.' },
     ],
@@ -21,9 +21,9 @@ export const crashJavaCourses: Course[] = [
 
 ### What Is the JVM and Why Does It Matter?
 
-Java's core promise is **write once, run anywhere**. You write Java source code (.java), the compiler (javac) turns it into bytecode (.class), and the JVM runs that bytecode on any machine — Windows, macOS, Linux — without recompiling. The JVM also handles memory management through garbage collection, so you never call free() like in C.
+Java's core promise is **write once, run anywhere**. You write Java source code (.java), the compiler (javac) turns it into bytecode (.class), and the JVM runs that bytecode on any machine â€” Windows, macOS, Linux â€” without recompiling. The JVM also handles memory management through garbage collection, so you never call free() like in C.
 
-The JVM ecosystem is massive. Java runs Android apps, the bulk of enterprise backends, distributed systems at Google and LinkedIn, and scientific computing pipelines. Kotlin — which we cover in Module 7 — also compiles to JVM bytecode, making everything you learn here directly transferable.
+The JVM ecosystem is massive. Java runs Android apps, the bulk of enterprise backends, distributed systems at Google and LinkedIn, and scientific computing pipelines. Kotlin â€” which we cover in Module 7 â€” also compiles to JVM bytecode, making everything you learn here directly transferable.
 
 ---
 
@@ -37,7 +37,7 @@ brew install --cask temurin@21
 java -version   # should print: openjdk 21.x.x
 \`\`\`
 
-**Windows:** Download the .msi installer from https://adoptium.net — select JDK 21, Windows, x64. Run it. Open a new terminal and verify:
+**Windows:** Download the .msi installer from https://adoptium.net â€” select JDK 21, Windows, x64. Run it. Open a new terminal and verify:
 \`\`\`bash
 java -version
 javac -version
@@ -57,7 +57,7 @@ java -version
 IntelliJ is the professional IDE for Java. The Community Edition is free and has everything you need.
 
 1. Download IntelliJ IDEA Community from jetbrains.com/idea
-2. Open it → New Project → Java → select JDK 21
+2. Open it â†’ New Project â†’ Java â†’ select JDK 21
 3. Name the project: JavaCrashCourse
 4. IntelliJ creates the project structure: src/ for source files, out/ for compiled bytecode
 
@@ -65,10 +65,10 @@ IntelliJ is the professional IDE for Java. The Community Edition is free and has
 
 ---
 
-### The Compile–Run Cycle
+### The Compileâ€“Run Cycle
 
 \`\`\`
-HelloWorld.java  →  javac HelloWorld.java  →  HelloWorld.class  →  java HelloWorld
+HelloWorld.java  â†’  javac HelloWorld.java  â†’  HelloWorld.class  â†’  java HelloWorld
    source              compiler                 bytecode              JVM runs it
 \`\`\`
 
@@ -120,10 +120,10 @@ public class TempConverter {
         double boiling = 100.0;
         double bodyTemp = 98.6;
 
-        System.out.printf("%.1f°C = %.1f°F%n",
+        System.out.printf("%.1fÂ°C = %.1fÂ°F%n",
             boiling, celsiusToFahrenheit(boiling));
 
-        System.out.printf("%.1f°F = %.1f°C%n",
+        System.out.printf("%.1fÂ°F = %.1fÂ°C%n",
             bodyTemp, fahrenheitToCelsius(bodyTemp));
     }
 }
@@ -135,9 +135,9 @@ public class TempConverter {
 
 ### Static vs. Instance Members
 
-Everything in the main method above is \`static\` — it belongs to the class itself, not to any object. You call static methods with: \`ClassName.methodName()\` or just \`methodName()\` from within the same class.
+Everything in the main method above is \`static\` â€” it belongs to the class itself, not to any object. You call static methods with: \`ClassName.methodName()\` or just \`methodName()\` from within the same class.
 
-In Object-Oriented Java (Modules 3–5), you'll create **instances** of classes — objects that hold their own state. Static is the entry point; instances are the architecture.
+In Object-Oriented Java (Modules 3â€“5), you'll create **instances** of classes â€” objects that hold their own state. Static is the entry point; instances are the architecture.
 
 ---
 
@@ -158,9 +158,9 @@ String msg = String.format("Name: %s, Length: %d", name, len);
 System.out.println(msg);
 \`\`\`
 
-Strings in Java are **immutable** — every operation creates a new String object. For heavy string building, use StringBuilder.`,
+Strings in Java are **immutable** â€” every operation creates a new String object. For heavy string building, use StringBuilder.`,
     quiz: [
-      { q: 'What does the JVM compile Java source code (.java) into before executing it?', options: ['Native machine code', 'Bytecode (.class files)', 'Assembly language', 'JavaScript'], correct: 1, explanation: 'javac compiles .java source into .class bytecode. The JVM then interprets or JIT-compiles that bytecode to native machine code at runtime — enabling "write once, run anywhere."' },
+      { q: 'What does the JVM compile Java source code (.java) into before executing it?', options: ['Native machine code', 'Bytecode (.class files)', 'Assembly language', 'JavaScript'], correct: 1, explanation: 'javac compiles .java source into .class bytecode. The JVM then interprets or JIT-compiles that bytecode to native machine code at runtime â€” enabling "write once, run anywhere."' },
       { q: 'What is the correct signature of the Java entry point method?', options: ['public void main()', 'static main(String args)', 'public static void main(String[] args)', 'void start(String[] args)'], correct: 2, explanation: 'The JVM looks specifically for public static void main(String[] args). Every word matters: public (accessible), static (no instance needed), void (no return), String[] args (command-line arguments).' },
       { q: 'Why must the filename match the public class name in Java?', options: ['It is just a convention', 'The JVM uses the filename to locate and load the class', 'The compiler cannot run otherwise', 'Both B and C'], correct: 3, explanation: 'The Java compiler and classloader use the filename to locate classes. If HelloWorld.java contains public class HelloWorld, the classloader knows where to find it. Mismatch causes a compile error.' },
       { q: 'What does System.out.printf("%.2f", 3.14159) print?', options: ['3.14', '3.14159', '3.1416', '%.2f'], correct: 0, explanation: '%.2f formats a floating-point number with exactly 2 decimal places. 3.14159 rounded to 2 decimal places is 3.14.' },
@@ -216,7 +216,7 @@ Strings in Java are **immutable** — every operation creates a new String objec
     keyTerms: [
       { term: 'Primitive Types', definition: 'Java\'s 8 built-in types: byte, short, int, long, float, double, boolean, char. Stored on the stack by value, not as objects.' },
       { term: 'Autoboxing', definition: 'Java\'s automatic conversion between primitive types (int) and their wrapper class equivalents (Integer). Enables primitives in collections.' },
-      { term: 'Type Casting', definition: 'Explicitly converting between numeric types. Widening (int → long) is automatic. Narrowing (double → int) requires explicit cast and may lose data.' },
+      { term: 'Type Casting', definition: 'Explicitly converting between numeric types. Widening (int â†’ long) is automatic. Narrowing (double â†’ int) requires explicit cast and may lose data.' },
       { term: 'Enhanced for loop', definition: 'The for-each loop: for (int x : array). Iterates every element without managing an index. Use when you don\'t need the index.' },
       { term: 'Switch Expression', definition: 'Java 14+ feature: switch (day) { case MONDAY -> "Work"; default -> "Other"; }. Returns a value, no fall-through.' },
       { term: 'Ternary Operator', definition: 'Compact if/else: condition ? valueIfTrue : valueIfFalse. Good for simple assignments, avoid nesting.' },
@@ -227,11 +227,11 @@ Strings in Java are **immutable** — every operation creates a new String objec
 
 Java has two categories of types:
 
-**Primitive types** — stored by value on the stack:
+**Primitive types** â€” stored by value on the stack:
 \`\`\`java
 byte   b = 127;           // 8-bit integer:  -128 to 127
 short  s = 32767;         // 16-bit integer: -32,768 to 32,767
-int    i = 2_147_483_647; // 32-bit integer: ±2.1 billion  (default integer type)
+int    i = 2_147_483_647; // 32-bit integer: Â±2.1 billion  (default integer type)
 long   l = 9_223_372_036_854_775_807L; // 64-bit: note the L suffix
 float  f = 3.14f;         // 32-bit float: note the f suffix
 double d = 3.141592653589793; // 64-bit float (default floating-point type)
@@ -239,9 +239,9 @@ boolean flag = true;      // true or false only
 char   c = 'A';           // 16-bit Unicode character (note single quotes)
 \`\`\`
 
-Underscores in numeric literals (2_147_483_647) are legal and improve readability — they don't affect the value.
+Underscores in numeric literals (2_147_483_647) are legal and improve readability â€” they don't affect the value.
 
-**Reference types** — objects stored on the heap; variables hold a reference (pointer):
+**Reference types** â€” objects stored on the heap; variables hold a reference (pointer):
 \`\`\`java
 String  name = "Jordan";       // most common reference type
 int[]   scores = {95, 87, 91}; // array of primitives
@@ -252,20 +252,20 @@ Integer boxed = 42;            // Integer is the wrapper class for int
 
 ### Type Casting
 
-**Widening** (safe, automatic — smaller type into larger type):
+**Widening** (safe, automatic â€” smaller type into larger type):
 \`\`\`java
 int i = 100;
 long l = i;      // automatic widening
 double d = i;    // automatic widening
 \`\`\`
 
-**Narrowing** (potentially lossy — requires explicit cast):
+**Narrowing** (potentially lossy â€” requires explicit cast):
 \`\`\`java
 double pi = 3.14159;
-int truncated = (int) pi;  // → 3 (decimal portion cut off, not rounded)
+int truncated = (int) pi;  // â†’ 3 (decimal portion cut off, not rounded)
 
 long big = 10_000_000_000L;
-int overflow = (int) big;  // → unpredictable — value may overflow
+int overflow = (int) big;  // â†’ unpredictable â€” value may overflow
 \`\`\`
 
 Always check the range before narrowing. Use \`Math.round()\` if you need rounding instead of truncation.
@@ -280,7 +280,7 @@ int a = 17, b = 5;
 System.out.println(a + b);   // 22
 System.out.println(a - b);   // 12
 System.out.println(a * b);   // 85
-System.out.println(a / b);   // 3  (integer division — decimal dropped)
+System.out.println(a / b);   // 3  (integer division â€” decimal dropped)
 System.out.println(a % b);   // 2  (modulus: remainder of 17/5)
 
 double x = 17.0, y = 5.0;
@@ -407,8 +407,8 @@ for (int i = 0; i < 10; i++) {
 Java's collections can only hold objects, not primitives. Autoboxing handles the conversion automatically:
 
 \`\`\`java
-Integer boxedInt = 42;        // autoboxing: int → Integer
-int primitive = boxedInt;     // unboxing: Integer → int
+Integer boxedInt = 42;        // autoboxing: int â†’ Integer
+int primitive = boxedInt;     // unboxing: Integer â†’ int
 
 // Common operations on wrapper classes:
 int max = Integer.MAX_VALUE;          // 2147483647
@@ -416,7 +416,7 @@ int parsed = Integer.parseInt("123"); // parse String to int
 String asString = Integer.toString(42); // int to String
 \`\`\`
 
-Be careful with \`==\` on Integer objects — it compares references, not values. Always use \`.equals()\` for object comparison:
+Be careful with \`==\` on Integer objects â€” it compares references, not values. Always use \`.equals()\` for object comparison:
 \`\`\`java
 Integer a = 200, b = 200;
 System.out.println(a == b);       // false (different objects above cache range)
@@ -426,23 +426,23 @@ System.out.println(a.equals(b));  // true  (always use this for object equality)
       { q: 'What is the result of 17 / 5 in Java when both operands are ints?', options: ['3.4', '3', '4', '2'], correct: 1, explanation: 'Integer division in Java truncates the decimal. 17 / 5 = 3, remainder 2. To get 3.4, at least one operand must be a double: 17.0 / 5 or (double) 17 / 5.' },
       { q: 'Which loop is guaranteed to execute its body at least once?', options: ['for', 'while', 'do-while', 'enhanced for'], correct: 2, explanation: 'The do-while loop evaluates its condition AFTER executing the body. Even if the condition is false initially, the body runs once. Use it when you need at least one execution (e.g., prompt-until-valid patterns).' },
       { q: 'Why should you use .equals() instead of == to compare String or Integer objects?', options: ['== is slower', '== compares references (memory addresses), not values', '.equals() is required by the compiler', '== only works on primitives in some JVMs'], correct: 1, explanation: '== checks whether two variables point to the same object in memory. Two Integer objects with value 200 may be stored at different memory addresses, so == returns false even though their values are equal. .equals() compares values.' },
-      { q: 'What does (int) 3.99 evaluate to in Java?', options: ['4', '3', '3.99', 'Compile error'], correct: 1, explanation: 'Casting a double to int truncates (cuts off) the decimal — it does not round. So (int) 3.99 = 3. To round, use (int) Math.round(3.99) = 4.' },
+      { q: 'What does (int) 3.99 evaluate to in Java?', options: ['4', '3', '3.99', 'Compile error'], correct: 1, explanation: 'Casting a double to int truncates (cuts off) the decimal â€” it does not round. So (int) 3.99 = 3. To round, use (int) Math.round(3.99) = 4.' },
     ],
     ide: {
       language: 'java',
-      task: 'Write a FizzBuzz program that prints numbers 1–30. For multiples of 3 print "Fizz", for multiples of 5 print "Buzz", for multiples of both print "FizzBuzz". Then compute and print the sum of all non-FizzBuzz numbers using a separate loop.',
+      task: 'Write a FizzBuzz program that prints numbers 1â€“30. For multiples of 3 print "Fizz", for multiples of 5 print "Buzz", for multiples of both print "FizzBuzz". Then compute and print the sum of all non-FizzBuzz numbers using a separate loop.',
       starterCode: `public class FizzBuzz {
     public static void main(String[] args) {
-        // Part 1: FizzBuzz 1–30
+        // Part 1: FizzBuzz 1â€“30
         for (int i = 1; i <= 30; i++) {
             // TODO: print FizzBuzz, Fizz, Buzz, or the number
         }
 
         System.out.println("---");
 
-        // Part 2: Sum all numbers 1–30 that are NOT divisible by 3 or 5
+        // Part 2: Sum all numbers 1â€“30 that are NOT divisible by 3 or 5
         int sum = 0;
-        // TODO: loop 1–30, add to sum only if not divisible by 3 or 5
+        // TODO: loop 1â€“30, add to sum only if not divisible by 3 or 5
         System.out.println("Sum of non-FizzBuzz numbers: " + sum);
     }
 }`,
@@ -489,7 +489,7 @@ System.out.println(a.equals(b));  // true  (always use this for object equality)
       { term: 'Constructor', definition: 'A special method with the same name as the class, no return type, called with new. Initializes object state at creation time.' },
       { term: 'this keyword', definition: 'Reference to the current object instance. Used to disambiguate between field names and parameter names, or to call another constructor.' },
       { term: 'Method Overloading', definition: 'Multiple methods with the same name but different parameter lists. Java picks the right one at compile time based on argument types.' },
-      { term: 'Pass by Value', definition: 'Java always passes by value. For primitives, the value is copied. For objects, the reference (address) is copied — not the object itself.' },
+      { term: 'Pass by Value', definition: 'Java always passes by value. For primitives, the value is copied. For objects, the reference (address) is copied â€” not the object itself.' },
       { term: 'Access Modifiers', definition: 'private: class-only. package-private (default): same package. protected: package + subclasses. public: everywhere.' },
     ],
     content: `## Methods & OOP Fundamentals
@@ -511,7 +511,7 @@ public static void printLine(String msg) {
     System.out.println(">>> " + msg);
 }
 
-// Multiple return points — valid but use sparingly
+// Multiple return points â€” valid but use sparingly
 public static String classify(int n) {
     if (n < 0) return "negative";
     if (n == 0) return "zero";
@@ -554,12 +554,12 @@ A class defines a blueprint. \`new\` creates an instance of that blueprint with 
 
 \`\`\`java
 public class BankAccount {
-    // Fields — private: only this class can access them directly
+    // Fields â€” private: only this class can access them directly
     private String owner;
     private double balance;
     private int transactionCount;
 
-    // Constructor — called with: BankAccount acct = new BankAccount("Jordan", 1000.0)
+    // Constructor â€” called with: BankAccount acct = new BankAccount("Jordan", 1000.0)
     public BankAccount(String owner, double initialBalance) {
         this.owner = owner;          // 'this.owner' = field; 'owner' alone = parameter
         this.balance = initialBalance;
@@ -610,7 +610,7 @@ System.out.println(acct);              // BankAccount[Jordan: $650.00, 2 txns]
 System.out.println(acct.getBalance()); // 650.0
 
 boolean failed = acct.withdraw(10000.0);
-System.out.println(failed);            // false — insufficient funds
+System.out.println(failed);            // false â€” insufficient funds
 \`\`\`
 
 ---
@@ -626,7 +626,7 @@ public static void doubleIt(int x) {
 }
 int n = 5;
 doubleIt(n);
-System.out.println(n);  // still 5 — original unchanged
+System.out.println(n);  // still 5 â€” original unchanged
 
 // Objects: can mutate through the reference
 public static void deposit100(BankAccount acct) {
@@ -634,7 +634,7 @@ public static void deposit100(BankAccount acct) {
 }
 BankAccount a = new BankAccount("Test", 500.0);
 deposit100(a);
-System.out.println(a.getBalance());  // 600.0 — the object was mutated
+System.out.println(a.getBalance());  // 600.0 â€” the object was mutated
 
 // But reassigning the reference inside the method has no effect outside
 public static void reassign(BankAccount acct) {
@@ -657,11 +657,11 @@ public String toString() {
 }
 \`\`\`
 
-Every class in Java implicitly extends \`Object\`. \`Object\` has \`toString()\`, \`equals()\`, and \`hashCode()\` — you should override all three in well-designed value classes.`,
+Every class in Java implicitly extends \`Object\`. \`Object\` has \`toString()\`, \`equals()\`, and \`hashCode()\` â€” you should override all three in well-designed value classes.`,
     quiz: [
-      { q: 'What is the result of calling the following method with n=5: public static void triple(int n) { n *= 3; }', options: ['n becomes 15 in the caller', 'n is unchanged in the caller', 'The method returns 15', 'Compile error — void methods cannot modify parameters'], correct: 1, explanation: 'Java is pass-by-value for primitives. The method receives a copy of 5. Multiplying the copy by 3 gives 15 locally, but the original variable in the caller is unchanged.' },
-      { q: 'What does this(owner, 0.0) do inside a constructor?', options: ['Calls a static method named this', 'Creates a new instance of the class', 'Calls another constructor in the same class', 'References the superclass constructor'], correct: 2, explanation: 'this(...) inside a constructor calls another constructor in the same class — called constructor chaining. It must be the first statement in the constructor body.' },
-      { q: 'Which access modifier restricts a field to be accessible only within the class it is declared in?', options: ['public', 'protected', 'package-private (no modifier)', 'private'], correct: 3, explanation: 'private fields are only accessible within the class that declares them. This enforces encapsulation — external code must use public methods to interact with the state.' },
+      { q: 'What is the result of calling the following method with n=5: public static void triple(int n) { n *= 3; }', options: ['n becomes 15 in the caller', 'n is unchanged in the caller', 'The method returns 15', 'Compile error â€” void methods cannot modify parameters'], correct: 1, explanation: 'Java is pass-by-value for primitives. The method receives a copy of 5. Multiplying the copy by 3 gives 15 locally, but the original variable in the caller is unchanged.' },
+      { q: 'What does this(owner, 0.0) do inside a constructor?', options: ['Calls a static method named this', 'Creates a new instance of the class', 'Calls another constructor in the same class', 'References the superclass constructor'], correct: 2, explanation: 'this(...) inside a constructor calls another constructor in the same class â€” called constructor chaining. It must be the first statement in the constructor body.' },
+      { q: 'Which access modifier restricts a field to be accessible only within the class it is declared in?', options: ['public', 'protected', 'package-private (no modifier)', 'private'], correct: 3, explanation: 'private fields are only accessible within the class that declares them. This enforces encapsulation â€” external code must use public methods to interact with the state.' },
       { q: 'What is method overloading?', options: ['Replacing a parent class method with a different implementation', 'Multiple methods with the same name and same parameters but different return types', 'Multiple methods with the same name but different parameter lists', 'Calling the same method more than once'], correct: 2, explanation: 'Overloading = same name, different parameter list (different number, types, or order of parameters). Return type alone is not enough to distinguish overloaded methods.' },
     ],
     ide: {
@@ -970,10 +970,10 @@ public class LuxuryAccount extends BankAccount {
 }
 \`\`\``,
     quiz: [
-      { q: 'A variable of type Animal holds a Dog instance. When you call speak() on it, which implementation runs?', options: ['Animal.speak()', 'Dog.speak()', 'Both run in sequence', 'Compile error — must cast to Dog first'], correct: 1, explanation: 'This is polymorphism (dynamic dispatch). Java determines the actual object type at runtime and calls the most specific override. The variable type is Animal, but the object is Dog, so Dog.speak() runs.' },
+      { q: 'A variable of type Animal holds a Dog instance. When you call speak() on it, which implementation runs?', options: ['Animal.speak()', 'Dog.speak()', 'Both run in sequence', 'Compile error â€” must cast to Dog first'], correct: 1, explanation: 'This is polymorphism (dynamic dispatch). Java determines the actual object type at runtime and calls the most specific override. The variable type is Animal, but the object is Dog, so Dog.speak() runs.' },
       { q: 'Can you instantiate an abstract class directly with new?', options: ['Yes, always', 'Yes, if it has a constructor', 'No, you must extend it and implement abstract methods', 'Yes, if all abstract methods have default implementations'], correct: 2, explanation: 'Abstract classes cannot be instantiated with new. They exist only as base types. You must create a concrete subclass that implements all abstract methods, then instantiate the subclass.' },
-      { q: 'What is the key difference between an abstract class and an interface?', options: ['Interfaces can have methods; abstract classes cannot', 'Abstract classes can have fields and constructors; interfaces (traditionally) define only method contracts', 'A class can extend multiple abstract classes but implement only one interface', 'There is no meaningful difference in modern Java'], correct: 1, explanation: 'Abstract classes can have instance fields, constructors, and concrete methods — they model "is-a" with shared state. Interfaces define behavioral contracts — a class can implement multiple interfaces but only extend one abstract class.' },
-      { q: 'What does super() do when called inside a constructor?', options: ['Creates a new superclass instance', 'Calls the no-arg constructor of Object', 'Calls the parent class constructor — must be the first statement', 'Calls the overridden version of the current method'], correct: 2, explanation: 'super() inside a constructor calls the parent class constructor. If not written explicitly and the parent has no no-arg constructor, you\'ll get a compile error. It must always be the first line of the constructor.' },
+      { q: 'What is the key difference between an abstract class and an interface?', options: ['Interfaces can have methods; abstract classes cannot', 'Abstract classes can have fields and constructors; interfaces (traditionally) define only method contracts', 'A class can extend multiple abstract classes but implement only one interface', 'There is no meaningful difference in modern Java'], correct: 1, explanation: 'Abstract classes can have instance fields, constructors, and concrete methods â€” they model "is-a" with shared state. Interfaces define behavioral contracts â€” a class can implement multiple interfaces but only extend one abstract class.' },
+      { q: 'What does super() do when called inside a constructor?', options: ['Creates a new superclass instance', 'Calls the no-arg constructor of Object', 'Calls the parent class constructor â€” must be the first statement', 'Calls the overridden version of the current method'], correct: 2, explanation: 'super() inside a constructor calls the parent class constructor. If not written explicitly and the parent has no no-arg constructor, you\'ll get a compile error. It must always be the first line of the constructor.' },
     ],
     ide: {
       language: 'java',
@@ -1097,13 +1097,13 @@ public class LuxuryAccount extends BankAccount {
       hints: [
         'Car fuel cost: gallons needed = miles / mpg. Cost = gallons * pricePerGallon.',
         'ElectricCar cost: kWh needed = (miles / 100.0) * kWhPer100Miles. Cost = kWh * ratePerKWh.',
-        'Use the Vehicle[] array in main to demonstrate polymorphism — same loop, different fuelCost() implementations.',
+        'Use the Vehicle[] array in main to demonstrate polymorphism â€” same loop, different fuelCost() implementations.',
       ],
     },
   },
   {
     id: 'cc-java-m05', track: 'crash', title: 'Collections: ArrayList, HashMap & Streams',
-    subtitle: 'Use Java\'s most important data structures and transform data with the Streams API — filter, map, sort, collect.',
+    subtitle: 'Use Java\'s most important data structures and transform data with the Streams API â€” filter, map, sort, collect.',
     moduleObjective: 'Use ArrayList and HashMap fluently, understand generics, apply the 5 core Stream operations (filter, map, sorted, collect, reduce), and choose the right collection for a task.',
     courseObjective: CC_JAVA_OBJ, crashId: 'cc-java', crashTitle: 'Java / Kotlin', level: 'Masters',
     xp: 180, duration: 18, module: 5, certArea: 'Java / Kotlin Crash Course',
@@ -1111,7 +1111,7 @@ public class LuxuryAccount extends BankAccount {
       { term: 'Generics', definition: 'Type parameters that let you write type-safe code without casting. ArrayList<String> can only hold Strings. The compiler enforces this at compile time.' },
       { term: 'ArrayList', definition: 'A resizable array backed by a dynamic array. O(1) get/set, O(1) amortized add at end, O(n) insert/delete. Use when you need indexed access.' },
       { term: 'HashMap', definition: 'Key-value store backed by a hash table. O(1) average put/get/containsKey. Keys must properly implement hashCode() and equals().' },
-      { term: 'Stream', definition: 'A declarative pipeline for processing collections. Lazy evaluation — operations run only when a terminal operation (collect, reduce, forEach) is called.' },
+      { term: 'Stream', definition: 'A declarative pipeline for processing collections. Lazy evaluation â€” operations run only when a terminal operation (collect, reduce, forEach) is called.' },
       { term: 'Lambda Expression', definition: 'Anonymous function passed as an argument. (x) -> x * 2 doubles x. Used extensively with Streams and functional interfaces.' },
       { term: 'Collectors', definition: 'Terminal stream operations that collect results: toList(), toMap(), groupingBy(), joining(). Part of java.util.stream.Collectors.' },
     ],
@@ -1174,14 +1174,14 @@ for (Map.Entry<String, Integer> entry : inventory.entrySet()) {
 
 // Or with forEach lambda:
 inventory.forEach((item, qty) ->
-    System.out.printf("  %s → %d units%n", item, qty));
+    System.out.printf("  %s â†’ %d units%n", item, qty));
 \`\`\`
 
 ---
 
 ### The Streams API
 
-Streams provide a functional, declarative way to process collections. Key rule: **streams don't mutate the source** — they produce new results.
+Streams provide a functional, declarative way to process collections. Key rule: **streams don't mutate the source** â€” they produce new results.
 
 \`\`\`java
 import java.util.List;
@@ -1189,7 +1189,7 @@ import java.util.stream.Collectors;
 
 List<String> words = List.of("apple", "banana", "avocado", "blueberry", "apricot");
 
-// filter → map → sorted → collect
+// filter â†’ map â†’ sorted â†’ collect
 List<String> result = words.stream()
     .filter(w -> w.startsWith("a"))      // keep words starting with 'a'
     .map(String::toUpperCase)            // uppercase each
@@ -1211,7 +1211,7 @@ System.out.printf("Sum=%d, Max=%d, Avg=%.1f%n", sum, max, avg);
 // Sum=45, Max=9, Avg=5.0
 \`\`\`
 
-**groupingBy — partition data into a map:**
+**groupingBy â€” partition data into a map:**
 \`\`\`java
 List<String> fruits = List.of("apple", "apricot", "banana", "blueberry", "cherry", "avocado");
 
@@ -1263,12 +1263,12 @@ System.out.printf("Total: $%.2f%n", total);  // Total: $3446.00
 | Frequent insert/delete in middle | LinkedList |
 | No duplicates, fast lookup | HashSet |
 | No duplicates, sorted | TreeSet |
-| Key → value mapping | HashMap |
-| Key → value, sorted by key | TreeMap |
+| Key â†’ value mapping | HashMap |
+| Key â†’ value, sorted by key | TreeMap |
 | Thread-safe map | ConcurrentHashMap |`,
     quiz: [
-      { q: 'What is the time complexity of HashMap.get(key) on average?', options: ['O(n)', 'O(log n)', 'O(1)', 'O(n²)'], correct: 2, explanation: 'HashMap uses a hash table. get() computes the hash of the key, jumps directly to the bucket — O(1) on average. In the worst case (all keys hash to the same bucket) it degrades to O(n), but this is extremely rare with a well-implemented hashCode().' },
-      { q: 'Streams are lazy. What does this mean?', options: ['Streams are slow', 'Stream operations like filter() and map() do not execute until a terminal operation is called', 'Streams only process the first element', 'Streams cache results automatically'], correct: 1, explanation: 'Intermediate operations (filter, map, sorted) build a pipeline but do no work. The pipeline executes only when a terminal operation (collect, sum, forEach, findFirst) is called. This enables short-circuiting — finding the first match stops processing.' },
+      { q: 'What is the time complexity of HashMap.get(key) on average?', options: ['O(n)', 'O(log n)', 'O(1)', 'O(nÂ²)'], correct: 2, explanation: 'HashMap uses a hash table. get() computes the hash of the key, jumps directly to the bucket â€” O(1) on average. In the worst case (all keys hash to the same bucket) it degrades to O(n), but this is extremely rare with a well-implemented hashCode().' },
+      { q: 'Streams are lazy. What does this mean?', options: ['Streams are slow', 'Stream operations like filter() and map() do not execute until a terminal operation is called', 'Streams only process the first element', 'Streams cache results automatically'], correct: 1, explanation: 'Intermediate operations (filter, map, sorted) build a pipeline but do no work. The pipeline executes only when a terminal operation (collect, sum, forEach, findFirst) is called. This enables short-circuiting â€” finding the first match stops processing.' },
       { q: 'What does Collectors.groupingBy() return?', options: ['A sorted list', 'A Map where keys are the grouping criterion and values are lists of matching elements', 'A Set of unique grouped values', 'A Stream of grouped streams'], correct: 1, explanation: 'groupingBy classifies stream elements into a Map<K, List<T>>. For example, groupingBy(String::length) groups words by their length into a Map<Integer, List<String>>.' },
       { q: 'Which List method removes an element by its index?', options: ['delete(index)', 'remove(index)', 'pop(index)', 'discard(index)'], correct: 1, explanation: 'list.remove(int index) removes by position. list.remove(Object o) removes by value. When working with List<Integer>, use list.remove(Integer.valueOf(5)) to remove the value 5, not list.remove(5) which removes index 5.' },
     ],
@@ -1383,10 +1383,10 @@ public class StudentAnalysis {
     keyTerms: [
       { term: 'Checked Exception', definition: 'Exception the compiler forces you to handle (catch or declare with throws). Usually represents recoverable conditions: IOException, SQLException.' },
       { term: 'Unchecked Exception', definition: 'RuntimeException subclasses. Compiler does not require handling. Usually programming errors: NullPointerException, ArrayIndexOutOfBoundsException.' },
-      { term: 'try-with-resources', definition: 'Automatically closes AutoCloseable objects (files, streams) when the try block exits — even on exception. Eliminates resource leak bugs.' },
+      { term: 'try-with-resources', definition: 'Automatically closes AutoCloseable objects (files, streams) when the try block exits â€” even on exception. Eliminates resource leak bugs.' },
       { term: 'Finally block', definition: 'Code that runs regardless of whether an exception was thrown or caught. Use for cleanup when try-with-resources is not applicable.' },
       { term: 'Custom Exception', definition: 'A class extending Exception (checked) or RuntimeException (unchecked). Adds domain-specific error types with additional fields.' },
-      { term: 'Path / Files', definition: 'java.nio.file.Path and Files — modern Java I/O. Files.readAllLines(), Files.writeString(), Files.lines() are cleaner than old java.io classes.' },
+      { term: 'Path / Files', definition: 'java.nio.file.Path and Files â€” modern Java I/O. Files.readAllLines(), Files.writeString(), Files.lines() are cleaner than old java.io classes.' },
     ],
     content: `## Exception Handling & File I/O
 
@@ -1394,17 +1394,17 @@ public class StudentAnalysis {
 
 \`\`\`
 Throwable
-├── Error  (JVM-level — OutOfMemoryError — don't catch these)
-└── Exception
-    ├── Checked Exceptions (must handle at compile time)
-    │   ├── IOException
-    │   ├── SQLException
-    │   └── ParseException
-    └── RuntimeException (unchecked — handle if you want)
-        ├── NullPointerException
-        ├── ArrayIndexOutOfBoundsException
-        ├── IllegalArgumentException
-        └── NumberFormatException
+â”œâ”€â”€ Error  (JVM-level â€” OutOfMemoryError â€” don't catch these)
+â””â”€â”€ Exception
+    â”œâ”€â”€ Checked Exceptions (must handle at compile time)
+    â”‚   â”œâ”€â”€ IOException
+    â”‚   â”œâ”€â”€ SQLException
+    â”‚   â””â”€â”€ ParseException
+    â””â”€â”€ RuntimeException (unchecked â€” handle if you want)
+        â”œâ”€â”€ NullPointerException
+        â”œâ”€â”€ ArrayIndexOutOfBoundsException
+        â”œâ”€â”€ IllegalArgumentException
+        â””â”€â”€ NumberFormatException
 \`\`\`
 
 ---
@@ -1423,7 +1423,7 @@ public static int divide(int a, int b) {
     }
 }
 
-// Multiple catch blocks — most specific first:
+// Multiple catch blocks â€” most specific first:
 public static int parseAndDouble(String input) {
     try {
         int n = Integer.parseInt(input);
@@ -1541,7 +1541,7 @@ public static void processCSV(String filepath) throws IOException {
                 lineNum, parts[0].trim(), parts[2].trim());
         }
     }
-    // reader is automatically closed here — no finally block needed
+    // reader is automatically closed here â€” no finally block needed
 }
 
 // Writing CSV:
@@ -1559,16 +1559,16 @@ public static void writeCSV(String filepath, List<String[]> rows) throws IOExcep
 
 ### Exception Design Guidelines
 
-1. **Throw early, catch late** — validate inputs immediately; handle exceptions at the layer that can do something meaningful
-2. **Never swallow exceptions** — \`catch (Exception e) {}\` hides bugs; at minimum log the error
-3. **Use checked exceptions** for conditions the caller can reasonably recover from (file not found → prompt for different path)
+1. **Throw early, catch late** â€” validate inputs immediately; handle exceptions at the layer that can do something meaningful
+2. **Never swallow exceptions** â€” \`catch (Exception e) {}\` hides bugs; at minimum log the error
+3. **Use checked exceptions** for conditions the caller can reasonably recover from (file not found â†’ prompt for different path)
 4. **Use unchecked exceptions** for programming errors (invalid argument, null where not expected)
-5. **Include context** in exception messages — \`"File not found: " + filepath\` is better than \`"File not found"\``,
+5. **Include context** in exception messages â€” \`"File not found: " + filepath\` is better than \`"File not found"\``,
     quiz: [
-      { q: 'What is the difference between a checked and an unchecked exception?', options: ['Checked exceptions crash the program; unchecked do not', 'Checked exceptions must be caught or declared with throws at compile time; unchecked (RuntimeException) do not', 'Checked exceptions extend RuntimeException; unchecked extend Exception', 'There is no difference in Java 17+'], correct: 1, explanation: 'Checked exceptions (IOException, SQLException) must be handled — either caught with try/catch or declared with throws in the method signature. The compiler enforces this. Unchecked exceptions (RuntimeException) are optional to handle.' },
-      { q: 'What is the main benefit of try-with-resources?', options: ['It makes code run faster', 'It automatically closes AutoCloseable resources even if an exception is thrown, preventing resource leaks', 'It catches all exceptions automatically', 'It retries the operation on failure'], correct: 1, explanation: 'Before try-with-resources, you needed a finally block to close files/connections — and it was easy to forget. try-with-resources automatically calls close() on declared resources when the block exits, whether normally or with an exception.' },
-      { q: 'What happens in the finally block?', options: ['It runs only if no exception was thrown', 'It runs only if an exception was thrown', 'It always runs, regardless of exceptions', 'It runs instead of the catch block'], correct: 2, explanation: 'finally always executes — after try completes normally, after a catch block completes, or even when an exception propagates uncaught. Use it for critical cleanup when try-with-resources is not applicable.' },
-      { q: 'Which Java NIO method reads all lines of a text file into a List<String>?', options: ['Files.read(path)', 'Files.readAllLines(path)', 'Files.getText(path)', 'new Scanner(path).lines()'], correct: 1, explanation: 'Files.readAllLines(Path path) reads the entire file into a List<String>. For large files, use Files.lines(path) instead — it returns a Stream<String> that is lazily evaluated.' },
+      { q: 'What is the difference between a checked and an unchecked exception?', options: ['Checked exceptions crash the program; unchecked do not', 'Checked exceptions must be caught or declared with throws at compile time; unchecked (RuntimeException) do not', 'Checked exceptions extend RuntimeException; unchecked extend Exception', 'There is no difference in Java 17+'], correct: 1, explanation: 'Checked exceptions (IOException, SQLException) must be handled â€” either caught with try/catch or declared with throws in the method signature. The compiler enforces this. Unchecked exceptions (RuntimeException) are optional to handle.' },
+      { q: 'What is the main benefit of try-with-resources?', options: ['It makes code run faster', 'It automatically closes AutoCloseable resources even if an exception is thrown, preventing resource leaks', 'It catches all exceptions automatically', 'It retries the operation on failure'], correct: 1, explanation: 'Before try-with-resources, you needed a finally block to close files/connections â€” and it was easy to forget. try-with-resources automatically calls close() on declared resources when the block exits, whether normally or with an exception.' },
+      { q: 'What happens in the finally block?', options: ['It runs only if no exception was thrown', 'It runs only if an exception was thrown', 'It always runs, regardless of exceptions', 'It runs instead of the catch block'], correct: 2, explanation: 'finally always executes â€” after try completes normally, after a catch block completes, or even when an exception propagates uncaught. Use it for critical cleanup when try-with-resources is not applicable.' },
+      { q: 'Which Java NIO method reads all lines of a text file into a List<String>?', options: ['Files.read(path)', 'Files.readAllLines(path)', 'Files.getText(path)', 'new Scanner(path).lines()'], correct: 1, explanation: 'Files.readAllLines(Path path) reads the entire file into a List<String>. For large files, use Files.lines(path) instead â€” it returns a Stream<String> that is lazily evaluated.' },
     ],
     ide: {
       language: 'java',
@@ -1670,25 +1670,25 @@ public static void writeCSV(String filepath, List<String[]> rows) throws IOExcep
     }
 }`,
       hints: [
-        'DivisionByZeroException extends RuntimeException — no throws declaration needed at call sites.',
-        'InvalidInputException extends Exception — the calling method must declare throws InvalidInputException.',
+        'DivisionByZeroException extends RuntimeException â€” no throws declaration needed at call sites.',
+        'InvalidInputException extends Exception â€” the calling method must declare throws InvalidInputException.',
         'Use Double.parseDouble(s) inside a try/catch NumberFormatException to detect invalid input.',
       ],
     },
   },
   {
     id: 'cc-java-m07', track: 'crash', title: 'Kotlin: val/var, Data Classes, Null Safety & Extensions',
-    subtitle: 'Learn Kotlin from a Java perspective — understand why it is preferred for Android and modern backends, and write idiomatic Kotlin in 60 minutes.',
+    subtitle: 'Learn Kotlin from a Java perspective â€” understand why it is preferred for Android and modern backends, and write idiomatic Kotlin in 60 minutes.',
     moduleObjective: 'Use val/var correctly, define data classes, write null-safe code with ? and !!, use extension functions to add behavior to existing classes, and write when expressions.',
     courseObjective: CC_JAVA_OBJ, crashId: 'cc-java', crashTitle: 'Java / Kotlin', level: 'PhD',
     xp: 195, duration: 20, module: 7, certArea: 'Java / Kotlin Crash Course',
     keyTerms: [
       { term: 'val / var', definition: 'val is immutable (like Java final). var is mutable. Prefer val. Kotlin infers type from context so you rarely write the type explicitly.' },
       { term: 'Data Class', definition: 'data class generates equals(), hashCode(), toString(), copy(), and componentN() functions automatically. Perfect for value objects and DTOs.' },
-      { term: 'Null Safety', definition: 'Kotlin separates nullable (String?) from non-null (String) types at the compiler level. You must explicitly handle null — eliminating NullPointerException at compile time.' },
+      { term: 'Null Safety', definition: 'Kotlin separates nullable (String?) from non-null (String) types at the compiler level. You must explicitly handle null â€” eliminating NullPointerException at compile time.' },
       { term: 'Extension Function', definition: 'Adds a method to an existing class without modifying or subclassing it. fun String.isPalindrome(): Boolean = this == this.reversed()' },
       { term: 'when expression', definition: 'Kotlin\'s enhanced switch. Returns a value, requires no break, can match types/ranges/conditions. Exhaustive when used on sealed classes.' },
-      { term: 'Scope Functions', definition: 'let, apply, run, also, with — execute a block in the context of an object. apply returns the object; let transforms it; also performs side effects.' },
+      { term: 'Scope Functions', definition: 'let, apply, run, also, with â€” execute a block in the context of an object. apply returns the object; let transforms it; also performs side effects.' },
     ],
     content: `## Kotlin: val/var, Data Classes, Null Safety & Extensions
 
@@ -1701,8 +1701,8 @@ Kotlin is officially preferred by Google for Android development and is widely u
 ### Variables: val and var
 
 \`\`\`kotlin
-val name = "Jordan"     // immutable (final in Java) — cannot reassign
-var count = 0           // mutable — can reassign
+val name = "Jordan"     // immutable (final in Java) â€” cannot reassign
+var count = 0           // mutable â€” can reassign
 count = count + 1       // OK
 // name = "Alice"       // COMPILE ERROR: val cannot be reassigned
 
@@ -1734,7 +1734,7 @@ val p2 = Product(1, "Laptop", 1299.0, "Electronics")
 
 println(p1)           // Product(id=1, name=Laptop, price=1299.0, category=Electronics)
 println(p1 == p2)     // true  (structural equality via equals())
-println(p1 === p2)    // false (referential equality — different objects)
+println(p1 === p2)    // false (referential equality â€” different objects)
 
 // copy() creates a modified copy without mutating original:
 val discounted = p1.copy(price = 999.0)
@@ -1758,10 +1758,10 @@ nullable = null  // OK
 println(nullable?.length)    // null (doesn't throw)
 println(nullable?.uppercase()) // null
 
-// Elvis operator (?:) — provide a default
+// Elvis operator (?:) â€” provide a default
 val length = nullable?.length ?: 0  // 0 if nullable is null
 
-// Non-null assertion (!!) — use only when you're certain; throws NPE if null
+// Non-null assertion (!!) â€” use only when you're certain; throws NPE if null
 val forcedLength = nullable!!.length  // throws KotlinNullPointerException if null
 
 // let for null-safe operations:
@@ -1782,7 +1782,7 @@ fun String.isPalindrome(): Boolean = this == this.reversed()
 
 // Add a toCurrency() to Double
 fun Double.toCurrency(symbol: String = "$"): String =
-    "$symbol${"%.2f".format(this)}"
+    "$symbol\${"%.2f".format(this)}"
 
 // Extension on a data class
 fun Product.isExpensive(): Boolean = price > 500.0
@@ -1791,7 +1791,7 @@ fun Product.isExpensive(): Boolean = price > 500.0
 println("racecar".isPalindrome())  // true
 println("hello".isPalindrome())    // false
 println(1299.0.toCurrency())       // $1299.00
-println(1299.0.toCurrency("£"))    // £1299.00
+println(1299.0.toCurrency("Â£"))    // Â£1299.00
 
 val laptop = Product(1, "Laptop", 1299.0, "Electronics")
 println(laptop.isExpensive())      // true
@@ -1802,7 +1802,7 @@ println(laptop.isExpensive())      // true
 ### The when Expression
 
 \`\`\`kotlin
-// Replaces switch — cleaner, returns a value
+// Replaces switch â€” cleaner, returns a value
 fun classify(n: Int): String = when {
     n < 0    -> "negative"
     n == 0   -> "zero"
@@ -1822,7 +1822,7 @@ fun dayType(day: String): String = when (day) {
 fun describe(obj: Any): String = when (obj) {
     is String -> "String of length \${obj.length}"  // obj is auto-cast to String
     is Int    -> "Integer: \$obj"
-    is Double -> "Double: \${"%.2f".format(obj)}"
+    is Double -> "Double: \\${"%.2f".format(obj)}"
     is List<*> -> "List with \${obj.size} elements"
     else      -> "Unknown: \${obj::class.simpleName}"
 }
@@ -1833,7 +1833,7 @@ fun describe(obj: Any): String = when (obj) {
 ### Scope Functions
 
 \`\`\`kotlin
-// apply — configures an object and returns it (builder pattern)
+// apply â€” configures an object and returns it (builder pattern)
 data class Config(var host: String = "", var port: Int = 8080, var debug: Boolean = false)
 
 val config = Config().apply {
@@ -1842,11 +1842,11 @@ val config = Config().apply {
     debug = false
 }
 
-// let — transform a nullable value
+// let â€” transform a nullable value
 val message: String? = "  Hello, World!  "
 val processed = message?.let { it.trim().uppercase() }  // "HELLO, WORLD!"
 
-// also — perform side effect, return original object
+// also â€” perform side effect, return original object
 val numbers = mutableListOf(3, 1, 4, 1, 5)
     .also { println("Original: $it") }
     .apply { sort() }
@@ -1873,13 +1873,13 @@ val electronicNames = products
 println(electronicNames)  // [Laptop, Monitor]
 
 val avgPrice = products.map { it.price }.average()
-println("Avg: \${"%.2f".format(avgPrice)}")
+println("Avg: \\${"%.2f".format(avgPrice)}")
 \`\`\``,
     quiz: [
-      { q: 'What is the difference between val and var in Kotlin?', options: ['val is public, var is private', 'val is immutable (cannot be reassigned), var is mutable', 'val is for value types, var is for reference types', 'They are identical — val is just a convention'], correct: 1, explanation: 'val declares an immutable reference (equivalent to Java\'s final). Once assigned, it cannot point to a different object. var is mutable and can be reassigned. Always prefer val — it communicates intent and prevents accidental mutation.' },
-      { q: 'Given: var name: String? = null — what does name?.length return?', options: ['0', 'NullPointerException', 'null', 'Compile error'], correct: 2, explanation: 'The safe call operator (?.) returns null if the receiver is null instead of throwing an exception. name is null, so name?.length returns null. This is the foundation of Kotlin\'s null-safety system.' },
+      { q: 'What is the difference between val and var in Kotlin?', options: ['val is public, var is private', 'val is immutable (cannot be reassigned), var is mutable', 'val is for value types, var is for reference types', 'They are identical â€” val is just a convention'], correct: 1, explanation: 'val declares an immutable reference (equivalent to Java\'s final). Once assigned, it cannot point to a different object. var is mutable and can be reassigned. Always prefer val â€” it communicates intent and prevents accidental mutation.' },
+      { q: 'Given: var name: String? = null â€” what does name?.length return?', options: ['0', 'NullPointerException', 'null', 'Compile error'], correct: 2, explanation: 'The safe call operator (?.) returns null if the receiver is null instead of throwing an exception. name is null, so name?.length returns null. This is the foundation of Kotlin\'s null-safety system.' },
       { q: 'What does a data class auto-generate?', options: ['Only toString()', 'equals(), hashCode(), toString(), copy(), and componentN() functions', 'A singleton instance', 'A companion object with factory methods'], correct: 1, explanation: 'data class generates structural equality (equals/hashCode based on properties), a readable toString(), a copy() function for creating modified copies, and destructuring support via componentN(). This eliminates enormous amounts of Java boilerplate.' },
-      { q: 'What is an extension function?', options: ['A function defined inside a class that extends another class', 'A function that adds behavior to an existing class without modifying its source code', 'An override of a parent class method', 'A Kotlin-specific annotation'], correct: 1, explanation: 'Extension functions are defined outside a class but called as if they were members of it. fun String.shout() = this.uppercase() + "!!" lets you call "hello".shout(). The original class is unchanged — extensions are resolved statically at compile time.' },
+      { q: 'What is an extension function?', options: ['A function defined inside a class that extends another class', 'A function that adds behavior to an existing class without modifying its source code', 'An override of a parent class method', 'A Kotlin-specific annotation'], correct: 1, explanation: 'Extension functions are defined outside a class but called as if they were members of it. fun String.shout() = this.uppercase() + "!!" lets you call "hello".shout(). The original class is unchanged â€” extensions are resolved statically at compile time.' },
     ],
     ide: {
       language: 'java',
@@ -1950,19 +1950,19 @@ public class KotlinStyle {
       hints: [
         'For most expensive: .max(Comparator.comparingDouble(Product::price)) returns an Optional<Product>.',
         'Use .ifPresent() to safely handle the Optional.',
-        'var (Java 10+) infers the list type — same idea as Kotlin\'s val.',
+        'var (Java 10+) infers the list type â€” same idea as Kotlin\'s val.',
       ],
     },
   },
   {
     id: 'cc-java-m08', track: 'crash', title: 'Capstone: OOP Contact Manager with Full CRUD',
-    subtitle: 'Build a complete in-memory contact manager with add/find/update/delete, sorting, searching, and file persistence — applying every concept from this course.',
+    subtitle: 'Build a complete in-memory contact manager with add/find/update/delete, sorting, searching, and file persistence â€” applying every concept from this course.',
     moduleObjective: 'Design and implement a Contact class hierarchy, a ContactBook with full CRUD, search/filter with Streams, sort by multiple fields, serialize to/from JSON-style text, and test edge cases.',
     courseObjective: CC_JAVA_OBJ, crashId: 'cc-java', crashTitle: 'Java / Kotlin', level: 'PhD',
     xp: 200, duration: 25, module: 8, certArea: 'Java / Kotlin Crash Course',
     keyTerms: [
-      { term: 'CRUD', definition: 'Create, Read, Update, Delete — the four fundamental data operations. Every persistent system implements these.' },
-      { term: 'UUID', definition: 'Universally Unique Identifier — a 128-bit identifier that is statistically guaranteed unique. Java: UUID.randomUUID().toString()' },
+      { term: 'CRUD', definition: 'Create, Read, Update, Delete â€” the four fundamental data operations. Every persistent system implements these.' },
+      { term: 'UUID', definition: 'Universally Unique Identifier â€” a 128-bit identifier that is statistically guaranteed unique. Java: UUID.randomUUID().toString()' },
       { term: 'Optional<T>', definition: 'A container that may or may not hold a value. Avoids null returns. .isPresent(), .get(), .orElse(), .ifPresent() are the key methods.' },
       { term: 'Comparator', definition: 'Defines custom ordering for objects. Comparator.comparing(Contact::lastName).thenComparing(Contact::firstName) chains comparisons.' },
       { term: 'Record', definition: 'Java 16+ immutable data class with auto-generated constructor, accessors, equals, hashCode, toString. Perfect for query results and DTOs.' },
@@ -1974,18 +1974,18 @@ public class KotlinStyle {
 
 \`\`\`
 Contact (abstract)
-├── PersonContact (firstName, lastName, phone, email)
-└── BusinessContact (companyName, contactPerson, phone, email)
+â”œâ”€â”€ PersonContact (firstName, lastName, phone, email)
+â””â”€â”€ BusinessContact (companyName, contactPerson, phone, email)
 
 ContactBook
-├── add(Contact)
-├── findById(String) → Optional<Contact>
-├── findByName(String) → List<Contact>
-├── update(String id, Contact updated)
-├── delete(String id) → boolean
-├── listAll() → List<Contact>
-├── listSorted(Comparator) → List<Contact>
-└── exportToString() / importFromString()
+â”œâ”€â”€ add(Contact)
+â”œâ”€â”€ findById(String) â†’ Optional<Contact>
+â”œâ”€â”€ findByName(String) â†’ List<Contact>
+â”œâ”€â”€ update(String id, Contact updated)
+â”œâ”€â”€ delete(String id) â†’ boolean
+â”œâ”€â”€ listAll() â†’ List<Contact>
+â”œâ”€â”€ listSorted(Comparator) â†’ List<Contact>
+â””â”€â”€ exportToString() / importFromString()
 \`\`\`
 
 ---
@@ -2103,12 +2103,12 @@ public class ContactBook {
         contacts.put(c.getId(), c);
     }
 
-    // READ — single
+    // READ â€” single
     public Optional<Contact> findById(String id) {
         return Optional.ofNullable(contacts.get(id));
     }
 
-    // READ — search by name (case-insensitive)
+    // READ â€” search by name (case-insensitive)
     public List<Contact> findByName(String query) {
         String q = query.toLowerCase();
         return contacts.values().stream()
@@ -2116,12 +2116,12 @@ public class ContactBook {
             .collect(Collectors.toList());
     }
 
-    // READ — all contacts (defensive copy)
+    // READ â€” all contacts (defensive copy)
     public List<Contact> listAll() {
         return new ArrayList<>(contacts.values());
     }
 
-    // READ — sorted
+    // READ â€” sorted
     public List<Contact> listSorted(Comparator<Contact> comparator) {
         return contacts.values().stream()
             .sorted(comparator)
@@ -2144,7 +2144,7 @@ public class ContactBook {
 
     public int size() { return contacts.size(); }
 
-    // EXPORT — pipe-delimited text
+    // EXPORT â€” pipe-delimited text
     public String exportToString() {
         return contacts.values().stream()
             .map(Contact::serialize)
@@ -2200,8 +2200,8 @@ public class Main {
 }
 \`\`\``,
     quiz: [
-      { q: 'Why does listAll() return new ArrayList<>(contacts.values()) instead of contacts.values() directly?', options: ['For performance', 'To prevent external code from modifying the internal map by mutating the returned collection (defensive copy)', 'Because Map.values() cannot be returned directly', 'To sort the results'], correct: 1, explanation: 'contacts.values() returns a live view backed by the map. If external code called .remove() or .add() on it, the internal map would be modified, breaking encapsulation. A defensive copy (new ArrayList<>(...)) is an independent collection — safe to return.' },
-      { q: 'What does Optional.ofNullable(contacts.get(id)) return when id is not in the map?', options: ['null', 'An empty Optional', 'An IllegalArgumentException', 'Optional.empty() wrapped in null'], correct: 1, explanation: 'Optional.ofNullable(null) returns Optional.empty() — a non-null empty Optional. Callers can check .isPresent(), use .orElse(), or call .ifPresent() — no null checks or NPE risk.' },
+      { q: 'Why does listAll() return new ArrayList<>(contacts.values()) instead of contacts.values() directly?', options: ['For performance', 'To prevent external code from modifying the internal map by mutating the returned collection (defensive copy)', 'Because Map.values() cannot be returned directly', 'To sort the results'], correct: 1, explanation: 'contacts.values() returns a live view backed by the map. If external code called .remove() or .add() on it, the internal map would be modified, breaking encapsulation. A defensive copy (new ArrayList<>(...)) is an independent collection â€” safe to return.' },
+      { q: 'What does Optional.ofNullable(contacts.get(id)) return when id is not in the map?', options: ['null', 'An empty Optional', 'An IllegalArgumentException', 'Optional.empty() wrapped in null'], correct: 1, explanation: 'Optional.ofNullable(null) returns Optional.empty() â€” a non-null empty Optional. Callers can check .isPresent(), use .orElse(), or call .ifPresent() â€” no null checks or NPE risk.' },
       { q: 'What Java feature generates equals(), hashCode(), toString() and compact constructors automatically for immutable classes?', options: ['abstract class', 'interface', 'record', 'enum'], correct: 2, explanation: 'Records (Java 16+) are immutable data carriers. record Stats(int total, int persons, int businesses) {} auto-generates all accessor methods, equals(), hashCode(), and toString(). Equivalent to Kotlin data classes.' },
       { q: 'How does Comparator.comparing(Contact::getDisplayName).thenComparing(Contact::getId) sort contacts?', options: ['By id first, then display name', 'By display name first; ties broken by id', 'Randomly, since Comparators are not deterministic', 'It causes a compile error'], correct: 1, explanation: 'Comparator chains sort by the first criterion, then use subsequent comparators only to break ties. This means: sort by display name alphabetically; if two contacts have identical display names, sort those ties by id.' },
     ],
@@ -2255,17 +2255,17 @@ public class ContactBookCapstone {
 
         public void add(Contact c) { contacts.put(c.getId(), c); }
 
-        // TODO 1: findByPhone — return Optional<Contact>
+        // TODO 1: findByPhone â€” return Optional<Contact>
         public Optional<Contact> findByPhone(String phone) {
             return Optional.empty(); // implement with stream filter
         }
 
-        // TODO 2: listPersons — return List<PersonContact> sorted by lastName then firstName
+        // TODO 2: listPersons â€” return List<PersonContact> sorted by lastName then firstName
         public List<PersonContact> listPersons() {
             return List.of(); // filter instanceof PersonContact, cast, sort
         }
 
-        // TODO 3: countByType — Map<String, Long> with "PERSON" and "BUSINESS" counts
+        // TODO 3: countByType â€” Map<String, Long> with "PERSON" and "BUSINESS" counts
         public Map<String, Long> countByType() {
             return Map.of(); // use Collectors.groupingBy(Contact::getType, Collectors.counting())
         }
@@ -2376,7 +2376,7 @@ public class ContactBookCapstone {
     }
 }`,
       hints: [
-        'findByPhone: .filter(c -> phone.equals(c.getPhone())).findFirst() — returns Optional.',
+        'findByPhone: .filter(c -> phone.equals(c.getPhone())).findFirst() â€” returns Optional.',
         'listPersons: filter c instanceof PersonContact, then .map(c -> (PersonContact) c) to cast.',
         'countByType: .collect(Collectors.groupingBy(Contact::getType, Collectors.counting()))',
       ],
