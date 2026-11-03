@@ -1,4 +1,4 @@
-'use client'
+﻿'use client'
 import Shell from '@/components/Shell'
 import Link from 'next/link'
 import { COURSES, Course } from '@/lib/courses'
@@ -15,31 +15,37 @@ interface PathSection {
 const LEARNING_PATH: PathSection[] = [
   {
     label: 'Foundation',
-    sublabel: 'Start here — every other course builds on these three',
+    sublabel: 'Start here â€” every other course builds on these three',
     color: '#16a34a',
     courses: ['cc-html', 'cc-js', 'cc-ts'],
   },
   {
     label: 'Framework Layer',
-    sublabel: 'The tools every web job requires — learn in this order',
+    sublabel: 'The tools every web job requires â€” learn in this order',
     color: '#2563eb',
     courses: ['cc-react', 'cc-nextjs', 'cc-tailwind'],
   },
   {
     label: 'Backend & Data',
-    sublabel: 'APIs, databases and CMS — full-stack readiness',
+    sublabel: 'APIs, databases and CMS â€” full-stack readiness',
     color: '#7c3aed',
     courses: ['cc-restapi', 'cc-postgres', 'cc-supabase', 'cc-payload'],
   },
   {
     label: 'Programming Languages',
-    sublabel: 'Python first — highest ROI for data, AI, and automation',
+    sublabel: 'Python first â€” highest ROI for data, AI, and automation',
     color: '#b45309',
     courses: ['cc-python', 'cc-r', 'cc-java', 'cc-go', 'cc-swift', 'cc-rust', 'cc-cpp'],
   },
   {
+    label: 'Finance & Bookkeeping',
+    sublabel: 'Land and excel at remote bookkeeping and VA finance roles',
+    color: '#166534',
+    courses: ['cc-bookkeeping', 'cc-quickbooks'],
+  },
+  {
     label: 'Degree Add-Ons',
-    sublabel: 'Theory and strategy that web dev courses skip — fills the degree gap',
+    sublabel: 'Theory and strategy that web dev courses skip â€” fills the degree gap',
     color: '#64748b',
     courses: ['cc-mktg-degree', 'cc-cs-degree'],
   },
@@ -89,7 +95,7 @@ export default function CrashCoursesPage() {
       return {
         cid,
         title: COMING_SOON_LABELS[cid] ?? cid,
-        objective: 'Coming soon — this course is being built.',
+        objective: 'Coming soon â€” this course is being built.',
         modules: [],
         completedCount: 0,
         pct: 0,
@@ -110,7 +116,7 @@ export default function CrashCoursesPage() {
         <Zap size={14} className="text-amber-500" />
         <div>
           <div className="text-[13px] font-medium text-ink">Crash Courses</div>
-          <div className="text-[11px] text-neutral-400">Follow this path in order — each section builds on the last</div>
+          <div className="text-[11px] text-neutral-400">Follow this path in order â€” each section builds on the last</div>
         </div>
       </div>
 
@@ -202,7 +208,7 @@ export default function CrashCoursesPage() {
                       </div>
 
                       <div className="flex items-center justify-between text-[11px] text-neutral-400">
-                        <span>{group.modules.length} modules · Basic → PhD</span>
+                        <span>{group.modules.length} modules Â· Basic â†’ PhD</span>
                         <ChevronRight size={13} className="group-hover:translate-x-0.5 transition-transform" />
                       </div>
                     </Link>
@@ -216,3 +222,4 @@ export default function CrashCoursesPage() {
     </Shell>
   )
 }
+
