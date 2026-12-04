@@ -1376,4 +1376,202 @@ The culture that scales is one where the right behaviours are embedded in the sy
       },
     ],
   },
+  {
+    id: 'sm-m13',
+    track: 'sales-mgmt',
+    title: 'Policy-First B2B Outreach',
+    subtitle: 'Build relevant, permission-aware outreach systems without spam, scraping, or enforcement evasion',
+    level: 'PhD',
+    xp: 220,
+    duration: 28,
+    module: 13,
+    certArea: 'Sales Management',
+    courseObjective: 'Design a repeatable B2B outreach workflow that respects applicable law, platform rules, recipient choices, and marketplace terms.',
+    moduleObjective: 'Create a channel-and-jurisdiction policy matrix, compliant message formats, and a documented stop-and-remediate process.',
+    keyTerms: [
+      { term: 'Permission-Based Outreach', definition: 'Contacting a person through a channel only when the necessary consent, permission, or other lawful basis and platform requirements are satisfied.' },
+      { term: 'Suppression List', definition: 'A controlled record used to prevent future contact with people who opted out, objected, complained, or otherwise must not be messaged.' },
+      { term: 'Platform Policy Matrix', definition: 'A maintained record of the current legal, platform, channel, audience, template, and opt-out requirements for each campaign.' },
+      { term: 'Data Minimisation', definition: 'Collecting and using only the personal data necessary for a defined, legitimate purpose, with appropriate access and retention controls.' },
+      { term: 'Approved Message Template', definition: 'A platform-reviewed message format required for certain business-initiated communications, such as WhatsApp Business Platform messages outside its customer-service window.' },
+      { term: 'Enforcement Evasion', definition: 'Using alternate accounts, networks, devices, or infrastructure to circumvent a platform restriction instead of resolving the underlying policy issue through official processes.' },
+    ],
+    content: `## Policy-First B2B Outreach
+
+Effective B2B prospecting is not a contest to send the most messages. It is a disciplined process for reaching a well-matched business audience with a truthful, useful message through a channel you are allowed to use. Treat recipient trust, privacy, and platform access as operating requirements—not obstacles to route around.
+
+This lesson is general education, not legal advice. Rules depend on the recipient's location, the sender's location, the industry, the channel, and the platform product in use. Keep a current policy matrix and consult qualified counsel when the campaign, data, or jurisdiction is unclear.
+
+### Learning outcomes
+
+By the end of this module, you should be able to:
+
+- check the rules that apply to a campaign before selecting a channel;
+- define a relevant audience without scraping or sensitive profiling;
+- write concise, honest messages with clear identity and a real way to decline;
+- maintain opt-in evidence and a cross-channel suppression process; and
+- respond to rate limits or account restrictions without attempting to evade them.
+
+### 1. Start with a channel-and-jurisdiction matrix
+
+There is no single outreach rule that works for every country, platform, or buyer. Before building a list, record the recipient's jurisdiction, the channel, the type of recipient (such as a company, sole trader, or named employee), the applicable legal basis or permission, the platform's current rules, the required message format, and the opt-out route.
+
+| Channel | Minimum policy check |
+|---|---|
+| Commercial email | Use accurate sender and routing information, a non-deceptive subject line, the required business identity and address, and a clear opt-out method. Honor opt-outs within the deadline that applies to the sender's jurisdiction. U.S. CAN-SPAM requirements are a useful example, not a worldwide rule. [1] |
+| UK/EU business contacts | Do not assume a work email is automatically exempt from privacy law. UK rules distinguish corporate subscribers from individuals and some small-business forms; named contact details can still be personal data. Under GDPR, a person can object to direct marketing and that data must no longer be used for that purpose. Check current regulator guidance and local ePrivacy rules. [2][3] |
+| WhatsApp Business | Only contact people who provided their number or username and gave opt-in permission for subsequent messages or calls. Respect opt-outs. On the WhatsApp Business Platform, use an approved template to initiate a conversation; outside the 24-hour customer-service window, use approved templates. [4] |
+| LinkedIn | Use the product's permitted features and current terms. Do not scrape profiles or use bots or unauthorized automation to collect contacts or send messages. [5] |
+| X and TikTok | Check the current platform rules for spam, automation, authenticity, advertising, and any regulated vertical. Prefer official business features and APIs; do not use fake engagement or deceptive automation. [6][7] |
+| Facebook | For Pages, Groups, and Messenger, follow Meta's Community Standards and current product terms. Meta prohibits high-frequency activity and repetitive content that signals spam, whether activity is manual or automated; fake engagement and deceptive links are also prohibited. [9][10] |
+| Instagram | Use authentic business content and platform-approved tools. Do not turn comments, follows, or DMs into repetitive or high-frequency promotion, buy engagement, or use deceptive links. Check current Instagram terms and Meta's spam policy before running campaigns. [10][11] |
+| Reddit | Read each community's rules before posting. Contribute authentically, make any business affiliation clear when relevant, and avoid repetitive promotional posts, unsolicited bulk messages, and vote or content manipulation. [12] |
+| Discord | Respect each server's rules and community context; do not treat membership as permission to send a sales DM. For bots or applications, use the official developer platform and follow its permission and developer-policy requirements. [13][14] |
+| Marketplaces | Read the specific marketplace's current terms before messaging, sharing contact details, automating, or moving a conversation or transaction off-platform. A policy allowed on one marketplace may be prohibited on another. [8] |
+
+A policy matrix should have an owner and review date. Re-check the official source when a platform changes its product, template rules, automation terms, or enforcement guidance. Technical ability to send a message does not establish legal permission to send it.
+
+### 2. Define the audience with relevant, proportionate data
+
+Start with business-level fit: industry, organisation size, geography, operating model, and a genuine reason your offer might help. Add a contact's role only when it is relevant to the business problem. Avoid targeting people based on sensitive information or guesses about protected characteristics.
+
+Use first-party data, permissioned or appropriately licensed business data, and platform-native discovery features within their terms. Do not scrape profiles, harvest personal contact details, use leaked lists, or enrich a record from sources you are not allowed to use. Public visibility is not blanket permission for every form of collection or messaging.
+
+For each contact, document only what the workflow needs:
+
+- where and when the business contact information was obtained;
+- why the organisation and role are a reasonable fit;
+- which channel and campaign purpose the person agreed to, where consent is required;
+- the applicable notice, lawful basis, or other permission and its evidence;
+- the last contact, response, objection, or opt-out; and
+- the retention and deletion rule for that record.
+
+Keep the suppression list separate from campaign targeting and make it available to every system that could send a message. Retain the minimum information needed to prevent accidental re-contact. An opt-out on one channel should trigger a review of the person's preferences across related campaigns, not a workaround through another channel.
+
+### 3. Make the message specific, honest, and easy to decline
+
+A useful message answers three questions quickly: who is contacting me, why is this relevant to my organisation, and what is the smallest reasonable next step? State your identity accurately. Use a truthful subject line. Explain the business relevance without inventing familiarity, urgency, results, or a relationship that does not exist.
+
+**Example business email format** (send only when lawful and permitted):
+
+Subject: Question about [specific business initiative]
+
+Hello [Name],
+
+I saw [specific, relevant business announcement] on [source and date]. We help [type of organisation] improve [specific business outcome] through [brief, truthful explanation].
+
+Would a short overview be useful for [relevant team or initiative]? If it is not relevant, reply “unsubscribe” and we will stop email marketing to this address.
+
+[Full name]
+
+[Role and company]
+
+[Required postal address]
+[Unsubscribe link or other compliant opt-out method]
+
+Adapt the footer and opt-out process to the applicable law. Do not reuse the sample as a legal safe harbor. Never disguise a promotion as a reply, fabricate a referral, hide the sender, or make an unsupported performance claim.
+
+**Example LinkedIn note** (only where the platform's current rules and the recipient's settings permit):
+
+Hello [Name] — I noticed [specific, public business initiative]. We work with [relevant organisation type] on [honest outcome]. Would a short case note be useful? No worries if not.
+
+Keep it personal because it is relevant—not because an automation has inserted the person's name. Do not bulk-send the same script, scrape profiles to create a list, or treat silence as consent to keep following up.
+
+**WhatsApp is not a cold-contact shortcut.** First obtain the required opt-in for the intended WhatsApp messages and retain its source and wording. Use the approved business template when required, identify the business, keep the content within the stated opt-in purpose, and honour “stop” or equivalent requests promptly. Do not send to phone numbers collected from public profiles or scraped directories merely because a template was approved. [4]
+
+### 4. Participate usefully in social communities
+
+Social posts and community participation are not a loophole around messaging rules. Read the current platform terms and the specific Group, subreddit, or server rules first. If promotional posts are not allowed, do not disguise an advertisement as a question or personal recommendation.
+
+- **Facebook Page or Group:** publish useful, clearly branded material at a reasonable cadence. Do not repeat the same pitch across Groups, automate high-frequency posts or messages, buy likes, or use misleading links. Group membership is not permission to DM members. [9][10]
+- **Instagram:** use an authentic business account and content the business has rights to use. Keep promotional comments and DMs relevant and expected; do not automate repetitive outreach, engagement, or follows. Use Meta's official business tools where they fit the use case. [10][11]
+- **Reddit:** contribute to the conversation before promoting anything. Check subreddit rules, disclose your connection to the product when relevant, and do not repost the same promotion across communities or manipulate votes. If promotion is prohibited, don't post it. [12]
+- **Discord:** join only communities where the business has a legitimate reason to participate, follow the server's self-promotion and DM rules, and ask before sending a one-to-one commercial message. Bots must use official APIs and the required user permissions; never add users to servers or initiate actions without permission. [13][14]
+
+**Example community contribution** (post only where the community rules permit it):
+
+“We’re [company], and we work on [relevant problem]. A practical lesson from [experience or source] is [useful insight]. If this kind of resource is welcome here, our guide is [link]. I’m affiliated with the company; happy to remove the link if it doesn’t fit the community rules.”
+
+The disclosure does not make an otherwise prohibited post acceptable. When in doubt, ask the moderators before posting or messaging.
+
+### 5. Operate the campaign as a controlled workflow
+
+1. **Scope:** name the offer, audience, countries, channels, and business purpose.
+2. **Review:** check the current law and platform policy for each audience/channel combination; obtain legal review when necessary.
+3. **Qualify:** use documented business-fit criteria and an approved data source. Exclude suppressed, stale, or unverified records.
+4. **Approve:** review the message for identity, relevance, claims, required disclosures, template approval, and opt-out instructions.
+5. **Pilot:** start with a small, human-reviewed group of contacts you are permitted to reach. Do not treat delivery or a lack of complaints as proof of consent.
+6. **Monitor:** track replies, qualified conversations, bounces, blocks, complaints, and opt-outs. Pause the affected segment when negative signals rise; do not keep sending to “test” the limit.
+7. **Maintain:** apply suppressions promptly, document incidents, and update the policy matrix when rules or platform features change.
+
+Use documented platform limits and approved integrations. Do not rotate accounts, phone numbers, proxies, VPSs, IP addresses, or devices to bypass a rate limit, restriction, or ban. That is enforcement evasion, not deliverability work, and can expose the business and its customers to more risk.
+
+### 6. If an account is restricted
+
+Pause the affected campaign. Review the platform's notice, the audience source, permission records, template status, message content, complaints, and recent sending activity. Remove or suppress records that cannot be justified, fix the root cause, and use the platform's official account-health and appeal process. Resume only when the issue is resolved and the permitted channel is clear. Never create replacement accounts or change network infrastructure to continue the restricted activity. [4][5][6][7]
+
+### Applied exercise: audit the proposed campaign
+
+A team plans to send 500 WhatsApp messages to phone numbers scraped from professional profiles. It has no WhatsApp opt-in, and a previous account was restricted. A colleague proposes rotating VPSs and numbers to spread the sends.
+
+**Correct response:** do not launch. Stop the proposed sends; do not rotate infrastructure or accounts. Remove the scraped list from campaign use, investigate the restriction through the official channel, and design a new workflow based on a permitted discovery and opt-in path. Only contact people through a channel when the applicable law and platform policy allow it, and record the permission and opt-out handling.
+
+### Sources
+
+The official policy links below are the starting point for verification, not an exhaustive catalog of every country's laws or every marketplace's rules. Check the current version before each campaign.`,
+    sources: [
+      { title: 'CAN-SPAM Act: A Compliance Guide for Business', publisher: 'U.S. Federal Trade Commission', url: 'https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business' },
+      { title: 'Business-to-business marketing', publisher: 'UK Information Commissioner’s Office', url: 'https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/business-to-business-marketing/' },
+      { title: 'General Data Protection Regulation, Article 21', publisher: 'European Union, EUR-Lex', url: 'https://eur-lex.europa.eu/eli/reg/2016/679/oj' },
+      { title: 'WhatsApp Business Messaging Policy', publisher: 'WhatsApp', url: 'https://whatsappbusiness.com/policy/' },
+      { title: 'User Agreement', publisher: 'LinkedIn', url: 'https://www.linkedin.com/legal/user-agreement' },
+      { title: 'Platform Manipulation and Spam', publisher: 'X', url: 'https://help.x.com/en/rules-and-policies/platform-manipulation' },
+      { title: 'Integrity and Authenticity', publisher: 'TikTok Community Guidelines', url: 'https://www.tiktok.com/community-guidelines/en/integrity-authenticity' },
+      { title: 'Terms of Service', publisher: 'Upwork', url: 'https://www.upwork.com/legal#terms' },
+      { title: 'Terms of Service', publisher: 'Facebook', url: 'https://www.facebook.com/legal/terms' },
+      { title: 'Spam', publisher: 'Meta Transparency Center', url: 'https://transparency.meta.com/policies/community-standards/spam/' },
+      { title: 'Terms of Use', publisher: 'Instagram', url: 'https://help.instagram.com/581066165581870' },
+      { title: 'Reddit Rules', publisher: 'Reddit', url: 'https://redditinc.com/policies/reddit-rules' },
+      { title: 'Community Guidelines', publisher: 'Discord', url: 'https://discord.com/guidelines' },
+      { title: 'Developer Policy', publisher: 'Discord', url: 'https://support.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy' },
+    ],
+    quiz: [
+      {
+        q: 'A team has an approved WhatsApp message template and a list of scraped phone numbers. What must it do before messaging?',
+        options: ['Send a smaller batch first', 'Use a VPS with a new IP address', 'Obtain the required opt-in for the intended WhatsApp messages and verify the data and platform rules', 'Send only during business hours'],
+        correct: 2,
+        explanation: 'Template approval does not replace the required opt-in or make scraped contact data permissible. WhatsApp Business policy requires the number or username and opt-in permission, and requires businesses to respect opt-outs.',
+      },
+      {
+        q: 'A platform restricts an account after a campaign. Which response follows the course workflow?',
+        options: ['Create replacement accounts and distribute the volume', 'Switch proxies and continue sending', 'Pause, review the restriction and campaign records, correct the root cause, and appeal through official channels', 'Change the message wording and immediately resume'],
+        correct: 2,
+        explanation: 'Restrictions should be handled through a pause, root-cause review, remediation, and the platform’s official process. Changing accounts or networks to continue the restricted activity is enforcement evasion.',
+      },
+      {
+        q: 'A person objects to direct marketing under GDPR. What is the correct next step?',
+        options: ['Continue using the data if the person is a business contact', 'Stop processing that person’s data for direct marketing and apply the suppression process', 'Move the messages to a different social platform', 'Wait until the next campaign'],
+        correct: 1,
+        explanation: 'GDPR Article 21 gives a person the right to object to direct marketing; after an objection, the data must no longer be processed for that purpose.',
+      },
+      {
+        q: 'Which audience-building approach best supports a compliant B2B campaign?',
+        options: ['Scrape named contacts and infer likely personal interests', 'Use documented business-fit criteria and permitted data, record its source and permissions, and apply suppressions', 'Buy any list that claims to be verified', 'Message every employee at a target company'],
+        correct: 1,
+        explanation: 'Use relevant, proportionate business criteria and data you are permitted to use. Keep the source, purpose, permission or lawful basis, retention, and suppression records.',
+      },
+      {
+        q: 'What should a sender check before using a marketplace to contact a prospect or move a conversation off-platform?',
+        options: ['Whether the same tactic works on another marketplace', 'Only whether the message gets a reply', 'The current marketplace terms and channel-specific rules', 'Whether the account has sent fewer than 100 messages'],
+        correct: 2,
+        explanation: 'Marketplaces have different rules for messaging, contact sharing, automation, and transaction handling. Verify the current terms for the specific service and use case.',
+      },
+      {
+        q: 'A salesperson joins a Reddit community and a Discord server where prospective buyers gather. What is the appropriate first step?',
+        options: ['Send each member the same direct message', 'Read the community and server rules, participate authentically, and promote only where permitted', 'Use a bot to identify the most active members', 'Post the offer repeatedly until moderators respond'],
+        correct: 1,
+        explanation: 'Being able to see or join a community is not permission to solicit its members. Respect community rules, contribute in context, disclose affiliation where relevant, and do not use unsolicited bulk DMs or unauthorized automation.',
+      },
+    ],
+  },
 ]

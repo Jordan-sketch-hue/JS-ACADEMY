@@ -337,6 +337,27 @@ export default function CoursePage({ params }: { params: Promise<{ id: string }>
                 <div className="border-t border-neutral-100 pt-5">
                   <CourseProse content={course.content} playingRange={playingRange} onWordClick={handleWordClick} />
                 </div>
+                {course.sources?.length ? (
+                  <section className="mt-8 border-t border-neutral-100 pt-5" aria-labelledby="course-sources-title">
+                    <h2 id="course-sources-title" className="text-[11px] tracking-[0.15em] uppercase text-neutral-400 mb-3">
+                      Sources & further reading
+                    </h2>
+                    <ol className="space-y-2">
+                      {course.sources.map((source, index) => (
+                        <li key={source.url} className="text-[11px] leading-relaxed text-neutral-500">
+                          <span className="mr-1 text-neutral-400">[{index + 1}]</span>
+                          <a href={source.url} target="_blank" rel="noopener noreferrer" className="text-ink underline underline-offset-2 hover:text-neutral-600">
+                            {source.title}
+                          </a>
+                          <span> — {source.publisher}.</span>
+                        </li>
+                      ))}
+                    </ol>
+                    <p className="mt-3 text-[10px] leading-relaxed text-neutral-400">
+                      Policies and laws change. Verify current requirements for your market, channel, and industry; this course is educational, not legal advice.
+                    </p>
+                  </section>
+                ) : null}
               </div>
             </div>
 

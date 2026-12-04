@@ -30,6 +30,7 @@ export interface Course {
   content: string
   keyTerms: { term: string; definition: string }[]
   quiz: QuizQuestion[]
+  sources?: { title: string; publisher: string; url: string }[]
   certArea?: string
   crashId?: string
   crashTitle?: string
