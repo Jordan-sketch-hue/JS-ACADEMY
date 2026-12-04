@@ -182,6 +182,21 @@ export default function Dashboard() {
           <ChevronRight size={14} className="text-neutral-600 flex-shrink-0" />
         </Link>
 
+        {/* Featured new course */}
+        <Link href="/courses/sm-m13"
+          className="flex items-center gap-3 bg-white border border-[#c9a84c]/40 rounded-xl px-4 py-3.5 hover:border-[#c9a84c] transition-colors"
+        >
+          <div className="w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0" style={{ background: TRACKS['sales-mgmt'].bg }}>
+            <BookOpen size={14} style={{ color: TRACKS['sales-mgmt'].color }} />
+          </div>
+          <div className="flex-1 min-w-0">
+            <div className="text-[9px] font-medium tracking-[0.12em] uppercase text-[#9b7a24]">New · Sales Management M13</div>
+            <div className="text-[13px] font-medium text-[#0a0a0a] truncate mt-0.5">Policy-First B2B Outreach</div>
+            <div className="text-[11px] text-neutral-500 mt-0.5">Platform policies, compliant messaging, and audience strategy</div>
+          </div>
+          <ChevronRight size={14} className="text-neutral-300 flex-shrink-0" />
+        </Link>
+
         {/* Track cards */}
         <div className="space-y-3">
           <div className="text-[10px] font-medium tracking-[0.12em] uppercase text-neutral-400 px-0.5">All tracks — in order</div>
