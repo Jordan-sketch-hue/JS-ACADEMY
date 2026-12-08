@@ -17,8 +17,8 @@ export async function GET(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
-  const result = await requireAdmin()
-  if (result instanceof NextResponse) return result
+  const authResult = await requireAdmin()
+  if (authResult instanceof NextResponse) return authResult
 
   const body = await req.json()
   const {

@@ -18,7 +18,7 @@ export default function BookingDetail({ booking: initial }: { booking: BookingRe
   const router = useRouter()
   const [booking, setBooking] = useState(initial)
   const [saving, setSaving] = useState(false)
-  const [depositInput, setDepositInput] = useState(String(initial.deposit_paid))
+  const [depositInput, setDepositInput] = useState(String(initial.deposit_paid / 100))
   const [notes, setNotes] = useState(initial.staff_notes ?? '')
   const [msg, setMsg] = useState('')
 
@@ -114,7 +114,7 @@ export default function BookingDetail({ booking: initial }: { booking: BookingRe
         <div className="mb-4 flex gap-3 items-end">
           <div>
             <label className="block text-xs mb-2" style={{ color: '#A77C70', letterSpacing: '0.08em' }}>
-              Deposit paid (JMD) — required: {booking.deposit_required.toLocaleString()}
+              Deposit paid (JMD) — required: {(booking.deposit_required / 100).toLocaleString()}
             </label>
             <input
               type="number"
@@ -126,7 +126,7 @@ export default function BookingDetail({ booking: initial }: { booking: BookingRe
           </div>
           <button
             disabled={saving}
-            onClick={() => update({ deposit_paid: Number(depositInput) })}
+            onClick={() => update({ deposit_paid: Math.round(Number(depositInput) * 100) })}
             className="text-xs px-4 py-2 transition-opacity hover:opacity-70"
             style={{ backgroundColor: '#302522', color: '#D8C1B2' }}
           >

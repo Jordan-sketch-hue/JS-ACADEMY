@@ -20,6 +20,32 @@ function formatTime(t: string) {
   return `${h12}:${m.toString().padStart(2, '0')} ${ampm}`
 }
 
+// Sent when a client submits a booking (status = pending, awaiting staff confirmation)
+export async function sendBookingReceived(booking: BookingRecord) {
+  const r = getResend()
+  if (!r) return
+  await r.emails.send({
+    from: FROM,
+    to: booking.email,
+    subject: `Booking Request Received — ${booking.booking_ref} · The Klawd Effect`,
+    html: `
+<div style="font-family: Georgia, serif; max-width: 560px; margin: 0 auto; color: #302522;">
+  <p style="font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: #A77C70;">THE KLAWD EFFECT</p>
+  <h1 style="font-size: 22px; font-weight: 300; margin: 8px 0 24px;">We've received your booking request.</h1>
+  <p style="font-size:14px; color:#514844; margin-bottom:20px;">Your appointment is <strong>pending confirmation</strong>. You'll receive another email once it's approved.</p>
+  <table style="width:100%; border-collapse:collapse; font-size:14px;">
+    <tr><td style="padding: 8px 0; color:#514844; border-bottom:1px solid #EEE8DF;">Reference</td><td style="padding:8px 0; border-bottom:1px solid #EEE8DF; font-weight:600;">${booking.booking_ref}</td></tr>
+    <tr><td style="padding: 8px 0; color:#514844; border-bottom:1px solid #EEE8DF;">Date</td><td style="padding:8px 0; border-bottom:1px solid #EEE8DF;">${formatDate(booking.appointment_date)}</td></tr>
+    <tr><td style="padding: 8px 0; color:#514844; border-bottom:1px solid #EEE8DF;">Time</td><td style="padding:8px 0; border-bottom:1px solid #EEE8DF;">${formatTime(booking.appointment_time)}</td></tr>
+    <tr><td style="padding: 8px 0; color:#514844; border-bottom:1px solid #EEE8DF;">Service</td><td style="padding:8px 0; border-bottom:1px solid #EEE8DF;">${booking.service_slug.toUpperCase()}</td></tr>
+    ${booking.deposit_required > 0 ? `<tr><td style="padding: 8px 0; color:#514844;">Deposit required</td><td style="padding:8px 0; color:#C00;">J$${(booking.deposit_required / 100).toLocaleString()} (details to follow)</td></tr>` : ''}
+  </table>
+  <p style="font-size:11px; color:#999; margin-top:32px;">Questions? DM us @theklawdeffect</p>
+</div>`,
+  })
+}
+
+// Sent when staff confirms the booking (status → confirmed)
 export async function sendBookingConfirmation(booking: BookingRecord) {
   const r = getResend()
   if (!r) return
