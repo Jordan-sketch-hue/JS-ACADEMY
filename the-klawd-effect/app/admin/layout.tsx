@@ -38,7 +38,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
         <div className="p-4" style={{ borderTop: '1px solid rgba(248,245,240,0.08)' }}>
           <div className="flex items-center gap-3">
-            <UserButton afterSignOutUrl="/admin/sign-in" />
+            <UserButton  />
             <span className="text-xs" style={{ color: '#D8C1B2' }}>Account</span>
           </div>
         </div>

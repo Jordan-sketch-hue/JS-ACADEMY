@@ -12,8 +12,8 @@ export const revalidate = 3600
 
 async function getPortfolioData() {
   const [items, categories] = await Promise.all([
-    sql`SELECT * FROM klawd_portfolio_items WHERE published = true ORDER BY display_order ASC, created_at DESC` as Promise<PortfolioItem[]>,
-    sql`SELECT * FROM klawd_portfolio_categories ORDER BY category_type, display_order` as Promise<PortfolioCategory[]>,
+    sql`SELECT * FROM klawd_portfolio_items WHERE published = true ORDER BY display_order ASC, created_at DESC` as unknown as Promise<PortfolioItem[]>,
+    sql`SELECT * FROM klawd_portfolio_categories ORDER BY category_type, display_order` as unknown as Promise<PortfolioCategory[]>,
   ])
   return { items: items as unknown as PortfolioItem[], categories: categories as unknown as PortfolioCategory[] }
 }

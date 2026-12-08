@@ -27,6 +27,7 @@ export interface PortfolioItem {
   service_slug: string | null
   featured: boolean
   published: boolean
+  caption: string | null
   client_consented: boolean
   display_order: number
   created_at: string
@@ -51,6 +52,9 @@ export interface Client {
   preferred_style: string | null
   allergies_sensitivities: string | null
   nail_condition_notes: string | null
+  instagram_handle: string | null
+  preferred_service: string | null
+  notes: string | null
   communication_preference: string
   consent_image_publishing: boolean
   created_at: string
@@ -82,6 +86,7 @@ export interface DesignReference {
   appointment_id: string | null
   image_url: string
   source_url: string | null
+  caption: string | null
   notes: string | null
   shape: string | null
   style: string | null

@@ -1,5 +1,13 @@
 import Link from 'next/link'
-import { Instagram } from 'lucide-react'
+function InstagramIcon({ size = 14 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+    </svg>
+  )
+}
 import { BRAND } from '@/lib/constants'
 
 export default function Footer() {
@@ -73,7 +81,7 @@ export default function Footer() {
               className="inline-flex items-center gap-2 text-xs"
               style={{ color: 'var(--rose-bronze)' }}
             >
-              <Instagram size={14} />
+              <InstagramIcon size={14} />
               @theklawdeffect
             </a>
           </div>

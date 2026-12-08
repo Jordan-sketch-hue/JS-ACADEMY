@@ -20,10 +20,6 @@ export default function AdminSignInPage() {
           variables: {
             colorPrimary: '#A77C70',
             colorBackground: '#302522',
-            colorText: '#F8F5F0',
-            colorTextSecondary: '#D8C1B2',
-            colorInputBackground: '#514844',
-            colorInputText: '#F8F5F0',
             borderRadius: '0px',
           },
         }}
