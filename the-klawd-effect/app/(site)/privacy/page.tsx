@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <div>
             <p className="text-xs font-medium tracking-widest uppercase mb-4" style={{ color: 'var(--espresso)', letterSpacing: '0.12em' }}>2. Information We Collect</p>
             <div className="space-y-3">
-              <p><strong style={{ color: 'var(--espresso)' }}>Booking information:</strong> When you book an appointment through Acuity Scheduling, Acuity collects your name, email address, phone number, and appointment details. This data is processed by Acuity Scheduling under their own privacy policy. We receive confirmation of your booking and your contact details to manage your appointment.</p>
+              <p><strong style={{ color: 'var(--espresso)' }}>Booking information:</strong> When you book an appointment, we collect your name, email address, phone number, and appointment details to manage your booking and send confirmations.</p>
               <p><strong style={{ color: 'var(--espresso)' }}>Website analytics:</strong> We may collect anonymised data about how visitors use this website (pages visited, time spent) to improve the site. No personally identifiable information is collected through analytics.</p>
               <p><strong style={{ color: 'var(--espresso)' }}>Contact via Instagram:</strong> If you contact us via Instagram DM, your username and message content are visible to us through Instagram's platform. We do not store these messages outside of Instagram.</p>
             </div>
@@ -54,7 +54,7 @@ export default function PrivacyPage() {
 
           <div>
             <p className="text-xs font-medium tracking-widest uppercase mb-4" style={{ color: 'var(--espresso)', letterSpacing: '0.12em' }}>4. Third-Party Services</p>
-            <p>Our booking system is provided by <strong style={{ color: 'var(--espresso)' }}>Acuity Scheduling</strong> (a Squarespace company). By booking an appointment, you are also subject to Acuity's privacy policy, available at acuityscheduling.com. Acuity operates separately from this website, and your data entered during booking is held by them.</p>
+            <p>Our booking system is built in-house. Appointment data is stored securely in our own database and used only to manage your appointment.</p>
           </div>
 
           <div>

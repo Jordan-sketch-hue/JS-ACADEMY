@@ -9,13 +9,13 @@ export default function SettingsPage() {
           <div className="space-y-2 text-sm" style={{ color: '#D8C1B2' }}>
             <p>Studio name: <span style={{ color: '#F8F5F0' }}>The Klawd Effect</span></p>
             <p>Location: <span style={{ color: '#F8F5F0' }}>Montego Bay, Jamaica</span></p>
-            <p>Booking: <span style={{ color: '#F8F5F0' }}>Acuity Scheduling</span></p>
+            <p>Booking: <span style={{ color: '#F8F5F0' }}>Custom (built-in)</span></p>
           </div>
         </div>
         <div className="p-6" style={{ backgroundColor: '#302522', border: '1px solid rgba(248,245,240,0.08)' }}>
           <p className="text-xs font-medium mb-4" style={{ color: '#A77C70', letterSpacing: '0.1em' }}>To Configure</p>
           <div className="space-y-2 text-xs" style={{ color: '#514844' }}>
-            <p>• Acuity Scheduling embed URL — update NEXT_PUBLIC_ACUITY_URL in .env.local</p>
+            <p>• Business hours — configure open days/times in Neon via /admin/bookings/hours</p>
             <p>• Clerk keys — replace placeholder keys in .env.local with real Clerk dashboard keys</p>
             <p>• Cloudflare R2 bucket — enable R2 in Cloudflare dashboard and add credentials</p>
             <p>• Studio address and hours — update about/contact pages</p>

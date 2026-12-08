@@ -28,7 +28,7 @@ export default function TermsPage() {
 
           <div>
             <p className="text-xs font-medium tracking-widest uppercase mb-4" style={{ color: 'var(--espresso)', letterSpacing: '0.12em' }}>2. Bookings & Payment</p>
-            <p className="mb-3">All appointments are booked via Acuity Scheduling. Bookings are confirmed upon receipt of confirmation email. Payment terms and accepted methods will be communicated at the time of booking.</p>
+            <p className="mb-3">All appointments are booked via our online booking system. Bookings are confirmed upon receipt of confirmation email. Payment terms and accepted methods will be communicated at the time of booking.</p>
             <p>Prices are subject to change. The price confirmed at time of booking applies to that appointment.</p>
           </div>
 

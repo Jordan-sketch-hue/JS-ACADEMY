@@ -46,7 +46,6 @@ export interface Client {
   full_name: string
   phone: string | null
   email: string | null
-  acuity_client_id: string | null
   preferred_shape: string | null
   preferred_length: string | null
   preferred_style: string | null
@@ -64,7 +63,6 @@ export interface Client {
 export interface AppointmentRecord {
   id: string
   client_id: string | null
-  acuity_appointment_id: string | null
   appointment_date: string | null
   service_name: string | null
   service_slug: string | null

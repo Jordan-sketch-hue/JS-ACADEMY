@@ -2,7 +2,6 @@ export const BRAND = {
   name: 'The Klawd Effect',
   tagline: 'Nail Art, With Intention.',
   location: 'Montego Bay, Jamaica',
-  acuityUrl: process.env.NEXT_PUBLIC_ACUITY_URL ?? 'https://theklawdeffect.as.me',
   instagram: 'https://instagram.com/theklawdeffect',
   phone: '[TO CONFIRM]',
   email: '[TO CONFIRM]',

@@ -189,7 +189,7 @@ export default function NailEditClient({ items, categories }: Props) {
             Bring your inspo and we&apos;ll bring it to life.
           </p>
           <a
-            href={BRAND.acuityUrl}
+            href="/booking"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-8 py-4 text-xs font-medium tracking-widest uppercase"
@@ -226,7 +226,7 @@ export default function NailEditClient({ items, categories }: Props) {
               </div>
               <div className="flex items-center justify-between">
                 <a
-                  href={BRAND.acuityUrl}
+                  href="/booking"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-xs font-medium tracking-widest uppercase"

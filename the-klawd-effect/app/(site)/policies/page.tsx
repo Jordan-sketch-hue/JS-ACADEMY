@@ -26,7 +26,7 @@ export default function PoliciesPage() {
             <div>
               <p className="text-xs font-medium tracking-widest uppercase mb-6" style={{ color: 'var(--rose-bronze)', letterSpacing: '0.15em' }}>Appointment Policy</p>
               <div className="space-y-4 text-sm leading-relaxed" style={{ color: 'var(--soft-charcoal)' }}>
-                <p>All appointments are confirmed at time of booking via Acuity Scheduling. A confirmation email is sent automatically — check your spam folder if it does not arrive within a few minutes.</p>
+                <p>All appointments are confirmed at time of booking. A confirmation email is sent automatically — check your spam folder if it does not arrive within a few minutes.</p>
                 <p>Please arrive on time. Late arrivals may result in a shortened service or rescheduled appointment to avoid affecting other clients.</p>
                 <p>If you are more than 15 minutes late without prior notice, your appointment may be cancelled and a cancellation fee may apply.</p>
               </div>

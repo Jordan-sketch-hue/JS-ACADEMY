@@ -25,7 +25,7 @@ export default function ContactPage() {
               <div>
                 <p className="text-xs font-medium tracking-widest uppercase mb-4" style={{ color: 'var(--rose-bronze)', letterSpacing: '0.15em' }}>Bookings</p>
                 <p className="text-sm leading-relaxed mb-4" style={{ color: 'var(--soft-charcoal)' }}>
-                  All appointments are booked online through Acuity Scheduling. This is the fastest way to secure your spot.
+                  All appointments are booked online. This is the fastest way to secure your spot.
                 </p>
                 <Link href="/booking" className="text-xs font-medium tracking-widest uppercase" style={{ color: 'var(--espresso)', letterSpacing: '0.12em' }}>
                   Book Online →
