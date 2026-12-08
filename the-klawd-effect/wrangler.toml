@@ -1,0 +1,9 @@
+name = "the-klawd-effect"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output/static"
+# Build command: npx @cloudflare/next-on-pages
+# (Run `npx @cloudflare/next-on-pages` BEFORE `wrangler pages deploy` — it converts Next.js .next/ output into .vercel/output/static/)
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://theklawdeffect.pages.dev"
