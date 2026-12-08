@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react', 'recharts'],
   },
+  plugins: [
+    '@tailwindcss/turbopack',
+  ],
 }
 
 export default nextConfig

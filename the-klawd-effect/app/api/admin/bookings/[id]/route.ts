@@ -2,8 +2,11 @@ import { NextRequest, NextResponse } from 'next/server'
 import { sql } from '@/lib/db'
 import { sendBookingConfirmation, sendCancellationNotice } from '@/lib/email'
 import type { BookingRecord } from '@/lib/booking'
+import { requireAdmin } from '@/lib/auth'
 
 export async function GET(_req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
+  const authResult = await requireAdmin()
+  if (authResult instanceof NextResponse) return authResult
   const { id } = await params
   const rows = await sql`SELECT * FROM klawd_bookings WHERE id = ${id}` as unknown as BookingRecord[]
   if (!rows.length) return NextResponse.json({ error: 'Not found' }, { status: 404 })
@@ -11,6 +14,8 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ id:
 }
 
 export async function PATCH(req: NextRequest, { params }: { params: Promise<{ id: string }> }) {
+  const authResult = await requireAdmin()
+  if (authResult instanceof NextResponse) return authResult
   const { id } = await params
   const body = await req.json()
   const { status, deposit_paid, staff_notes } = body
