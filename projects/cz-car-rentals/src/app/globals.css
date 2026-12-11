@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root {
+  --cz-gold: #C9A84C;
+  --cz-dark: #0A0A0A;
+  --cz-charcoal: #1A1A1A;
+  --cz-light: #F5F3EE;
+  --cz-muted: #6B6B6B;
+}
+
+body {
+  background: var(--cz-light);
+  color: var(--cz-dark);
+  font-family: 'Inter', system-ui, sans-serif;
+}
