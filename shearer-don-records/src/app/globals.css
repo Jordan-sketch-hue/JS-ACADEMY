@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colours */
+  --color-vinyl-black: #090909;
+  --color-surface: #111111;
+  --color-surface-2: #1a1a1a;
+  --color-roots-red: #C51B24;
+  --color-record-gold: #E2B92E;
+  --color-deep-green: #08783E;
+  --color-warm-ivory: #F1EDE2;
+  --color-muted: #A4A29B;
+  --color-border: #2a2a2a;
+
+  /* Typography */
+  --font-display: "Bebas Neue", "Impact", "Arial Narrow", sans-serif;
+  --font-body: "Montserrat", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "Courier New", monospace;
+
+  /* Spacing */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+}
+
+:root {
+  --background: var(--color-vinyl-black);
+  --foreground: var(--color-warm-ivory);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-vinyl-black);
+  color: var(--color-warm-ivory);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tricolour rule utility */
+.tricolour-rule {
+  display: flex;
+  height: 4px;
+  width: 100%;
+}
+.tricolour-rule span:nth-child(1) { flex: 1; background: var(--color-roots-red); }
+.tricolour-rule span:nth-child(2) { flex: 1; background: var(--color-record-gold); }
+.tricolour-rule span:nth-child(3) { flex: 1; background: var(--color-deep-green); }
+
+/* Vinyl groove texture overlay */
+.vinyl-texture {
+  background-image: repeating-radial-gradient(
+    circle at center,
+    transparent 0px,
+    transparent 3px,
+    rgba(255,255,255,0.025) 3px,
+    rgba(255,255,255,0.025) 4px
+  );
+}
+
+/* Spinning vinyl keyframe */
+@keyframes vinyl-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.vinyl-spin {
+  animation: vinyl-spin 12s linear infinite;
+  transform-origin: center center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .vinyl-spin { animation: none; }
+}
+
+/* Catalogue number mono text */
+.cat-number {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  color: var(--color-muted);
+  text-transform: uppercase;
+}
+
+/* Display heading */
+.display {
+  font-family: var(--font-display);
+  line-height: 0.95;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
